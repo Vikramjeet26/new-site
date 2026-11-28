@@ -95,3 +95,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .ta-widget ul{list-style:none;margin:0;padding:0}
 .ta-widget a{font-size:.82rem;font-weight:500;color:var(--gd);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.split.lic,.mgrid.g3,.ta-card{grid-template-columns:1fr}.ta-card{padding:28px 22px}}
+.split.lic{grid-template-columns:420px 1fr;align-items:center}
+.split.lic .ph img.cover{position:static;inset:auto;width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:900px){.split.lic{grid-template-columns:1fr}}
