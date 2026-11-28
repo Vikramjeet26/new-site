@@ -1,0 +1,21 @@
+{
+  "name": "India Private Guide",
+  "short_name": "India Private Guide",
+  "description": "Government-approved private guided journeys across India in English and Russian.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1620",
+  "theme_color": "#0d1620",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
