@@ -98,3 +98,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .split.lic{grid-template-columns:420px 1fr;align-items:center}
 .split.lic .ph img.cover{position:static;inset:auto;width:100%;height:auto;max-height:none;object-fit:contain}
 @media(max-width:900px){.split.lic{grid-template-columns:1fr}}
+.price-sec{margin:32px 0 36px;padding:28px 26px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(13,22,32,.04)}
+.price-sec h2{margin-top:0!important;margin-bottom:8px}
+.pmeta{font-size:.86rem;color:var(--mut);margin-bottom:18px;line-height:1.5}
+.ptbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-bottom:14px}
+.ptbl{width:100%;border-collapse:collapse;font-size:.9rem;min-width:540px}
+.ptbl th,.ptbl td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right}
+.ptbl th:first-child,.ptbl td:first-child{text-align:left;font-weight:500;color:var(--ink)}
+.ptbl thead th{background:var(--ink);color:#fff;font-weight:500;font-size:.82rem;letter-spacing:.03em;text-transform:uppercase}
+.ptbl thead th.rec{background:#8c6a2b;color:#fff}
+.ptbl tbody tr:nth-child(even){background:var(--cream)}
+.ptbl td.rec{background:#fdf6e7;font-weight:600;color:var(--ink)}
+.ptbl td strong{color:var(--ink);font-weight:600}
+.pnote{font-size:.8rem;color:var(--mut);margin:6px 0 0;line-height:1.5}
+.card .bd .cfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.card .bd .cprice{font-size:.84rem;font-weight:600;color:var(--ink);letter-spacing:.01em}
+.card .bd .cfoot .more{margin-top:0}
