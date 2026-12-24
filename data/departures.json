@@ -1,651 +1,1859 @@
 [
   {
-    "id": "DEP-RAJ-2027-02",
-    "sku": "IPG-G01-2027",
-    "num": "1",
+    "departure_id": "DEP-RAJ-2027-02",
+    "tour_code": "IND-12",
     "slug": "rajasthan-tigers-2027-02",
+    "linked_private_slugs": [
+      "golden-triangle-wildlife-tour-6-days",
+      "rajasthan-tiger-forts-tour-16-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "rajasthan",
+    "region_en": "Rajasthan",
+    "region_ru": "Раджастхан",
+    "collections": [
+      "wildlife-eco-safaris",
+      "royal-fortresses"
+    ],
+    "month": "2027-02",
+    "month_en": "February 2027",
+    "month_ru": "Февраль 2027",
+    "title_en": "Rajasthan & Tigers: Delhi, Jaipur, Ranthambore & Agra",
+    "title_ru": "Раджастхан и тигры: Дели, Джайпур, Рантхамбор и Агра",
+    "dates_en": "Sun 21 Feb – Mon 1 Mar 2027",
+    "dates_ru": "Вс 21 фев – Пн 1 мар 2027",
     "start_date": "2027-02-21",
     "end_date": "2027-03-01",
     "days": 9,
     "nights": 8,
-    "season": "winter",
-    "tag_type": "main",
-    "region_en": "Delhi · Jaipur · Ranthambore · Agra",
-    "region_ru": "Дели · Джайпур · Рантхамбор · Агра",
-    "dates_en": "Sun 21 Feb – Mon 1 Mar 2027",
-    "dates_ru": "21 фев – 1 мар 2027",
-    "title_en": "Rajasthan & Tigers: Delhi, Jaipur, Ranthambore & Agra",
-    "title_ru": "Раджастхан и тигры: Дели, Джайпур, Рантхамбор и Агра",
-    "short_en": "Rajasthan & Tigers",
-    "short_ru": "Раджастхан и тигры",
-    "summary_en": "Cool winter mornings across Jaipur's hill forts, Bengal tiger safaris in Ranthambore, Keoladeo wetlands, Fatehpur Sikri and sunrise at the Taj Mahal.",
-    "summary_ru": "Мягкое зимнее солнце над горными фортами Джайпура, сафари в Рантхамборе, заповедник Кеоладео, Фатехпур-Сикри и рассвет у Тадж-Махала.",
-    "badge_en": "RU 21–23 Feb Break",
-    "badge_ru": "Выходные 21–23 фев",
-    "price_3": 1150,
-    "price_4": 1350,
-    "price_5": 1870,
-    "single_supp": 345,
+    "price_twin_usd": 1150,
+    "single_supplement_usd": 345,
     "deposit_pct": 15,
+    "deposit_usd": 173,
+    "hotel_tier_en": "3★ Comfort Hotels (B&B, twin share)",
+    "hotel_tier_ru": "Отели 3★ с завтраком (двухместное размещение)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-02-06",
-    "gonogo_legacy_note": "2027-01-18",
-    "accent": "#2d4a5e",
-    "highlights_en": [
-      "Ranthambore National Park morning & afternoon tiger safari permits",
-      "Amber Fort, City Palace & Hawa Mahal in crisp February light",
-      "Fatehpur Sikri, Agra Fort & sunrise entry at the Taj Mahal",
-      "Humayun's Tomb & Old Delhi heritage context with IITG guide"
+    "min_group_size": 6,
+    "sales_open_date": "2026-12-26",
+    "go_no_go_date": "2027-01-18",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights into and out of Delhi (DEL) are excluded. Full AC road loop — no domestic flights required. Saturday 20 Feb evening departures from Moscow arrive Sunday morning 21 Feb, aligning with Russia's 21–23 Feb holiday.",
+    "flights_note_ru": "Международные перелёты в Дели (DEL) и обратно не включены. Внутренние перелёты не нужны — весь маршрут проходит на комфортабельном автотранспорте с кондиционером. Вылет из Москвы вечером в субботу 20 февраля позволяет прилететь утром 21 февраля к праздникам 21–23 февраля.",
+    "image": "images/monuments/ranthambore_tiger_01.jpeg",
+    "summary_en": "Cool winter mornings across Jaipur's hill forts, Bengal tiger safaris in Ranthambore, Keoladeo wetlands, Fatehpur Sikri and sunrise at the Taj Mahal.",
+    "summary_ru": "Комфортная зимняя погода в фортах Джайпура, тигровое сафари в Рантхамборе, заповедник птиц Кеоладео, Фатехпур-Сикри и рассвет у Тадж-Махала.",
+    "highlight_tag_en": "Russian 21–23 Feb Break",
+    "highlight_tag_ru": "Праздники 21–23 фев",
+    "included_en": [
+      "AC Tempo Traveller (6–12 guests) with vetted driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "8 nights 3★ hotels with daily breakfast (twin share)",
+      "All monument entry fees & Ranthambore safari permits",
+      "Bottled water during drives"
     ],
-    "highlights_ru": [
-      "Разрешения и сафари в национальном парке Рантхамбор (наблюдение тигра не гарантируется)",
-      "Форт Амбер, Городской дворец и Хава-Махал в прозрачном февральском свете",
-      "Фатехпур-Сикри, форт Агры и рассвет у Тадж-Махала",
-      "Гробница Хумаюна и исторический контекст Дели с гидом IITG"
+    "included_ru": [
+      "Кондиционированный Tempo Traveller (6–12 чел.) с проверенным водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "8 ночей в отелях 3★ с ежедневными завтраками (twin)",
+      "Все входные билеты в памятники и разрешения на сафари в Рантхамборе",
+      "Питьевая вода в дороге"
     ],
-    "itinerary_note_en": "9 days / 8 nights · Delhi (1 nt) → Jaipur (2 nts) → Ranthambore (2 nts) → Agra (2 nts) → Delhi (1 nt). Detailed hour-by-hour timing sent upon seat inquiry.",
-    "itinerary_note_ru": "9 дней / 8 ночей · Дели (1 н.) → Джайпур (2 н.) → Рантхамбор (2 н.) → Агра (2 н.) → Дели (1 н.). Подробный почасовой график направляется по запросу."
+    "itinerary_en": [
+      [
+        "Day 1 · 21 Feb",
+        "Arrival in Delhi & Imperial Heritage",
+        "Morning pickup, Qutub Minar, Humayun's Tomb and drive past India Gate. Welcome briefing. Overnight Delhi."
+      ],
+      [
+        "Day 2 · 22 Feb",
+        "Delhi to Jaipur (Pink City)",
+        "Drive to Jaipur (~5–6 hrs). Evening walk around old bazaars or Albert Hall. Overnight Jaipur."
+      ],
+      [
+        "Day 3 · 23 Feb",
+        "Jaipur Hill Forts & Palaces",
+        "Amber Fort (Sheesh Mahal), Jal Mahal photo stop, City Palace, Jantar Mantar and Hawa Mahal. Overnight Jaipur."
+      ],
+      [
+        "Day 4 · 24 Feb",
+        "Jaipur to Ranthambore",
+        "Scenic drive to Sawai Madhopur (~4 hrs). Visit hilltop UNESCO Ranthambore Fort. Overnight Ranthambore lodge."
+      ],
+      [
+        "Day 5 · 25 Feb",
+        "Bengal Tiger Safaris",
+        "Morning and afternoon game drives in Ranthambore National Park tracking tigers, sambar deer and crocodiles. Overnight Ranthambore."
+      ],
+      [
+        "Day 6 · 26 Feb",
+        "Ranthambore to Bharatpur",
+        "Morning transfer to Bharatpur (~4 hrs). Relaxed cycle-rickshaw birdwatching inside UNESCO Keoladeo National Park. Overnight Bharatpur."
+      ],
+      [
+        "Day 7 · 27 Feb",
+        "Fatehpur Sikri to Agra",
+        "Short drive to Agra visiting UNESCO Fatehpur Sikri (Buland Darwaza, Salim Chishti) en route. Sunset at Mehtab Bagh. Overnight Agra."
+      ],
+      [
+        "Day 8 · 28 Feb",
+        "Sunrise Taj Mahal & Agra Fort",
+        "Early sunrise entry to the Taj Mahal, breakfast, then red sandstone palaces of Agra Fort. Evening drive back to Delhi (~4 hrs). Overnight Delhi."
+      ],
+      [
+        "Day 9 · 1 Mar",
+        "Departure from Delhi",
+        "Breakfast and airport transfer to Delhi (DEL) for onward flights home."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 21 фев",
+        "Прибытие в Дели и имперское наследие",
+        "Встреча в аэропорту, Кутб-Минар, мавзолей Хумаюна и проезд мимо Ворот Индии. Приветственный брифинг. Ночь в Дели."
+      ],
+      [
+        "День 2 · 22 фев",
+        "Из Дели в Джайпур (Розовый город)",
+        "Переезд в Джайпур (~5–6 ч). Вечерняя прогулка по старым базарам. Ночь в Джайпуре."
+      ],
+      [
+        "День 3 · 23 фев",
+        "Форты и дворцы Джайпура",
+        "Форт Амбер (Шиш-Махал), фотостоп у Джал-Махала, Городской дворец, Джантар-Мантар и Хава-Махал. Ночь в Джайпуре."
+      ],
+      [
+        "День 4 · 24 фев",
+        "Переезд в Рантхамбор",
+        "Дорога в Савай-Мадхопур (~4 ч). Посещение горного форта Рантхамбор (ЮНЕСКО). Ночь в лодже."
+      ],
+      [
+        "День 5 · 25 фев",
+        "Тигровые сафари в Рантхамборе",
+        "Утреннее и дневное джип/кантер-сафари в поисках бенгальских тигров, оленей и крокодилов. Ночь в Рантхамборе."
+      ],
+      [
+        "День 6 · 26 фев",
+        "Рантхамбор — Бхаратпур (Кеоладео)",
+        "Переезд в Бхаратпур (~4 ч). Спокойное сафари на велорикшах в птичьем заповеднике Кеоладео (ЮНЕСКО). Ночь в Бхаратпуре."
+      ],
+      [
+        "День 7 · 27 фев",
+        "Фатехпур-Сикри и закат в Агре",
+        "Остановка в Фатехпур-Сикри (Буланд-Дарваза, гробница Салима Чишти). Закат над Таджем из Мехтаб-Баг. Ночь в Агре."
+      ],
+      [
+        "День 8 · 28 фев",
+        "Рассвет у Тадж-Махала и форт Агры",
+        "Ранний вход в Тадж-Махал, завтрак, затем форт Агры. Вечернее возвращение в Дели (~4 ч). Ночь в Дели."
+      ],
+      [
+        "День 9 · 1 мар",
+        "Вылет из Дели",
+        "Завтрак и трансфер в аэропорт Дели (DEL) к обратному рейсу."
+      ]
+    ],
+    "next_departure_slug": "pushkar-fair-rajasthan-2027-11",
+    "approx_rub_twin": 95400,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1350,
+    "price_5star_usd": 1870
   },
   {
-    "id": "DEP-HOLI-2027-03",
-    "sku": "IPG-G02-2027",
-    "num": "2",
+    "departure_id": "DEP-HOLI-2027-03",
+    "tour_code": "IND-10",
     "slug": "holi-festival-2027-03",
+    "linked_private_slugs": [
+      "golden-triangle-tour-5-days",
+      "golden-triangle-tour-4-days",
+      "agra-jaipur-tour-2-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "north-india",
+    "region_en": "North India",
+    "region_ru": "Северная Индия",
+    "collections": [
+      "festivals",
+      "royal-fortresses"
+    ],
+    "month": "2027-03",
+    "month_en": "March 2027",
+    "month_ru": "Март 2027",
+    "title_en": "Holi Festival: Delhi, Mathura–Vrindavan, Agra & Jaipur",
+    "title_ru": "Фестиваль Холи: Дели, Матхура–Вриндаван, Агра и Джайпур",
+    "dates_en": "Fri 19 – Sat 27 Mar 2027",
+    "dates_ru": "Пт 19 – Сб 27 мар 2027",
     "start_date": "2027-03-19",
     "end_date": "2027-03-27",
     "days": 9,
     "nights": 8,
-    "season": "spring",
-    "tag_type": "main",
-    "region_en": "Delhi · Mathura/Vrindavan · Agra · Jaipur",
-    "region_ru": "Дели · Матхура/Вриндаван · Агра · Джайпур",
-    "dates_en": "Fri 19 – Sat 27 Mar 2027",
-    "dates_ru": "19–27 мар 2027",
-    "title_en": "Holi Festival: Delhi, Mathura–Vrindavan, Agra & Jaipur",
-    "title_ru": "Фестиваль Холи: Дели, Матхура–Вриндаван, Агра и Джайпур",
-    "short_en": "Holi Festival",
-    "short_ru": "Фестиваль Холи",
-    "summary_en": "Celebrate Holika Dahan (21 Mar) and Holi colour festival (22 Mar) safely with your licensed guide across Mathura–Vrindavan, paired with the full Golden Triangle.",
-    "summary_ru": "Вечерний костёр Холика Дахан (21 мар) и праздник красок Холи (22 мар) в регионе Брадж в сопровождении гида IITG, плюс полный Золотой треугольник.",
-    "badge_en": "Holi Mon 22 Mar 2027",
-    "badge_ru": "Холи · пн 22 мар",
-    "price_3": 1000,
-    "price_4": 1200,
-    "price_5": 1720,
-    "single_supp": 300,
+    "price_twin_usd": 1000,
+    "single_supplement_usd": 300,
     "deposit_pct": 15,
+    "deposit_usd": 150,
+    "hotel_tier_en": "3★ Comfort Hotels (B&B, twin share)",
+    "hotel_tier_ru": "Отели 3★ с завтраком (двухместное размещение)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-03-04",
-    "gonogo_legacy_note": "2027-02-15",
-    "accent": "#6b3347",
-    "highlights_en": [
-      "Holika Dahan bonfire evening (21 Mar) in Mathura & curated organic gulal Holi (22 Mar)",
-      "Cultural briefing on bhakti poetry, Braj temple rituals and safe festival etiquette",
-      "Agra Fort, sunrise Taj Mahal and Fatehpur Sikri",
-      "Jaipur Pink City: Amber Fort, City Palace and Hawa Mahal"
+    "min_group_size": 6,
+    "sales_open_date": "2026-12-26",
+    "go_no_go_date": "2027-02-15",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "Round-trip international flights to Delhi (DEL) excluded. No domestic flights needed. Note: bring disposable white cotton clothing and waterproof phone pouches for Holi morning (Mon 22 Mar).",
+    "flights_note_ru": "Перелёты в Дели (DEL) и обратно не включены. Внутренние перелёты не нужны. На утро Холи (Пн 22 мар) возьмите простую хлопковую одежду, которую не жалко, и герметичный чехол для телефона.",
+    "image": "images/monuments/vrindavan_prem_mandir_01.jpeg",
+    "summary_en": "Celebrate Holika Dahan (21 Mar) and Holi colour festival (22 Mar) safely with your licensed guide across Mathura–Vrindavan, paired with the full Golden Triangle.",
+    "summary_ru": "Безопасное и яркое празднование Холика Дахан (21 мар) и дня красок Холи (22 мар) в Матхуре–Вриндаване вместе с полным Золотым треугольником.",
+    "highlight_tag_en": "Holi Mon 22 Mar 2027",
+    "highlight_tag_ru": "Холи Пн 22 мар 2027",
+    "included_en": [
+      "AC Tempo Traveller (6–12 guests) with vetted driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "8 nights 3★ hotels with daily breakfast (twin share)",
+      "All monument entries & curated Holi celebration (organic colours)",
+      "Bottled water during drives"
     ],
-    "highlights_ru": [
-      "Костёр Холика Дахан (21 мар) в Матхуре и организованный Холи с органическим гулалом (22 мар)",
-      "Контекст поэзии бхакти, храмовых обрядов Браджа и рекомендации по безопасности",
-      "Форт Агры, рассвет у Тадж-Махала и Фатехпур-Сикри",
-      "Розовый город Джайпур: форт Амбер, Городской дворец и Хава-Махал"
+    "included_ru": [
+      "Кондиционированный Tempo Traveller (6–12 чел.) с водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "8 ночей в отелях 3★ с завтраками (twin)",
+      "Все входные билеты и безопасный праздник Холи (натуральные краски)",
+      "Питьевая вода в дороге"
     ],
-    "itinerary_note_en": "9 days / 8 nights · Local road closures occur on Holi morning; inner temple sanctum access during peak crowds is never guaranteed and routes adapt safely.",
-    "itinerary_note_ru": "9 дней / 8 ночей · В день Холи возможны перекрытия улиц; доступ во внутренние залы переполненных храмов не гарантируется, график корректируется по безопасности."
+    "itinerary_en": [
+      [
+        "Day 1 · 19 Mar",
+        "Arrival in Delhi",
+        "Airport greeting, rest and light afternoon drive past India Gate & Rashtrapati Bhavan. Overnight Delhi."
+      ],
+      [
+        "Day 2 · 20 Mar",
+        "Old & New Delhi Highlights",
+        "Jama Masjid, Chandni Chowk rickshaw ride, Humayun's Tomb and Qutub Minar. Overnight Delhi."
+      ],
+      [
+        "Day 3 · 21 Mar",
+        "Mathura–Vrindavan & Holika Dahan",
+        "Drive to Vrindavan/Mathura (~3 hrs). Prem Mandir & Krishna temples; witness evening Holika Dahan bonfires. Overnight Agra/Mathura."
+      ],
+      [
+        "Day 4 · 22 Mar",
+        "Holi Festival of Colours (Safe Morning)",
+        "Curated morning Holi celebration with organic dry colours in a safe managed setting; afternoon wash-up and rest. Overnight Agra."
+      ],
+      [
+        "Day 5 · 23 Mar",
+        "Taj Mahal Sunrise & Agra Fort",
+        "Early Taj Mahal visit, Agra Fort palaces and optional Baby Taj. Sunset from Mehtab Bagh. Overnight Agra."
+      ],
+      [
+        "Day 6 · 24 Mar",
+        "Fatehpur Sikri & Abhaneri to Jaipur",
+        "Drive via UNESCO Fatehpur Sikri and Chand Baori stepwell in Abhaneri. Overnight Jaipur."
+      ],
+      [
+        "Day 7 · 25 Mar",
+        "Jaipur Royal Palaces & Amber Fort",
+        "Amber Fort (Sheesh Mahal), Jal Mahal photo stop, City Palace, Jantar Mantar and Hawa Mahal. Overnight Jaipur."
+      ],
+      [
+        "Day 8 · 26 Mar",
+        "Nahargarh Views & Return to Delhi",
+        "Morning stroll in Jaipur handicraft markets, optional Nahargarh Fort, return drive to Delhi (~5 hrs). Overnight Delhi."
+      ],
+      [
+        "Day 9 · 27 Mar",
+        "Departure from Delhi",
+        "Breakfast and airport transfer to DEL."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 19 мар",
+        "Прибытие в Дели",
+        "Встреча в аэропорту, отдых и обзорный проезд мимо Ворот Индии и президентского дворца. Ночь в Дели."
+      ],
+      [
+        "День 2 · 20 мар",
+        "Старый и Новый Дели",
+        "Джама-масджид, рикша по Чандни-Чоук, мавзолей Хумаюна и Кутб-Минар. Ночь в Дели."
+      ],
+      [
+        "День 3 · 21 мар",
+        "Матхура–Вриндаван и костры Холика Дахан",
+        "Переезд (~3 ч), Прем Мандир и вечерние ритуальные костры Холика Дахан. Ночь в районе Агры/Матхуры."
+      ],
+      [
+        "День 4 · 22 мар",
+        "Фестиваль красок Холи",
+        "Безопасное утреннее празднование Холи с натуральными красками в закрытой/организованной локации, после обеда отдых. Ночь в Агре."
+      ],
+      [
+        "День 5 · 23 мар",
+        "Рассвет у Тадж-Махала и форт Агры",
+        "Ранний вход в Тадж-Махал, форт Агры и закатный вид из Мехтаб-Баг. Ночь в Агре."
+      ],
+      [
+        "День 6 · 24 мар",
+        "Фатехпур-Сикри и колодец Абханери",
+        "Переезд в Джайпур через Фатехпур-Сикри (ЮНЕСКО) и Чанд-Баори. Ночь в Джайпуре."
+      ],
+      [
+        "День 7 · 25 мар",
+        "Форты и дворцы Джайпура",
+        "Форт Амбер (Шиш-Махал), Джал-Махал, Городской дворец, Джантар-Мантар и Хава-Махал. Ночь в Джайпуре."
+      ],
+      [
+        "День 8 · 26 мар",
+        "Нахаргарх и возвращение в Дели",
+        "Утренние ремесленные рынки Джайпура, возвращение в Дели (~5 ч). Ночь в Дели."
+      ],
+      [
+        "День 9 · 27 мар",
+        "Вылет из Дели",
+        "Завтрак и трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "diwali-festival-2027-10",
+    "approx_rub_twin": 83000,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1200,
+    "price_5star_usd": 1720
   },
   {
-    "id": "DEP-UK-2027-04",
-    "sku": "IPG-G03-2027",
-    "num": "3",
+    "departure_id": "DEP-UK-2027-04",
+    "tour_code": "IND-11",
     "slug": "uttarakhand-ardh-kumbh-2027-04",
+    "linked_private_slugs": [
+      "darjeeling-gangtok-tour-5-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "uttarakhand",
+    "region_en": "Uttarakhand",
+    "region_ru": "Уттаракханд",
+    "collections": [
+      "himalayan-escapes",
+      "festivals",
+      "spiritual-multifaith"
+    ],
+    "month": "2027-04",
+    "month_en": "April 2027",
+    "month_ru": "Апрель 2027",
+    "title_en": "Uttarakhand & Haridwar Ardh Kumbh Snan: Ganga & Foothills",
+    "title_ru": "Уттаракханд и Ардх-Кумбха Снан в Харидваре: Ганга и предгорья",
+    "dates_en": "Sat 3 – Sun 11 Apr 2027",
+    "dates_ru": "Сб 3 – Вс 11 апр 2027",
     "start_date": "2027-04-03",
     "end_date": "2027-04-11",
     "days": 9,
     "nights": 8,
-    "season": "spring",
-    "tag_type": "main",
-    "region_en": "Delhi · Haridwar · Rishikesh · Devprayag · Mussoorie",
-    "region_ru": "Дели · Харидвар · Ришикеш · Девпраяг · Массури",
-    "dates_en": "Sat 3 – Sun 11 Apr 2027",
-    "dates_ru": "3–11 апр 2027",
-    "title_en": "Uttarakhand & Haridwar Ardh Kumbh Snan: Ganga & Foothills",
-    "title_ru": "Уттаракханд и Ардх-Кумбха Снан: Ганга и предгорья",
-    "short_en": "Uttarakhand & Ardh Kumbh",
-    "short_ru": "Уттаракханд и Ардх-Кумбха",
-    "summary_en": "Witness the sacred Nav Samvatsar Ardh Kumbh Snan in Haridwar on Wed 7 Apr (far calmer than the 14 Apr royal bath), paired with Rishikesh ashrams, Devprayag and Garhwal foothills.",
-    "summary_ru": "Священное омовение Нав Самватсар в Харидваре (ср 7 апр — значительно спокойнее пикового дня 14 апр), ашрамы Ришикеша, Девпраяг и склоны Массури.",
-    "badge_en": "Ardh Kumbh · Wed 7 Apr",
-    "badge_ru": "Ардх-Кумбха · ср 7 апр",
-    "price_3": 1000,
-    "price_4": 1200,
-    "price_5": 1720,
-    "single_supp": 300,
+    "price_twin_usd": 1000,
+    "single_supplement_usd": 300,
     "deposit_pct": 15,
+    "deposit_usd": 150,
+    "hotel_tier_en": "3★ Comfort Hotels (B&B, twin share)",
+    "hotel_tier_ru": "Отели 3★ с завтраком (двухместное размещение)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-03-19",
-    "gonogo_legacy_note": "2027-03-01",
-    "accent": "#22534d",
-    "highlights_en": [
-      "Day 5 (7 Apr): Nav Samvatsar Ardh Kumbh Snan & evening Har Ki Pauri Aarti",
-      "Rishikesh: Triveni Ghat, Beatles Ashram (Chaurasi Kutia), Ram Jhula & Vashishta Gufa",
-      "Devprayag sacred confluence where Alaknanda and Bhagirathi unite to form the Ganga",
-      "Mussoorie / Garhwal cedar ridges (1,900–2,000 m) before return via road or Vande Bharat train"
+    "min_group_size": 6,
+    "sales_open_date": "2026-12-26",
+    "go_no_go_date": "2027-03-01",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to Delhi (DEL) excluded. Optional return flight Dehradun (DED) → DEL or comfortable AC road/Vande Bharat transfer. Expect outer shuttle/walking access around Har Ki Pauri on Wed 7 Apr (Nav Samvatsar Snan day).",
+    "flights_note_ru": "Перелёты в Дели (DEL) и обратно не включены. Обратный путь возможен по дороге/на поезде Vande Bharat или рейсом Дехрадун (DED) → DEL. В день омовения Нав Самватсар (Ср 7 апр) возможны пешеходные зоны и шаттлы вокруг гхата Хар-ки-Паури.",
+    "image": "images/monuments/varanasi_ganga_aarti_01.jpeg",
+    "summary_en": "Witness the sacred Nav Samvatsar Ardh Kumbh Snan in Haridwar on Wed 7 Apr (far calmer than the 14 Apr royal bath), paired with Rishikesh ashrams, Devprayag and crisp Garhwal foothills.",
+    "summary_ru": "Участие в священном омовении Нав Самватсар (Ср 7 апр) на Ардх-Кумбха Мела в Харидваре (гораздо спокойнее пикового дня 14 апр), ашрамы Ришикеша, Девпраяг и предгорья Гархвала.",
+    "highlight_tag_en": "Ardh Kumbh Snan · Wed 7 Apr",
+    "highlight_tag_ru": "Ардх-Кумбха Снан · Ср 7 апр",
+    "included_en": [
+      "AC hill-rated Tempo Traveller (6–12 guests) with driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "8 nights 3★ hotels/ashram-adjacent stays with breakfast (twin share)",
+      "All temple/ropeway/entry tickets listed & Ardh Kumbh local logistics",
+      "Bottled water during drives"
     ],
-    "highlights_ru": [
-      "День 5 (7 апр): омовение Нав Самватсар (Ардх-Кумбха Снан) и вечернее аарти на Хар-ки-Паури",
-      "Ришикеш: Тривени-гхат, ашрам Чораси Кутия, Рам-Джула и пещера Васиштха Гуфа",
-      "Девпраяг — место слияния Алакнанды и Бхагиратхи, где рождается Ганга",
-      "Кедровые холмы Массури (1 900–2 000 м) и возвращение авто или поездом Vande Bharat"
+    "included_ru": [
+      "Горный Tempo Traveller с кондиционером (6–12 чел.) и водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "8 ночей в отелях 3★ с завтраками (twin)",
+      "Все билеты, канатные дороги и сопровождение на Ардх-Кумбхе",
+      "Питьевая вода в дороге"
     ],
-    "itinerary_days": [
+    "itinerary_en": [
       [
         "Day 1 · 3 Apr",
-        "День 1 · 3 апр",
-        "Arrival in Delhi, transfer, Ardh Kumbh etiquette briefing.",
-        "Прилёт в Дели, трансфер и инструктаж по этикету Ардх-Кумбхи."
+        "Arrival in Delhi",
+        "Airport transfer, rest and evening orientation briefing for Ardh Kumbh etiquette. Overnight Delhi."
       ],
       [
         "Day 2 · 4 Apr",
-        "День 2 · 4 апр",
-        "Delhi → Rishikesh (~5–6 hrs). Evening Ganga Aarti at Triveni Ghat.",
-        "Дели → Ришикеш (~5–6 ч). Вечернее аарти на Тривени-гхат."
+        "Delhi to Rishikesh",
+        "Morning drive (~5–6 hrs) to the Himalayan foothills. Evening Ganga Aarti at Triveni Ghat. Overnight Rishikesh."
       ],
       [
         "Day 3 · 5 Apr",
-        "День 3 · 5 апр",
-        "Rishikesh ashrams: Beatles Ashram, Ram Jhula/Janki Setu, Vashishta Gufa.",
-        "Ашрамы Ришикеша: Чораси Кутия, мосты, пещера Васиштха Гуфа."
+        "Rishikesh Ashrams & Bridges",
+        "Beatles Ashram (Chaurasi Kutia), Ram Jhula/Janki Setu, Vashishta Gufa meditation cave by the Ganga. Overnight Rishikesh."
       ],
       [
         "Day 4 · 6 Apr",
-        "День 4 · 6 апр",
-        "Devprayag sacred confluence & Haridwar akhara camps orientation.",
-        "Девпраяг — слияние рек и знакомство с лагерями акхара у Харидвара."
+        "Devprayag Sacred Confluence",
+        "Scenic hill drive to Devprayag where Alaknanda and Bhagirathi unite to form the Ganga. Akhara camps orientation in Haridwar outskirts. Overnight Rishikesh/Haridwar."
       ],
       [
         "Day 5 · 7 Apr",
-        "День 5 · 7 апр",
-        "Nav Samvatsar Ardh Kumbh Snan (calm ordinary bath) & Har Ki Pauri Aarti.",
-        "Священное омовение Нав Самватсар (Ардх-Кумбха) и аарти на Хар-ки-Паури."
+        "Haridwar Ardh Kumbh Snan (Nav Samvatsar)",
+        "Guided early visit for the official Nav Samvatsar (Chaitra Shukla Pratipada) ordinary Snan — calm, accessible and deeply atmospheric without the 14 Apr akhara lockouts. Evening Har Ki Pauri Aarti. Overnight Rishikesh."
       ],
       [
         "Day 6 · 8 Apr",
-        "День 6 · 8 апр",
-        "Drive to Mussoorie / Tehri cedar hills (1,900–2,000 m), Mall Road viewpoints.",
-        "Переезд в Массури (1 900–2 000 м), видовые площадки."
+        "Foothills Escape to Mussoorie / Tehri",
+        "Drive up to cool cedar hills (1,900–2,000 m), Mall Road viewpoints and mountain sunsets. Overnight Mussoorie."
       ],
       [
         "Day 7 · 9 Apr",
-        "День 7 · 9 апр",
-        "Garhwal ridges, George Everest walk & quiet foothill monasteries.",
-        "Хребты Гархвала, прогулка к Джордж-Эвересту и предгорные обители."
+        "Garhwal Ridges & Kempty / George Everest",
+        "Morning Himalayan peak views, nature walk and serene foothill monasteries. Overnight Mussoorie/Dehradun."
       ],
       [
         "Day 8 · 10 Apr",
-        "День 8 · 10 апр",
-        "Return to Delhi from Dehradun by AC vehicle or Vande Bharat train.",
-        "Возвращение в Дели из Дехрадуна авто или поездом Vande Bharat."
+        "Return to Delhi",
+        "Descent to Dehradun and road/express train return to Delhi (~5–6 hrs). Farewell dinner recommendation. Overnight Delhi."
       ],
       [
         "Day 9 · 11 Apr",
-        "День 9 · 11 апр",
-        "Breakfast & transfer to DEL Airport.",
-        "Завтрак и трансфер в аэропорт Дели (DEL)."
+        "Departure from Delhi",
+        "Breakfast and transfer to DEL Airport."
       ]
     ],
-    "itinerary_note_en": "Note: On 7 Apr, outer district shuttles and walking access around Har Ki Pauri apply per local safety regulations.",
-    "itinerary_note_ru": "Примечание: 7 апр вокруг Хар-ки-Паури возможны пешеходные коридоры и шаттлы по распоряжению местных властей."
+    "itinerary_ru": [
+      [
+        "День 1 · 3 апр",
+        "Прибытие в Дели",
+        "Трансфер, отдых и вечерний инструктаж по этикету Ардх-Кумбха Мела. Ночь в Дели."
+      ],
+      [
+        "День 2 · 4 апр",
+        "Переезд в Ришикеш",
+        "Дорога к предгорьям Гималаев (~5–6 ч). Вечерняя Ганга-арти на Тривени-гхате. Ночь в Ришикеше."
+      ],
+      [
+        "День 3 · 5 апр",
+        "Ашрамы и пещеры Ришикеша",
+        "Ашрам «Битлз», мосты, медитативная пещера Васиштхи на берегу Ганги. Ночь в Ришикеше."
+      ],
+      [
+        "День 4 · 6 апр",
+        "Девпраяг — место рождения Ганги",
+        "Живописная дорога к слиянию Алакнанды и Бхагиратхи. Знакомство с лагерями ахкар близ Харидвара. Ночь в Ришикеше."
+      ],
+      [
+        "День 5 · 7 апр",
+        "Харидвар — Ардх-Кумбха Снан (Нав Самватсар)",
+        "Организованный выезд на официальное омовение Нав Самватсар (Новый год по индуистскому календарю) — торжественно и значительно спокойнее пикового дня 14 апреля. Вечерняя арти на Хар-ки-Паури. Ночь в Ришикеше."
+      ],
+      [
+        "День 6 · 8 апр",
+        "Горный курорт Массури",
+        "Подъём в прохладные гималайские кедры (2 000 м), панорамные смотровые и закат. Ночь в Массури."
+      ],
+      [
+        "День 7 · 9 апр",
+        "Хребты Гархвала и виды на пики",
+        "Утренняя прогулка с видами на снежные хребты, пик Джорджа Эвереста. Ночь в Массури/Дехрадуне."
+      ],
+      [
+        "День 8 · 10 апр",
+        "Возвращение в Дели",
+        "Спуск в Дехрадун и переезд/поезд в Дели (~5–6 ч). Ночь в Дели."
+      ],
+      [
+        "День 9 · 11 апр",
+        "Вылет из Дели",
+        "Завтрак и трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "himachal-roerich-2027-05",
+    "approx_rub_twin": 83000,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1200,
+    "price_5star_usd": 1720
   },
   {
-    "id": "DEP-HP-2027-05",
-    "sku": "IPG-G04-2027",
-    "num": "4",
+    "departure_id": "DEP-HP-2027-05",
+    "tour_code": "IND-17",
     "slug": "himachal-roerich-2027-05",
+    "linked_private_slugs": [
+      "himachal-toy-train-tour-8-days",
+      "himachal-golden-temple-tour-9-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "himachal",
+    "region_en": "Himachal Pradesh",
+    "region_ru": "Химачал-Прадеш",
+    "collections": [
+      "himalayan-escapes"
+    ],
+    "month": "2027-05",
+    "month_en": "May 2027",
+    "month_ru": "Май 2027",
+    "title_en": "Himachal & Roerich Valley: Shimla, Naggar, Manali & Dharamshala",
+    "title_ru": "Химачал и долина Рериха: Шимла, Наггар, Манали и Дхарамсала",
+    "dates_en": "Sat 1 – Mon 10 May 2027",
+    "dates_ru": "Сб 1 – Пн 10 май 2027",
     "start_date": "2027-05-01",
     "end_date": "2027-05-10",
     "days": 10,
     "nights": 9,
-    "season": "spring",
-    "tag_type": "main",
-    "region_en": "Shimla · Naggar · Manali · McLeod Ganj",
-    "region_ru": "Шимла · Наггар · Манали · Маклеод Гандж",
-    "dates_en": "Sat 1 – Mon 10 May 2027",
-    "dates_ru": "1–10 мая 2027",
-    "title_en": "Himachal & Roerich Valley: Shimla, Naggar, Manali & Dharamshala",
-    "title_ru": "Химачал и долина Рерихов: Шимла, Наггар, Манали и Дхарамсала",
-    "short_en": "Himachal & Roerich Valley",
-    "short_ru": "Химачал и долина Рерихов",
-    "summary_en": "Timed across Russia's May holidays (1–3 & 8–10 May — only 4 leave days for a 10-day Himalayan trip). Roerich Estate in Naggar, Kath-Kuni architecture, colonial Shimla and Little Lhasa.",
-    "summary_ru": "Даты охватывают майские праздники (1–3 и 8–10 мая — всего 4 дня отпуска на 10 дней пути). Усадьба Рерихов в Наггаре, зодчество катх-куни, Шимла и Дхарамсала.",
-    "badge_en": "RU May Holidays",
-    "badge_ru": "Майские праздники",
-    "price_3": 1200,
-    "price_4": 1425,
-    "price_5": 2010,
-    "single_supp": 360,
+    "price_twin_usd": 1200,
+    "single_supplement_usd": 360,
     "deposit_pct": 15,
+    "deposit_usd": 180,
+    "hotel_tier_en": "3★ Comfort Hotels (B&B, twin share)",
+    "hotel_tier_ru": "Отели 3★ с завтраком (двухместное размещение)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-04-16",
-    "gonogo_legacy_note": "2027-03-15",
-    "accent": "#2d4c3b",
-    "highlights_en": [
-      "International Roerich Memorial Trust estate & art gallery in Naggar",
-      "Traditional Kath-Kuni timber-and-stone construction at Naggar Castle",
-      "Colonial hill-station heritage in Shimla & cedar temples around Manali",
-      "Tibetan Buddhist monasteries and Dhauladhar ridge views in McLeod Ganj"
+    "min_group_size": 6,
+    "sales_open_date": "2026-12-26",
+    "go_no_go_date": "2027-03-15",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to DEL excluded. Return options from Kangra/Dharamshala (DHM) or Chandigarh (IXC) to DEL (~1h15m). Note: Delhi–Kullu (KUU) flights remain suspended since late Oct 2026 — route runs smoothly overland via Shimla/Mandi.",
+    "flights_note_ru": "Международные перелёты в Дели не включены. Обратно удобно вылетать из Дхарамсалы (DHM) или Чандигарха (IXC) в Дели (~1 ч 15 мин). Рейсы Дели–Куллу (KUU) приостановлены с конца октября 2026 г. — едем по живописной горной дороге через Шимлу и Манди.",
+    "image": "images/monuments/naggar_roerich_estate_01.jpeg",
+    "summary_en": "Timed squarely across Russia's May holidays (1–3 & 8–10 May — only 4 leave days for a 10-day trip). Clear spring views over Kullu Valley, Roerich Estate in Naggar, colonial Shimla and Little Lhasa.",
+    "summary_ru": "Идеально ложится на майские праздники 1–3 и 8–10 мая (всего 4 дня отпуска на 10-дневное путешествие). Ясная весна в долине Куллу, усадьба Рерихов в Наггаре, Шимла и Дхарамсала.",
+    "highlight_tag_en": "Russian May Holidays (4 Leave Days)",
+    "highlight_tag_ru": "Майские праздники (4 дня отпуска)",
+    "included_en": [
+      "Hill-rated AC Tempo Traveller (6–12 guests) with mountain driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ mountain hotels with breakfast (twin share)",
+      "All monument, castle, museum & Roerich Estate entry fees",
+      "Bottled water during drives"
     ],
-    "highlights_ru": [
-      "Усадьба и мемориальный комплекс Николая и Святослава Рерихов в Наггаре",
-      "Традиционное гималайское зодчество катх-куни (замок Наггар)",
-      "Колониальное наследие Шимлы и деревянные храмы долины Куллу / Манали",
-      "Тибетские монастыри и панорамы хребта Дхауладхар в Маклеод Гандж"
+    "included_ru": [
+      "Горный Tempo Traveller с кондиционером (6–12 чел.) и опытным водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в горных отелях 3★ с завтраками (twin)",
+      "Все билеты: замки, музеи, усадьба Рерихов, монастыри",
+      "Питьевая вода в дороге"
     ],
-    "itinerary_note_en": "10 days / 9 nights · Bring light warm layers for crisp mornings and evenings at altitude.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Рекомендуются лёгкие тёплые слои для прохладного утра и вечера в горах."
+    "itinerary_en": [
+      [
+        "Day 1 · 1 May",
+        "Delhi to Shimla",
+        "Early departure via Chandigarh into pine-scented Shimla (~7–8 hrs). Evening Mall Road stroll. Overnight Shimla."
+      ],
+      [
+        "Day 2 · 2 May",
+        "Colonial Shimla",
+        "Viceregal Lodge, Christ Church, Jakhu Hill and The Ridge. Overnight Shimla."
+      ],
+      [
+        "Day 3 · 3 May",
+        "Shimla to Kullu Valley (Naggar)",
+        "Scenic drive past Pandoh Dam & Bhootnath Temple in Mandi into Kullu Valley. Overnight Naggar."
+      ],
+      [
+        "Day 4 · 4 May",
+        "Nicholas Roerich Estate & Naggar Castle",
+        "Unhurried day at Roerich Art Gallery & Urusvati Institute, Naggar Castle and Tripura Sundari Temple. Overnight Naggar."
+      ],
+      [
+        "Day 5 · 5 May",
+        "Manali & Vashisht Springs",
+        "Cedar forest Hadimba Devi Temple, Vashisht hot springs and Solang Valley mountain outlook. Overnight Manali/Naggar."
+      ],
+      [
+        "Day 6 · 6 May",
+        "Drive to Bir (Optional Paragliding)",
+        "Picturesque Kangra Valley drive (~6–7 hrs). Optional tandem paragliding at Bir-Billing. Overnight Bir."
+      ],
+      [
+        "Day 7 · 7 May",
+        "Dharamshala & McLeod Ganj",
+        "Tsuglagkhang Complex (Dalai Lama temple), Tibetan craft markets and St. John in the Wilderness. Overnight Dharamshala."
+      ],
+      [
+        "Day 8 · 8 May",
+        "Norbulingka & Tibet Museum",
+        "Traditional Tibetan art workshops at Norbulingka Institute and calm valley views. Overnight Dharamshala."
+      ],
+      [
+        "Day 9 · 9 May",
+        "Descend via Amritsar / Chandigarh or Fly",
+        "Road drive to Amritsar (Golden Temple option) or Kangra Airport transfer to Delhi. Overnight Delhi/Amritsar."
+      ],
+      [
+        "Day 10 · 10 May",
+        "Departure from Delhi",
+        "Morning transfer to DEL Airport for flights home."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 1 мая",
+        "Из Дели в Шимлу",
+        "Ранний выезд через Чандигарх в сосновую Шимлу (~7–8 ч). Вечерняя прогулка по Молл-роуд. Ночь в Шимле."
+      ],
+      [
+        "День 2 · 2 мая",
+        "Колониальная Шимла",
+        "Резиденция вице-короля, Церковь Христа, холм Джакху и Ридж. Ночь в Шимле."
+      ],
+      [
+        "День 3 · 3 мая",
+        "Долина Куллу и Наггар",
+        "Дорога через Манди (храм Бхутнатх) и плотину Пандох в долину Куллу. Ночь в Наггаре."
+      ],
+      [
+        "День 4 · 4 мая",
+        "Усадьба Рерихов и замок Наггар",
+        "Неторопливый день: дом-музей и институт Урусвати Н. К. Рериха, замок Наггар, храм Трипура Сундари. Ночь в Наггаре."
+      ],
+      [
+        "День 5 · 5 мая",
+        "Манали и источники Вашишт",
+        "Кедровый храм Хадимба, горячие источники Вашишт и панорамы долины Соланг. Ночь в Манали/Наггаре."
+      ],
+      [
+        "День 6 · 6 мая",
+        "Переезд в Бир (парапланы по желанию)",
+        "Живописная долина Кангра (~6–7 ч). По желанию — тандемный полёт в Бир-Биллинге. Ночь в Бире."
+      ],
+      [
+        "День 7 · 7 мая",
+        "Дхарамсала и Мак-Леод Гандж",
+        "Комплекс Цуглагханг (храм Далай-ламы), тибетский квартал и церковь Св. Иоанна в пустыне. Ночь в Дхарамсале."
+      ],
+      [
+        "День 8 · 8 мая",
+        "Институт Норбулинка и Музей Тибета",
+        "Мастерские тибетских искусств в Норбулинке и виды на хребет Дхауладхар. Ночь в Дхарамсале."
+      ],
+      [
+        "День 9 · 9 мая",
+        "Возвращение в Дели",
+        "Трансфер в аэропорт Кангра (DHM) или дорога в Чандигарх/Амритсар (опция Золотого храма) и переезд в Дели. Ночь в Дели."
+      ],
+      [
+        "День 10 · 10 мая",
+        "Вылет из Дели",
+        "Трансфер в аэропорт DEL к обратному рейсу."
+      ]
+    ],
+    "next_departure_slug": "kullu-dussehra-roerich-2027-10",
+    "approx_rub_twin": 99600,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1425,
+    "price_5star_usd": 2010
   },
   {
-    "id": "DEP-SPITI-2027-06",
-    "sku": "IPG-G05-2027",
-    "num": "5",
+    "departure_id": "DEP-SPITI-2027-06",
+    "tour_code": "IND-16",
     "slug": "spiti-kinnaur-2027-06",
+    "linked_private_slugs": [
+      "himachal-toy-train-tour-8-days"
+    ],
+    "is_addon": false,
+    "optional": true,
+    "region": "himachal",
+    "region_en": "Himachal Pradesh",
+    "region_ru": "Химачал-Прадеш",
+    "collections": [
+      "himalayan-escapes"
+    ],
+    "month": "2027-06",
+    "month_en": "June 2027",
+    "month_ru": "Июнь 2027",
+    "title_en": "Spiti & Kinnaur Valley (Clockwise Loop) — Optional",
+    "title_ru": "Спити и Киннаур (кольцевой маршрут) — дополнительный",
+    "dates_en": "Fri 11 – Sun 20 Jun 2027",
+    "dates_ru": "Пт 11 – Вс 20 июн 2027",
     "start_date": "2027-06-11",
     "end_date": "2027-06-20",
     "days": 10,
     "nights": 9,
-    "season": "summer",
-    "tag_type": "main",
-    "region_en": "Kinnaur · Tabo · Kaza · Key Monastery (Clockwise)",
-    "region_ru": "Киннаур · Табо · Каза · монастырь Ки",
-    "dates_en": "Fri 11 – Sun 20 Jun 2027",
-    "dates_ru": "11–20 июн 2027",
-    "title_en": "Spiti & Kinnaur Valley (Clockwise Loop) — Optional",
-    "title_ru": "Долины Спити и Киннаур (кольцевой маршрут · опция)",
-    "short_en": "Spiti & Kinnaur Loop",
-    "short_ru": "Спити и Киннаур",
-    "summary_en": "Rare Russian-guided trans-Himalayan expedition across Kinnaur apple valleys, Key & Tabo monasteries and high-altitude Spiti before July monsoon rains.",
-    "summary_ru": "Трансгималайское кольцо до начала июльских муссонов: яблоневые долины Киннаура, древние монастыри Табо и Ки, высокогорное плато Спити.",
-    "badge_en": "Optional · RU 12–14 Jun",
-    "badge_ru": "Опция · 12–14 июн",
-    "price_3": 1275,
-    "price_4": 1500,
-    "price_5": null,
-    "single_supp": 385,
+    "price_twin_usd": 1275,
+    "single_supplement_usd": 380,
     "deposit_pct": 15,
+    "deposit_usd": 191,
+    "hotel_tier_en": "3★ Mountain Hotels & Guesthouses (B&B)",
+    "hotel_tier_ru": "Горные отели и гестхаусы 3★ (B&B)",
     "seats_total": 10,
     "seats_left": 10,
-    "min_guests": 6,
-    "gonogo_15d": "2027-05-27",
-    "gonogo_legacy_note": "2027-04-15",
-    "accent": "#4a5360",
-    "highlights_en": [
-      "Gradual clockwise altitude ascent via Kinnaur to reduce acclimatization stress",
-      "UNESCO-candidate Tabo Monastery mud-brick frescoes & cliffside Key Monastery",
-      "High-altitude Himalayan desert passes and Tibetan-border villages",
-      "Capped at 10 guests for hill-rated SUV / Tempo Traveller comfort"
+    "min_group_size": 6,
+    "sales_open_date": "2027-03-01",
+    "go_no_go_date": "2027-04-15",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Fast high-altitude pace",
+    "pace_ru": "Высокогорный активный темп",
+    "flights_included": false,
+    "flights_note_en": "Runs clockwise (Shimla → Kinnaur → Kaza → Kunzum Pass → Manali) for gradual acclimatization. Kunzum Pass (4,551 m) opens late May/early June; Plan B returns via Kinnaur if late snow occurs.",
+    "flights_note_ru": "Маршрут идёт по часовой стрелке (Шимла → Киннаур → Каза → Кунзум → Манали) для плавной акклиматизации. Перевал Кунзум (4 551 м) обычно открывается в конце мая — начале июня; резервный план — возврат через Киннаур.",
+    "image": "images/monuments/manali_solang_valley_01.jpeg",
+    "summary_en": "Rare Russian-guided trans-Himalayan expedition across Kinnaur apple valleys, Key & Tabo monasteries, and high-altitude Spiti. Timed for Russia's 12–14 June holiday before July rains.",
+    "summary_ru": "Редкая высокогорная экспедиция: долины Киннаура, монастыри Ки и Табо, пустынное плато Спити. Даты совпадают с праздником 12–14 июня, до июльских дождей.",
+    "highlight_tag_en": "Optional · Russian 12–14 Jun Break",
+    "highlight_tag_ru": "Опция · 12–14 июня",
+    "included_en": [
+      "2× Toyota Innova Crysta SUVs (high-altitude safe)",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ mountain hotels/homestays with breakfast",
+      "Monastery entries & protected-area permits",
+      "Bottled water & emergency oxygen kit"
     ],
-    "highlights_ru": [
-      "Плавный подъём по часовой стрелке через Киннаур для мягкой акклиматизации",
-      "Древний монастырь Табо (фрески) и скальный монастырь Ки",
-      "Высокогорные перевалы и селения тибетского пограничья",
-      "Камерный состав до 10 участников для комфорта на горных дорогах"
+    "included_ru": [
+      "2 внедорожника Toyota Innova Crysta (для горных дорог)",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в горных отелях 3★ с завтраками",
+      "Билеты в монастыри и разрешения",
+      "Вода и кислородный баллон на всякий случай"
     ],
-    "itinerary_note_en": "10 days / 9 nights · High-altitude terrain (up to ~4,500 m); doctor clearance advised for cardiac/respiratory conditions.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Высокогорье (до ~4 500 м); при сердечно-сосудистых и дыхательных особенностях рекомендуется консультация врача."
+    "itinerary_en": [
+      [
+        "Day 1 · 11 Jun",
+        "Delhi to Shimla",
+        "Overland drive to Shimla (~7–8 hrs). Overnight Shimla."
+      ],
+      [
+        "Day 2 · 12 Jun",
+        "Shimla to Sangla / Chitkul",
+        "Scenic Sutlej valley drive into Kinnaur. Overnight Sangla."
+      ],
+      [
+        "Day 3 · 13 Jun",
+        "Kalpa & Kinner Kailash Views",
+        "Morning at Chitkul border village, then Kalpa cliff views. Overnight Kalpa."
+      ],
+      [
+        "Day 4 · 14 Jun",
+        "Kalpa to Nako & Tabo",
+        "Enter rain-shadow desert; visit Nako Lake & 1,000-year-old Tabo Monastery. Overnight Tabo."
+      ],
+      [
+        "Day 5 · 15 Jun",
+        "Dhankar & Kaza",
+        "Clifftop Dhankar Monastery and Pin Valley detour to Kaza. Overnight Kaza."
+      ],
+      [
+        "Day 6 · 16 Jun",
+        "Key Monastery, Kibber & Langza",
+        "Key Gompa, Chicham Bridge, high-altitude villages & fossil plateau. Overnight Kaza."
+      ],
+      [
+        "Day 7 · 17 Jun",
+        "Kunzum Pass to Chandratal / Manali",
+        "Cross Kunzum La (4,551 m) via Atal Tunnel to Manali (Kinnaur return if snow-closed). Overnight Manali."
+      ],
+      [
+        "Day 8 · 18 Jun",
+        "Manali Rest & Naggar",
+        "Hot springs, Hadimba Temple, Roerich Estate stop. Overnight Manali/Mandi."
+      ],
+      [
+        "Day 9 · 19 Jun",
+        "Return to Delhi",
+        "Full scenic descent to Chandigarh and Delhi. Overnight Delhi."
+      ],
+      [
+        "Day 10 · 20 Jun",
+        "Departure",
+        "Transfer to DEL Airport."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 11 июн",
+        "Дели — Шимла",
+        "Переезд в Шимлу (~7–8 ч). Ночь в Шимле."
+      ],
+      [
+        "День 2 · 12 июн",
+        "Шимла — Сангла",
+        "Въезд в долину Киннаур вдоль реки Сатледж. Ночь в Сангле."
+      ],
+      [
+        "День 3 · 13 июн",
+        "Читкул и Кальпа",
+        "Приграничная деревня Читкул и панорама пика Киннер-Кайлаш в Кальпе. Ночь в Кальпе."
+      ],
+      [
+        "День 4 · 14 июн",
+        "Нако и монастырь Табо",
+        "Высокогорная пустыня, озеро Нако и тысячелетний монастырь Табо. Ночь в Табо."
+      ],
+      [
+        "День 5 · 15 июн",
+        "Дханкар и Каза",
+        "Скальный монастырь Дханкар и приезд в Казу. Ночь в Казе."
+      ],
+      [
+        "День 6 · 16 июн",
+        "Монастырь Ки, Киббер и Лангза",
+        "Знаменитая гомпа Ки, мост Чичам и высокогорные деревни. Ночь в Казе."
+      ],
+      [
+        "День 7 · 17 июн",
+        "Перевал Кунзум — Манали",
+        "Переезд через перевал Кунзум (4 551 м) и тоннель Атала в Манали (или резервный возврат через Киннаур). Ночь в Манали."
+      ],
+      [
+        "День 8 · 18 июн",
+        "Отдых в Манали и Наггар",
+        "Источники Вашишт, храм Хадимба, Наггар. Ночь в Манали/Манди."
+      ],
+      [
+        "День 9 · 19 июн",
+        "Возвращение в Дели",
+        "Спуск в Чандигарх и переезд в Дели. Ночь в Дели."
+      ],
+      [
+        "День 10 · 20 июн",
+        "Вылет",
+        "Трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "ladakh-leh-pangong-2027-07",
+    "approx_rub_twin": 105800,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1500,
+    "price_5star_usd": 2085
   },
   {
-    "id": "DEP-LAD-2027-07",
-    "sku": "IPG-G06-2027",
-    "num": "6",
-    "slug": "ladakh-leh-nubra-pangong-2027-07",
+    "departure_id": "DEP-LAD-2027-07",
+    "tour_code": "IND-16",
+    "slug": "ladakh-leh-pangong-2027-07",
+    "linked_private_slugs": [
+      "himachal-toy-train-tour-8-days",
+      "darjeeling-gangtok-tour-5-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "ladakh",
+    "region_en": "Ladakh",
+    "region_ru": "Ладакх",
+    "collections": [
+      "himalayan-escapes"
+    ],
+    "month": "2027-07",
+    "month_en": "July 2027",
+    "month_ru": "Июль 2027",
+    "title_en": "Ladakh: Leh, Nubra Valley & Pangong Lake (Monsoon-Proof)",
+    "title_ru": "Ладакх: Лех, долина Нубра и озеро Пангонг (без муссонов)",
+    "dates_en": "Sat 17 – Mon 26 Jul 2027",
+    "dates_ru": "Сб 17 – Пн 26 июл 2027",
     "start_date": "2027-07-17",
     "end_date": "2027-07-26",
     "days": 10,
     "nights": 9,
-    "season": "summer",
-    "tag_type": "main",
-    "region_en": "Leh · Nubra Valley · Pangong Lake (Fly-In)",
-    "region_ru": "Лех · долина Нубра · озеро Пангонг (авиа)",
-    "dates_en": "Sat 17 – Mon 26 Jul 2027",
-    "dates_ru": "17–26 июл 2027",
-    "title_en": "Ladakh: Leh, Nubra Valley & Pangong Lake (Monsoon-Proof)",
-    "title_ru": "Ладакх: Лех, долина Нубра и озеро Пангонг (без муссонов)",
-    "short_en": "Ladakh Fly-In",
-    "short_ru": "Ладакх (авиа)",
-    "summary_en": "India's summer Himalayan window shielded from monsoon rain. Includes Inner Line Permits, monastery fees and 2–3 Toyota Innova Crystas.",
-    "summary_ru": "Единственное летнее окно Индии в дождевой тени Гималаев. Включены пропуска Inner Line, сборы монастырей и внедорожники Toyota Innova Crysta.",
-    "badge_en": "Monsoon-Proof · Permits Incl.",
-    "badge_ru": "Без муссонов · Пропуска вкл.",
-    "price_3": 1575,
-    "price_4": 1800,
-    "price_5": 2385,
-    "single_supp": 470,
+    "price_twin_usd": 1575,
+    "single_supplement_usd": 470,
     "deposit_pct": 15,
+    "deposit_usd": 236,
+    "hotel_tier_en": "3★ Comfort Leh & Valley Hotels (B&B)",
+    "hotel_tier_ru": "Отели 3★ в Лехе, Нубре и у Пангонга (B&B)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-07-02",
-    "gonogo_legacy_note": "2027-05-01",
-    "accent": "#1e4b6b",
-    "highlights_en": [
-      "Dedicated acclimatization rest in Leh (3,500 m) before crossing high passes",
-      "Nubra Valley sand dunes, Diskit Monastery and high-altitude Pangong Tso",
-      "Inner Line Permits & monastery entry fees included in base Land-Only rate",
-      "2–3 Toyota Innova Crystas for reliable mountain comfort (domestic DEL–IXL flight extra)"
+    "min_group_size": 6,
+    "sales_open_date": "2027-03-01",
+    "go_no_go_date": "2027-05-01",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate (acclimatized)",
+    "pace_ru": "Умеренный с акклиматизацией",
+    "flights_included": false,
+    "flights_note_en": "Early morning return flights Delhi (DEL) ↔ Leh (IXL) are excluded — book ONLY after 1 May Go/No-Go confirmation. We strictly fly into Leh in July to avoid Manali–Leh monsoon landslides.",
+    "flights_note_ru": "Утренние авиабилеты Дели (DEL) ↔ Лех (IXL) не включены — покупайте ТОЛЬКО после подтверждения выезда 1 мая. В июле летим напрямую в Лех, чтобы избежать муссонных оползней на дороге Манали–Лех.",
+    "image": "images/monuments/gangtok_tsomgo_lake_01.jpeg",
+    "summary_en": "India's only summer Himalayan window shielded from monsoon rain. Updated 2027 price ($1,575 twin share) includes Inner Line Permits, monastery fees, and 2×–3× Toyota Innova Crystas.",
+    "summary_ru": "Единственный регион Гималаев, сухой в июле во время муссонов. В обновлённую цену ($1 575/чел.) включены разрешения Inner Line Permits, входные билеты и внедорожники Toyota Innova Crysta.",
+    "highlight_tag_en": "Monsoon-Proof · Permits Incl.",
+    "highlight_tag_ru": "Без муссонов · Пермиты вкл.",
+    "included_en": [
+      "2×–3× Toyota Innova Crysta mountain SUVs with local Ladakh drivers",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ hotels/camps with breakfast (twin share)",
+      "All Inner Line Permits, Environmental Fees & monastery entries",
+      "Emergency oxygen cylinder in vehicle"
     ],
-    "highlights_ru": [
-      "Продуманная акклиматизация в Лехе (3 500 м) перед высокогорными перевалами",
-      "Песчаные дюны долины Нубра, монастырь Дискит и высокогорное озеро Пангонг",
-      "Пропуска Inner Line и входные сборы монастырей уже включены в цену",
-      "2–3 автомобиля Toyota Innova Crysta (перелёт DEL–IXL оплачивается отдельно)"
+    "included_ru": [
+      "2–3 внедорожника Toyota Innova Crysta с местными водителями",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в отелях 3★ / комфортных кэмпах с завтраками",
+      "Все пермиты Inner Line, экосборы и билеты в монастыри",
+      "Кислородный баллон в машине"
     ],
-    "itinerary_note_en": "10 days / 9 nights · Book domestic DEL–IXL flights only after Go/No-Go confirmation.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Внутренний перелёт Дели–Лех рекомендуется покупать после подтверждения Go/No-Go."
+    "itinerary_en": [
+      [
+        "Day 1 · 17 Jul",
+        "Fly Delhi to Leh (3,500 m)",
+        "Full acclimatization rest day. Light evening walk to Leh Market if comfortable. Overnight Leh."
+      ],
+      [
+        "Day 2 · 18 Jul",
+        "Leh Heritage & Sham Valley",
+        "Leh Palace, Shanti Stupa, Magnetic Hill, Sangam confluence & Alchi/Likir option. Overnight Leh."
+      ],
+      [
+        "Day 3 · 19 Jul",
+        "Indus Valley Monasteries",
+        "Morning prayer chanting at Thiksey, Hemis and Shey monasteries. Overnight Leh."
+      ],
+      [
+        "Day 4 · 20 Jul",
+        "Khardung La to Nubra Valley",
+        "Cross Khardung La pass into Nubra Valley. Diskit Monastery & Hunder sand dunes (Bactrian camels). Overnight Nubra."
+      ],
+      [
+        "Day 5 · 21 Jul",
+        "Turtuk Village Excursion",
+        "Scenic drive along Shyok River to historic Balti village of Turtuk. Overnight Nubra."
+      ],
+      [
+        "Day 6 · 22 Jul",
+        "Nubra to Pangong Lake",
+        "High-altitude drive via Shyok River route to turquoise Pangong Tso (4,225 m). Overnight Pangong."
+      ],
+      [
+        "Day 7 · 23 Jul",
+        "Pangong Sunrise to Leh",
+        "Morning light on Pangong Lake; return across Chang La pass to Leh. Overnight Leh."
+      ],
+      [
+        "Day 8 · 24 Jul",
+        "Tso Moriri or Leisure / Buffer Day",
+        "Optional monastery painting workshop, Stok Palace or rest buffer. Overnight Leh."
+      ],
+      [
+        "Day 9 · 25 Jul",
+        "Weather Buffer & Farewell Leh",
+        "Free morning for local crafts, Ladakhi dinner recommendation. Overnight Leh."
+      ],
+      [
+        "Day 10 · 26 Jul",
+        "Fly Leh to Delhi",
+        "Early morning transfer to Leh Airport (IXL) for return flight to Delhi."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 17 июл",
+        "Перелёт Дели — Лех (3 500 м)",
+        "Полный день отдыха для акклиматизации. Вечером лёгкая прогулка по рынку Леха. Ночь в Лехе."
+      ],
+      [
+        "День 2 · 18 июл",
+        "Дворец Леха и долина Шам",
+        "Дворец Леха, ступа Шанти, Магнитный холм, слияние Инда и Занскара. Ночь в Лехе."
+      ],
+      [
+        "День 3 · 19 июл",
+        "Монастыри долины Инда",
+        "Утренняя служба в Тикси, монастыри Хемис и Шей. Ночь в Лехе."
+      ],
+      [
+        "День 4 · 20 июл",
+        "Перевал Кхардунг-Ла — долина Нубра",
+        "Перевал Кхардунг-Ла, монастырь Дискит и песчаные дюны Хундера. Ночь в Нубре."
+      ],
+      [
+        "День 5 · 21 июл",
+        "Поездка в деревню Туртук",
+        "Живописная дорога вдоль реки Шайок в старинную деревню балти Туртук. Ночь в Нубре."
+      ],
+      [
+        "День 6 · 22 июл",
+        "Нубра — озеро Пангонг",
+        "Переезд к высокогорному бирюзовому озеру Пангонг Цо (4 225 м). Ночь у Пангонга."
+      ],
+      [
+        "День 7 · 23 июл",
+        "Рассвет на Пангонге и возвращение в Лех",
+        "Утренние краски озера; перевал Чанг-Ла обратно в Лех. Ночь в Лехе."
+      ],
+      [
+        "День 8 · 24 июл",
+        "Дворец Сток или запасной день",
+        "Дворец Сток, знакомство с культурой Ладакха или отдых. Ночь в Лехе."
+      ],
+      [
+        "День 9 · 25 июл",
+        "Свободный день и резерв на погоду",
+        "Свободное время, прощальный ужин (рекомендации). Ночь в Лехе."
+      ],
+      [
+        "День 10 · 26 июл",
+        "Перелёт Лех — Дели",
+        "Ранний трансфер в аэропорт Леха (IXL) к рейсу в Дели."
+      ]
+    ],
+    "next_departure_slug": "kullu-dussehra-roerich-2027-10",
+    "approx_rub_twin": 130700,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1800,
+    "price_5star_usd": 2385
   },
   {
-    "id": "DEP-DUS-2027-10",
-    "sku": "IPG-G07-2027",
-    "num": "7",
+    "departure_id": "DEP-DUS-2027-10",
+    "tour_code": "IND-17",
     "slug": "kullu-dussehra-roerich-2027-10",
+    "linked_private_slugs": [
+      "himachal-toy-train-tour-8-days",
+      "himachal-golden-temple-tour-9-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "himachal",
+    "region_en": "Himachal Pradesh",
+    "region_ru": "Химачал-Прадеш",
+    "collections": [
+      "festivals",
+      "himalayan-escapes"
+    ],
+    "month": "2027-10",
+    "month_en": "October 2027",
+    "month_ru": "Октябрь 2027",
+    "title_en": "Kullu Dussehra & Roerich Valley (Autumn Clear Skies)",
+    "title_ru": "Куллу Дассера и долина Рериха (кристальная осень)",
+    "dates_en": "Wed 6 – Fri 15 Oct 2027",
+    "dates_ru": "Ср 6 – Пт 15 окт 2027",
     "start_date": "2027-10-06",
     "end_date": "2027-10-15",
     "days": 10,
     "nights": 9,
-    "season": "autumn",
-    "tag_type": "main",
-    "region_en": "Delhi · Shimla · Manali · Kullu · Naggar",
-    "region_ru": "Дели · Шимла · Манали · Куллу · Наггар",
-    "dates_en": "Wed 6 – Fri 15 Oct 2027",
-    "dates_ru": "6–15 окт 2027",
-    "title_en": "Kullu Dussehra & Roerich Valley (Autumn Clear Skies)",
-    "title_ru": "Куллу Дашера и долина Рерихов (ясный октябрь)",
-    "short_en": "Kullu Dussehra & Roerich",
-    "short_ru": "Куллу Дашера и Рерихи",
-    "summary_en": "Post-monsoon crystal mountain light paired with the opening Rath Yatra procession of Kullu Dussehra (Vijayadashami Sat 9 Oct), Naggar's Roerich Estate, Manali and Dharamshala.",
-    "summary_ru": "Хрустальное постмуссонное небо Гималаев, торжественное шествие колесниц Куллу Дашера (сб 9 окт), усадьба Рерихов в Наггаре, Манали и Дхарамсала.",
-    "badge_en": "Dussehra Sat 9 Oct 2027",
-    "badge_ru": "Дашера · сб 9 окт",
-    "price_3": 1200,
-    "price_4": 1425,
-    "price_5": 2010,
-    "single_supp": 360,
+    "price_twin_usd": 1200,
+    "single_supplement_usd": 360,
     "deposit_pct": 15,
+    "deposit_usd": 180,
+    "hotel_tier_en": "3★ Comfort Mountain Hotels (B&B)",
+    "hotel_tier_ru": "Горные отели 3★ с завтраком (twin)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-09-21",
-    "gonogo_legacy_note": "2027-08-06",
-    "accent": "#6c4826",
-    "highlights_en": [
-      "Opening Rath Yatra procession of Kullu Dussehra on Vijayadashami (Sat 9 Oct)",
-      "Roerich Estate & Himalayan gallery in autumn light in Naggar",
-      "Traditional wooden temples of Kullu Valley & cedar groves of Manali",
-      "Clear post-monsoon snow-peak panoramas"
+    "min_group_size": 6,
+    "sales_open_date": "2027-06-01",
+    "go_no_go_date": "2027-08-06",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to DEL excluded. Return via Kangra (DHM) or Chandigarh (IXC) → DEL. Delhi–Kullu flights suspended since late Oct 2026 — overland route via Shimla/Mandi.",
+    "flights_note_ru": "Международные перелёты в Дели не включены. Обратно из Дхарамсалы (DHM) или Чандигарха (IXC) в Дели.",
+    "image": "images/monuments/naggar_castle_01.jpeg",
+    "summary_en": "Post-monsoon crystal mountain light paired with the opening Rath Yatra procession of Kullu Dussehra (Vijayadashami Sat 9 Oct), Naggar's Roerich Estate, Manali and Dharamshala.",
+    "summary_ru": "Кристально чистый воздух после муссонов, открытие фестиваля Куллу Дассера с шествием божеств (Виджаядашами Сб 9 окт), усадьба Рерихов в Наггаре, Манали и Дхарамсала.",
+    "highlight_tag_en": "Dussehra Sat 9 Oct 2027",
+    "highlight_tag_ru": "Дассера Сб 9 окт 2027",
+    "included_en": [
+      "Hill-rated AC Tempo Traveller (6–12 guests) with driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ mountain hotels with breakfast (twin share)",
+      "All monument, museum & festival-day logistics",
+      "Bottled water during drives"
     ],
-    "highlights_ru": [
-      "Открывающее шествие Ратх-Ятра праздника Куллу Дашера (сб 9 окт)",
-      "Усадьба Рерихов и галерея в прозрачном осеннем свете Наггара",
-      "Деревянные храмы долины Куллу и кедровые рощи Манали",
-      "Чистейшие послемуссонные виды на заснеженные хребты"
+    "included_ru": [
+      "Горный Tempo Traveller с кондиционером и водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в горных отелях 3★ с завтраками",
+      "Все билеты и сопровождение на празднике Куллу Дассера",
+      "Вода в дороге"
     ],
-    "itinerary_note_en": "10 days / 9 nights · High season in Kullu; early deposit secures boutique rooms.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Высокий сезон в Куллу; ранний депозит закрепляет номера."
+    "itinerary_en": [
+      [
+        "Day 1 · 6 Oct",
+        "Delhi to Shimla",
+        "Drive into clear autumn hills (~7–8 hrs). Evening Mall Road. Overnight Shimla."
+      ],
+      [
+        "Day 2 · 7 Oct",
+        "Colonial Shimla",
+        "Viceregal Lodge, Christ Church & Jakhu Temple. Overnight Shimla."
+      ],
+      [
+        "Day 3 · 8 Oct",
+        "Shimla to Naggar (Kullu Valley)",
+        "Scenic route via Mandi into the golden autumn Kullu Valley. Overnight Naggar."
+      ],
+      [
+        "Day 4 · 9 Oct",
+        "Kullu Dussehra Opening Rath Yatra",
+        "Witness hundreds of Himalayan village deities descend to Dhalpur Maidan for Vijayadashami. Overnight Naggar."
+      ],
+      [
+        "Day 5 · 10 Oct",
+        "Roerich Estate & Naggar Castle",
+        "Unhurried visit to Roerich Art Gallery, Urusvati, Naggar Castle & Tripura Sundari. Overnight Naggar."
+      ],
+      [
+        "Day 6 · 11 Oct",
+        "Manali & Vashisht",
+        "Hadimba Devi Temple, Vashisht hot springs & valley views. Overnight Manali/Naggar."
+      ],
+      [
+        "Day 7 · 12 Oct",
+        "Drive to Bir",
+        "Scenic Kangra Valley transfer; optional paragliding. Overnight Bir."
+      ],
+      [
+        "Day 8 · 13 Oct",
+        "Dharamshala & McLeod Ganj",
+        "Dalai Lama temple complex, Tibetan settlement & Norbulingka. Overnight Dharamshala."
+      ],
+      [
+        "Day 9 · 14 Oct",
+        "Return to Delhi",
+        "Transfer via Kangra Airport (DHM) or road/train via Chandigarh. Overnight Delhi."
+      ],
+      [
+        "Day 10 · 15 Oct",
+        "Departure",
+        "Transfer to DEL Airport."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 6 окт",
+        "Дели — Шимла",
+        "Переезд в осенние предгорья (~7–8 ч). Ночь в Шимле."
+      ],
+      [
+        "День 2 · 7 окт",
+        "Колониальная Шимла",
+        "Резиденция вице-короля, Церковь Христа и холм Джакху. Ночь в Шимле."
+      ],
+      [
+        "День 3 · 8 окт",
+        "Переезд в долину Куллу (Наггар)",
+        "Живописная дорога через Манди. Ночь в Наггаре."
+      ],
+      [
+        "День 4 · 9 окт",
+        "Открытие Куллу Дассера (Ратха-ятра)",
+        "Главное шествие гималайских божеств на поле Дхалпур в день Виджаядашами. Ночь в Наггаре."
+      ],
+      [
+        "День 5 · 10 окт",
+        "Усадьба Рерихов и замок Наггар",
+        "Галерея и усадьба Н. К. Рериха, замок Наггар, храм Трипура Сундари. Ночь в Наггаре."
+      ],
+      [
+        "День 6 · 11 окт",
+        "Манали и Вашишт",
+        "Храм Хадимба, горячие источники Вашишт и виды на снежные вершины. Ночь в Манали/Наггаре."
+      ],
+      [
+        "День 7 · 12 окт",
+        "Переезд в Бир",
+        "Долина Кангра; по желанию парапланеризм. Ночь в Бире."
+      ],
+      [
+        "День 8 · 13 окт",
+        "Дхарамсала и Мак-Леод Гандж",
+        "Храм Далай-ламы, тибетский квартал и институт Норбулинка. Ночь в Дхарамсале."
+      ],
+      [
+        "День 9 · 14 окт",
+        "Возвращение в Дели",
+        "Вылет из Кангры (DHM) или возврат через Чандигарх в Дели. Ночь в Дели."
+      ],
+      [
+        "День 10 · 15 окт",
+        "Вылет",
+        "Трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "himachal-roerich-2027-05",
+    "approx_rub_twin": 99600,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1425,
+    "price_5star_usd": 2010
   },
   {
-    "id": "DEP-DIW-2027-10",
-    "sku": "IPG-G08-2027",
-    "num": "8",
+    "departure_id": "DEP-DIW-2027-10",
+    "tour_code": "IND-10",
     "slug": "diwali-festival-2027-10",
+    "linked_private_slugs": [
+      "golden-triangle-tour-5-days",
+      "golden-triangle-tour-4-days"
+    ],
+    "is_addon": false,
+    "optional": true,
+    "region": "north-india",
+    "region_en": "North India",
+    "region_ru": "Северная Индия",
+    "collections": [
+      "festivals",
+      "royal-fortresses"
+    ],
+    "month": "2027-10",
+    "month_en": "October 2027",
+    "month_ru": "Октябрь 2027",
+    "title_en": "Diwali Festival Circuit: Golden Triangle & Festival of Lights (Opt.)",
+    "title_ru": "Дивали: Золотой треугольник и Праздник огней (опция)",
+    "dates_en": "Tue 26 Oct – Wed 3 Nov 2027",
+    "dates_ru": "Вт 26 окт – Ср 3 ноя 2027",
     "start_date": "2027-10-26",
     "end_date": "2027-11-03",
     "days": 9,
     "nights": 8,
-    "season": "autumn",
-    "tag_type": "main",
-    "region_en": "Delhi · Jaipur · Abhaneri · Agra",
-    "region_ru": "Дели · Джайпур · Абханери · Агра",
-    "dates_en": "Tue 26 Oct – Wed 3 Nov 2027",
-    "dates_ru": "26 окт – 3 ноя 2027",
-    "title_en": "Diwali Festival Circuit: Golden Triangle & Festival of Lights (Opt.)",
-    "title_ru": "Дивали: Золотой треугольник и праздник огней (опция)",
-    "short_en": "Diwali Festival Circuit",
-    "short_ru": "Фестиваль Дивали",
-    "summary_en": "Experience Jaipur's illuminated Pink City bazaars on Diwali night (Fri 29 Oct 2027), alongside Dhanteras (27 Oct), Taj Mahal sunrise and Old Delhi.",
-    "summary_ru": "Праздничная иллюминация базаров Джайпура в ночь Дивали (пт 29 окт 2027), Дхантерас в Дели (27 окт), Чанд-Баори и рассвет у Тадж-Махала.",
-    "badge_en": "Optional · Diwali Fri 29 Oct",
-    "badge_ru": "Опция · Дивали 29 окт",
-    "price_3": 1125,
-    "price_4": 1325,
-    "price_5": 1845,
-    "single_supp": 340,
+    "price_twin_usd": 1125,
+    "single_supplement_usd": 340,
     "deposit_pct": 15,
+    "deposit_usd": 169,
+    "hotel_tier_en": "3★ Comfort Hotels (B&B, twin share)",
+    "hotel_tier_ru": "Отели 3★ с завтраком (twin)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-10-11",
-    "gonogo_legacy_note": "2027-08-26",
-    "accent": "#5f4120",
-    "highlights_en": [
-      "Dhanteras lights in Old Delhi (27 Oct) & Diwali night illuminations in Jaipur (29 Oct)",
-      "Amber Fort, Jal Mahal, City Palace, Jaigarh & Nahargarh forts",
-      "Chand Baori stepwell (Abhaneri) & Fatehpur Sikri en route to Agra",
-      "Sunrise Taj Mahal, Agra Fort, Mehtab Bagh sunset & Baby Taj"
+    "min_group_size": 6,
+    "sales_open_date": "2027-06-01",
+    "go_no_go_date": "2027-08-26",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (Russian small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to DEL excluded. Full AC overland Golden Triangle circuit — no domestic flights required. Personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide).",
+    "flights_note_ru": "Международные перелёты в Дели не включены. Внутренние перелёты не нужны — весь маршрут на комфортном транспорте с кондиционером. Выезд проводится лично Викрамджитом Сингхом (всеиндийская лицензия IITG).",
+    "image": "images/monuments/jaipur_hawa_mahal_01.jpeg",
+    "summary_en": "Experience Jaipur's illuminated Pink City bazaars on Diwali night (Fri 29 Oct 2027), alongside Dhanteras (27 Oct), Taj Mahal sunrise and Old Delhi.",
+    "summary_ru": "Сияющие огнями дворцы и базары Джайпура в ночь Дивали (Пт 29 окт 2027), Дхантерас (27 окт), рассвет у Тадж-Махала и Старый Дели.",
+    "highlight_tag_en": "Optional · Diwali Fri 29 Oct",
+    "highlight_tag_ru": "Опция · Дивали Пт 29 окт",
+    "included_en": [
+      "AC Tempo Traveller (6–12 guests) with driver",
+      "Personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+      "8 nights 3★ hotels with breakfast (twin share)",
+      "Monument entries & Diwali evening celebration in Jaipur",
+      "Bottled water"
     ],
-    "highlights_ru": [
-      "Огни Дхантераса в Старом Дели (27 окт) и ночь Дивали в Джайпуре (29 окт)",
-      "Форты Амбер, Джайгарх, Нахаргарх, Джал-Махал и Городской дворец",
-      "Ступенчатый колодец Чанд-Баори и Фатехпур-Сикри по пути в Агру",
-      "Рассвет у Тадж-Махала, форт Агры, Мехтаб-Багх и Итимад-уд-Даула"
+    "included_ru": [
+      "Tempo Traveller с кондиционером и водителем",
+      "Лично с Викрамджитом Сингхом (всеиндийский лицензированный гид IITG)",
+      "8 ночей в отелях 3★ с завтраками",
+      "Входные билеты и вечер Дивали в Джайпуре",
+      "Питьевая вода"
     ],
-    "itinerary_days": [
+    "itinerary_en": [
       [
         "Day 1 · 26 Oct",
-        "День 1 · 26 окт",
-        "Arrival in Delhi, transfer & orientation.",
-        "Прилёт в Дели, трансфер и вводная встреча."
+        "Arrival in Delhi",
+        "Transfer & orientation. Overnight Delhi."
       ],
       [
         "Day 2 · 27 Oct",
-        "День 2 · 27 окт",
-        "Dhanteras: Jama Masjid, Chandni Chowk lights, Humayun's Tomb & Qutub Minar.",
-        "Дхантерас: Джама-Масджид, огни Чандни-Чок, гробница Хумаюна и Кутуб-Минар."
+        "Dhanteras in Old & New Delhi",
+        "Jama Masjid, Chandni Chowk festive lights, Humayun's Tomb & Qutub Minar. Overnight Delhi."
       ],
       [
         "Day 3 · 28 Oct",
-        "День 3 · 28 окт",
-        "Drive to Jaipur; illuminated Pink City markets.",
-        "Переезд в Джайпур, вечерняя иллюминация рынков."
+        "Delhi to Jaipur",
+        "Afternoon arrival in illuminated Pink City markets. Overnight Jaipur."
       ],
       [
         "Day 4 · 29 Oct",
-        "День 4 · 29 окт",
-        "Diwali night in Jaipur: Amber Fort, Jal Mahal, City Palace & festive evening.",
-        "Ночь Дивали: Амбер, Джал-Махал, Городской дворец и праздничные огни."
+        "Diwali Night in Jaipur",
+        "Amber Fort, Jal Mahal & City Palace by day; festive Diwali bazaar illuminations & rangoli evening. Overnight Jaipur."
       ],
       [
         "Day 5 · 30 Oct",
-        "День 5 · 30 окт",
-        "Govardhan Puja: Jaigarh, Nahargarh views & relaxed afternoon.",
-        "Говардхан-пуджа: Джайгарх, панорамы Нахаргарха."
+        "Govardhan Puja & Nahargarh",
+        "Jaigarh, Nahargarh views & relaxed afternoon. Overnight Jaipur."
       ],
       [
         "Day 6 · 31 Oct",
-        "День 6 · 31 окт",
-        "Abhaneri Chand Baori stepwell & Fatehpur Sikri en route to Agra.",
-        "Чанд-Баори и Фатехпур-Сикри по пути в Агру."
+        "Abhaneri & Fatehpur Sikri to Agra",
+        "Chand Baori stepwell & Fatehpur Sikri en route to Agra. Overnight Agra."
       ],
       [
         "Day 7 · 1 Nov",
-        "День 7 · 1 ноя",
-        "Sunrise Taj Mahal, Agra Fort & Mehtab Bagh sunset.",
-        "Рассвет у Тадж-Махала, форт Агры и закат в Мехтаб-Багхе."
+        "Taj Mahal & Agra Fort",
+        "Sunrise Taj Mahal, Agra Fort & Mehtab Bagh sunset. Overnight Agra."
       ],
       [
         "Day 8 · 2 Nov",
-        "День 8 · 2 ноя",
-        "Baby Taj (Itimad-ud-Daulah) & return to Delhi.",
-        "Итимад-уд-Даула и возвращение в Дели."
+        "Return to Delhi",
+        "Morning Baby Taj & drive back to Delhi. Overnight Delhi."
       ],
       [
         "Day 9 · 3 Nov",
-        "День 9 · 3 ноя",
-        "Departure transfer to DEL Airport.",
-        "Трансфер в аэропорт Дели (DEL)."
+        "Departure",
+        "Transfer to DEL Airport."
       ]
-    ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 26 окт",
+        "Прибытие в Дели",
+        "Трансфер и отдых. Ночь в Дели."
+      ],
+      [
+        "День 2 · 27 окт",
+        "Дхантерас в Дели",
+        "Джама-масджид, огни Чандни-Чоук, Хумаюн и Кутб-Минар. Ночь в Дели."
+      ],
+      [
+        "День 3 · 28 окт",
+        "Переезд в Джайпур",
+        "Вечерняя прогулка по украшенным базарам Розового города. Ночь в Джайпуре."
+      ],
+      [
+        "День 4 · 29 окт",
+        "Праздник огней Дивали в Джайпуре",
+        "Днём Амбер и Городской дворец; вечером праздничная подсветка и ранголи. Ночь в Джайпуре."
+      ],
+      [
+        "День 5 · 30 окт",
+        "Говардхан-пуджа и Нахаргарх",
+        "Форты Джайгарх и Нахаргарх, неторопливый день. Ночь в Джайпуре."
+      ],
+      [
+        "День 6 · 31 окт",
+        "Абханери и Фатехпур-Сикри",
+        "Колодец Чанд-Баори и Фатехпур-Сикри по дороге в Агру. Ночь в Агре."
+      ],
+      [
+        "День 7 · 1 ноя",
+        "Тадж-Махал и форт Агры",
+        "Рассвет у Тадж-Махала, форт Агры и закат в Мехтаб-Баг. Ночь в Агре."
+      ],
+      [
+        "День 8 · 2 ноя",
+        "Возвращение в Дели",
+        "Итимад-уд-Даула и дорога в Дели. Ночь в Дели."
+      ],
+      [
+        "День 9 · 3 ноя",
+        "Вылет",
+        "Трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "pushkar-fair-rajasthan-2027-11",
+    "approx_rub_twin": 93400,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1325,
+    "price_5star_usd": 1845
   },
   {
-    "id": "DEP-PUSH-2027-11",
-    "sku": "IPG-G09-2027",
-    "num": "9",
+    "departure_id": "DEP-PUSH-2027-11",
+    "tour_code": "IND-18",
     "slug": "pushkar-fair-rajasthan-2027-11",
+    "linked_private_slugs": [
+      "rajasthan-forts-tour-8-days",
+      "rajasthan-tiger-forts-tour-16-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "rajasthan",
+    "region_en": "Rajasthan",
+    "region_ru": "Раджастхан",
+    "collections": [
+      "festivals",
+      "royal-fortresses"
+    ],
+    "month": "2027-11",
+    "month_en": "November 2027",
+    "month_ru": "Ноябрь 2027",
+    "title_en": "Pushkar Camel Fair & Rajasthan (+ Optional Varanasi Dev Deepawali)",
+    "title_ru": "Ярмарка верблюдов в Пушкаре и Раджастхан (+ опция Дев Дипавали в Варанаси)",
+    "dates_en": "Fri 5 – Sun 14 Nov 2027",
+    "dates_ru": "Пт 5 – Вс 14 ноя 2027",
     "start_date": "2027-11-05",
     "end_date": "2027-11-14",
     "days": 10,
     "nights": 9,
-    "season": "autumn",
-    "tag_type": "main",
-    "region_en": "Delhi · Jaipur · Pushkar · Jodhpur · Udaipur",
-    "region_ru": "Дели · Джайпур · Пушкар · Джодхпур · Удайпур",
-    "dates_en": "Fri 5 – Sun 14 Nov 2027",
-    "dates_ru": "5–14 ноя 2027",
-    "title_en": "Pushkar Camel Fair & Rajasthan (+ Varanasi Dev Deepawali Option)",
-    "title_ru": "Ярмарка верблюдов в Пушкаре и Раджастхан (+ модуль Варанаси)",
-    "short_en": "Pushkar Camel Fair",
-    "short_ru": "Ярмарка в Пушкаре",
-    "summary_en": "Aligned with Russia's 4–7 Nov holiday. Full Pushkar Camel Fair around the sacred desert lake (~6–14 Nov), Jaipur, Jodhpur & Udaipur—with optional Varanasi Dev Deepawali extension (13–15 Nov).",
-    "summary_ru": "Синхронизирован с ноябрьскими праздниками (4–7 ноя). Ярмарка верблюдов у озера Пушкар, Джайпур, Джодхпур и Удайпур — плюс доп. модуль Дев Дипавали в Варанаси.",
-    "badge_en": "RU 4–7 Nov · +Varanasi Opt.",
-    "badge_ru": "4–7 ноя · +Варанаси",
-    "price_3": 1325,
-    "price_4": 1550,
-    "price_5": 2135,
-    "single_supp": 395,
+    "price_twin_usd": 1325,
+    "single_supplement_usd": 400,
     "deposit_pct": 15,
+    "deposit_usd": 199,
+    "hotel_tier_en": "3★ Comfort Hotels & Pushkar Camp (B&B)",
+    "hotel_tier_ru": "Отели 3★ и лагерь в Пушкаре (B&B)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-10-21",
-    "gonogo_legacy_note": "2027-09-20",
-    "accent": "#6d3f22",
-    "highlights_en": [
-      "Pushkar Camel Fair atmosphere, Brahma Temple & desert-edge lake ghats",
-      "Royal Rajasthan sequence: Jaipur, Blue City Jodhpur (Mehrangarh) & Lake Udaipur",
-      "Optional split-off to Varanasi Dev Deepawali (13–15 Nov, $390 add-on)",
-      "Peak autumn weather across western India"
+    "min_group_size": 6,
+    "sales_open_date": "2027-06-01",
+    "go_no_go_date": "2027-09-20",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to DEL excluded. Guests adding Varanasi Dev Deepawali (Sat 13–Mon 15 Nov, +$390/pp) leave Jaipur on Sat 13 Nov morning by flight JAI → VNS (excluded) to reach Varanasi ghats before the 17:11–19:48 IST lamp-lighting.",
+    "flights_note_ru": "Перелёты в Дели не включены. Для гостей, добавляющих расширение «Дев Дипавали в Варанаси» (Сб 13 – Пн 15 ноя, +$390/чел.), вылет из Джайпура в Варанаси (JAI → VNS, не включён) утром 13 ноября, чтобы успеть на зажжение ламп на гхатах в 17:11–19:48 IST.",
+    "image": "images/monuments/jaisalmer_sam_sand_dunes_01.jpeg",
+    "summary_en": "Aligned with Russia's 4–7 Nov holiday. Full Pushkar Camel Fair around the desert lake (~6–14 Nov), Jaipur, Jodhpur & Udaipur—with an optional Varanasi Dev Deepawali split-off extension (13–15 Nov).",
+    "summary_ru": "Под праздники 4–7 ноября. Ярмарка верблюдов в Пушкаре (~6–14 ноя), Джайпур, Джодхпур и Удайпур — плюс опциональное расширение «Дев Дипавали в Варанаси» (13–15 ноя).",
+    "highlight_tag_en": "RU 4–7 Nov · +Dev Deepawali Option",
+    "highlight_tag_ru": "4–7 ноя · +опция Дев Дипавали",
+    "included_en": [
+      "AC Tempo Traveller (6–12 guests) with driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ hotels / fair camp with breakfast (twin share)",
+      "All monument entries & Lake Pichola boat ride",
+      "Bottled water"
     ],
-    "highlights_ru": [
-      "Атмосфера ярмарки верблюдов, храм Брахмы и гхаты священного озера Пушкар",
-      "Классика Раджастхана: Джайпур, Мехрангарх в Джодхпуре и озёрный Удайпур",
-      "Опциональный переход на Дев Дипавали в Варанаси (13–15 ноя, +$390)",
-      "Оптимальная осенняя погода Западной Индии"
+    "included_ru": [
+      "Tempo Traveller с кондиционером и водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в отелях 3★ / кэмпе у ярмарки с завтраками",
+      "Все билеты и лодка по озеру Пичола",
+      "Вода в дороге"
     ],
-    "itinerary_note_en": "10 days / 9 nights · High fair-season hotel demand; flights to/from DEL excluded.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Высокий спрос на отели в даты ярмарки; перелёты оплачиваются отдельно."
+    "itinerary_en": [
+      [
+        "Day 1 · 5 Nov",
+        "Arrival in Delhi",
+        "Airport greeting & rest. Overnight Delhi."
+      ],
+      [
+        "Day 2 · 6 Nov",
+        "Delhi to Jaipur",
+        "Old Delhi morning highlight, then drive to Jaipur. Overnight Jaipur."
+      ],
+      [
+        "Day 3 · 7 Nov",
+        "Jaipur Forts & Palaces",
+        "Amber Fort, City Palace, Jantar Mantar & Hawa Mahal. Overnight Jaipur."
+      ],
+      [
+        "Day 4 · 8 Nov",
+        "Jaipur to Pushkar",
+        "Arrive at Pushkar Camel Fairground; sunset desert dunes walk. Overnight Pushkar."
+      ],
+      [
+        "Day 5 · 9 Nov",
+        "Full Day Pushkar Camel Fair",
+        "Brahma Temple, sacred ghats, camel parades, rural crafts & cultural shows. Overnight Pushkar."
+      ],
+      [
+        "Day 6 · 10 Nov",
+        "Pushkar to Jodhpur",
+        "Blue City lanes, Mehrangarh Fort & Jaswant Thada. Overnight Jodhpur."
+      ],
+      [
+        "Day 7 · 11 Nov",
+        "Ranakpur & Kumbhalgarh",
+        "1,444 carved marble pillars at Ranakpur & UNESCO Kumbhalgarh wall. Overnight Kumbhalgarh."
+      ],
+      [
+        "Day 8 · 12 Nov",
+        "Udaipur & Lake Pichola",
+        "City Palace, Jagdish Temple & sunset boat ride (Dev Deepawali add-on guests transfer to JAI/UDR for next morning VNS flight). Overnight Udaipur."
+      ],
+      [
+        "Day 9 · 13 Nov",
+        "Chittorgarh / Pushkar Kartik Eve or Return",
+        "Morning Eklingji/Chittorgarh or flight UDR → DEL; main group returns to Delhi. Overnight Delhi."
+      ],
+      [
+        "Day 10 · 14 Nov",
+        "Kartik Purnima & Departure",
+        "Transfer to DEL Airport for return flights."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 5 ноя",
+        "Прибытие в Дели",
+        "Встреча и отдых. Ночь в Дели."
+      ],
+      [
+        "День 2 · 6 ноя",
+        "Дели — Джайпур",
+        "Утро в Старом Дели и переезд в Джайпур. Ночь в Джайпуре."
+      ],
+      [
+        "День 3 · 7 ноя",
+        "Форты и дворцы Джайпура",
+        "Амбер, Городской дворец, Джантар-Мантар и Хава-Махал. Ночь в Джайпуре."
+      ],
+      [
+        "День 4 · 8 ноя",
+        "Переезд в Пушкар",
+        "Ярмарочная площадь, закат на дюнах. Ночь в Пушкаре."
+      ],
+      [
+        "День 5 · 9 ноя",
+        "Целый день на ярмарке Пушкар",
+        "Храм Брахмы, гхаты озера, парады верблюдов и народные ремёсла. Ночь в Пушкаре."
+      ],
+      [
+        "День 6 · 10 ноя",
+        "Пушкар — Джодхпур",
+        "Голубой город, форт Мехрангарх и Джасвант Тхада. Ночь в Джодхпуре."
+      ],
+      [
+        "День 7 · 11 ноя",
+        "Ранакпур и Кумбхалгарх",
+        "1 444 мраморные колонны Ранакпура и стена Кумбхалгарха (ЮНЕСКО). Ночь в Кумбхалгархе."
+      ],
+      [
+        "День 8 · 12 ноя",
+        "Удайпур и озеро Пичола",
+        "Городской дворец, закатная лодка (гости опции «Дев Дипавали» готовятся к утреннему вылету в Варанаси 13 ноя). Ночь в Удайпуре."
+      ],
+      [
+        "День 9 · 13 ноя",
+        "Возвращение в Дели",
+        "Эклингджи/Читторгарх или переезд/перелёт в Дели. Ночь в Дели."
+      ],
+      [
+        "День 10 · 14 ноя",
+        "Картика Пурнима и вылет",
+        "Трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "varanasi-dev-deepawali-addon-2027-11",
+    "approx_rub_twin": 110000,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1550,
+    "price_5star_usd": 2135
   },
   {
-    "id": "DEP-DDW-2027-11",
-    "sku": "IPG-G09B-2027",
-    "num": "9B",
+    "departure_id": "DEP-DDW-2027-11",
+    "tour_code": "IND-08",
     "slug": "varanasi-dev-deepawali-addon-2027-11",
+    "linked_private_slugs": [
+      "khajuraho-varanasi-tour-4-days",
+      "buddhist-circuit-varanasi-bodh-gaya-tour-5-days",
+      "varanasi-khajuraho-bodh-gaya-tour-7-days"
+    ],
+    "is_addon": true,
+    "optional": true,
+    "region": "varanasi",
+    "region_en": "Varanasi",
+    "region_ru": "Варанаси",
+    "collections": [
+      "festivals",
+      "spiritual-multifaith"
+    ],
+    "month": "2027-11",
+    "month_en": "November 2027",
+    "month_ru": "Ноябрь 2027",
+    "title_en": "Varanasi Dev Deepawali Add-On (Festival of Lamps · 3 Days)",
+    "title_ru": "Расширение: Дев Дипавали в Варанаси (Праздник ламп · 3 дня)",
+    "dates_en": "Sat 13 – Mon 15 Nov 2027",
+    "dates_ru": "Сб 13 – Пн 15 ноя 2027",
     "start_date": "2027-11-13",
     "end_date": "2027-11-15",
     "days": 3,
     "nights": 2,
-    "season": "autumn",
-    "tag_type": "addon",
-    "region_en": "Varanasi · Sarnath (3-Day Add-On)",
-    "region_ru": "Варанаси · Сарнатх (доп. модуль, 3 дн.)",
-    "dates_en": "Sat 13 – Mon 15 Nov 2027",
-    "dates_ru": "13–15 ноя 2027",
-    "title_en": "Varanasi Dev Deepawali Add-On (Festival of Lamps · 3 Days)",
-    "title_ru": "Варанаси: Дев Дипавали — доп. модуль (3 дня)",
-    "short_en": "Varanasi Dev Deepawali",
-    "short_ru": "Варанаси: Дев Дипавали",
-    "summary_en": "Pradoshakal Dev Deepawali evening lighting falls Sat 13 Nov 2027 (17:11–19:48 IST per Drik Panchang) — over a million oil lamps on 84 ghats, plus Kartik Purnima sunrise boat & Sarnath.",
-    "summary_ru": "Точное астрономическое окно Прадошакал: сб 13 ноя 2027 (17:11–19:48 IST) — более миллиона масляных лампадок на 84 гхатах, рассветная лодка и Сарнатх.",
-    "badge_en": "Add-On · Sat 13 Nov 17:11 IST",
-    "badge_ru": "Модуль · сб 13 ноя 17:11 IST",
-    "price_3": 390,
-    "price_4": 440,
-    "price_5": 570,
-    "single_supp": 120,
+    "price_twin_usd": 390,
+    "single_supplement_usd": 115,
     "deposit_pct": 15,
+    "deposit_usd": 59,
+    "hotel_tier_en": "3★ Comfort Varanasi Hotel (B&B, twin share)",
+    "hotel_tier_ru": "Отель 3★ в Варанаси с завтраком (twin)",
     "seats_total": 10,
     "seats_left": 10,
-    "min_guests": 4,
-    "gonogo_15d": "2027-10-29",
-    "gonogo_legacy_note": "2027-09-20",
-    "accent": "#4d2f45",
-    "highlights_en": [
-      "Dev Deepawali evening boat vantage across the illuminated Ganges ghats (13 Nov)",
-      "Kartik Purnima sunrise boat & old-city walking circuit",
-      "Sarnath archaeological site & museum (first sermon of the Buddha)",
-      "Runs with minimum 4 guests (pairs with Pushkar Fair or standalone)"
+    "min_group_size": 4,
+    "sales_open_date": "2027-06-01",
+    "go_no_go_date": "2027-09-20",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Standalone Add-On (RU / EN)",
+    "language_ru": "Опциональное расширение (RU)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "Domestic flights Delhi/Jaipur/Udaipur → Varanasi (VNS) morning Sat 13 Nov (arrive before 14:00!) and VNS → DEL Mon 15 Nov are excluded. Ghat lanes close to cars on Dev Deepawali evening — expect walking to boat boarding.",
+    "flights_note_ru": "Внутренние перелёты Дели/Джайпур/Удайпур → Варанаси (VNS) утром 13 ноября (прилёт до 14:00!) и VNS → DEL 15 ноября не включены. Вечером Дев Дипавали подъезды к гхатам перекрываются — к причалу идём пешком.",
+    "image": "images/monuments/varanasi_dashashwamedh_ghat_01.jpeg",
+    "summary_en": "Exact astronomical timing: Pradoshakal Dev Deepawali evening lighting falls Sat 13 Nov 2027 (17:11–19:48 IST per Drik Panchang) — over a million oil lamps on 84 ghats, plus Kartik Purnima sunrise boat & Sarnath.",
+    "summary_ru": "Точная дата праздника: вечернее зажжение более миллиона лампад (Прадошакал) проходит в субботу 13 ноября 2027 г. (17:11–19:48 IST). Также в программе рассветная лодка Картика Пурнима и Сарнатх.",
+    "highlight_tag_en": "Add-On · Sat 13 Nov 17:11 IST",
+    "highlight_tag_ru": "Адд-он · Сб 13 ноя 17:11 IST",
+    "included_en": [
+      "AC local vehicle + airport transfers in Varanasi",
+      "Personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+      "2 nights 3★ hotel with breakfast (twin share)",
+      "Reserved Dev Deepawali evening boat ride + sunrise boat",
+      "Sarnath & temple entry tickets"
     ],
-    "highlights_ru": [
-      "Вечерняя лодка в разгар Дев Дипавали вдоль подсвеченных гхатов Ганга (13 ноя)",
-      "Рассветная прогулка на лодке в Картик Пурнима и кварталы старого города",
-      "Сарнатх — место первой проповеди Будды",
-      "Минимум 4 участника (можно присоединить к Пушкару или поехать отдельно)"
+    "included_ru": [
+      "Кондиционированный транспорт и трансферы в Варанаси",
+      "Лично с Викрамджитом Сингхом (всеиндийский лицензированный гид IITG)",
+      "2 ночи в отеле 3★ с завтраками (twin)",
+      "Бронь лодки на вечер Дев Дипавали + рассветная лодка",
+      "Входные билеты в Сарнатх и храмы"
     ],
-    "itinerary_note_en": "3 days / 2 nights · Flights to/from Varanasi (VNS) excluded.",
-    "itinerary_note_ru": "3 дня / 2 ночи · Авиабилеты до/из Варанаси (VNS) не включены."
+    "itinerary_en": [
+      [
+        "Day 1 · 13 Nov (Dev Deepawali)",
+        "Arrival & Millions of Lamps on the Ganges",
+        "Arrive VNS before 14:00. Hotel check-in, afternoon walk to ghats, reserved evening boat ride past Dashashwamedh Ghat during Pradoshakal Dev Deepawali (17:11–19:48 IST) and grand Maha Aarti. Overnight Varanasi."
+      ],
+      [
+        "Day 2 · 14 Nov (Kartik Purnima)",
+        "Sunrise Boat, Kashi Vishwanath & Sarnath",
+        "Pre-dawn holy bath atmosphere along the riverfront, Kashi Vishwanath Corridor exterior/visit, and afternoon excursion to Buddhist Sarnath (Dhamek Stupa & museum). Overnight Varanasi."
+      ],
+      [
+        "Day 3 · 15 Nov",
+        "Departure from Varanasi",
+        "Breakfast and airport transfer to Varanasi Airport (VNS) for return flight to Delhi."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 13 ноя (Дев Дипавали)",
+        "Прибытие и миллион лампад на Ганге",
+        "Прилёт в VNS до 14:00. Заселение, выход к гхатам и забронированная вечерняя прогулка на лодке в Прадошакал (17:11–19:48 IST) вдоль сияющих гхатов и главной Маха-Арти. Ночь в Варанаси."
+      ],
+      [
+        "День 2 · 14 ноя (Картика Пурнима)",
+        "Рассветная лодка, Каши Вишванатх и Сарнатх",
+        "Утренняя лодка в полнолуние, прогулка у коридора Каши Вишванатх и поездка в буддийский Сарнатх (ступа Дхамек и музей). Ночь в Варанаси."
+      ],
+      [
+        "День 3 · 15 ноя",
+        "Вылет из Варанаси",
+        "Завтрак и трансфер в аэропорт VNS к рейсу в Дели."
+      ]
+    ],
+    "next_departure_slug": "pushkar-fair-rajasthan-2027-11",
+    "approx_rub_twin": 32400,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 440,
+    "price_5star_usd": 570
   },
   {
-    "id": "DEP-NYE-2027-12",
-    "sku": "IPG-G10-2027",
-    "num": "10",
+    "departure_id": "DEP-NYE-2027-12",
+    "tour_code": "IND-18",
     "slug": "new-year-rajasthan-2027-12",
+    "linked_private_slugs": [
+      "rajasthan-tiger-forts-tour-16-days",
+      "rajasthan-forts-tour-8-days"
+    ],
+    "is_addon": false,
+    "optional": false,
+    "region": "rajasthan",
+    "region_en": "Rajasthan",
+    "region_ru": "Раджастхан",
+    "collections": [
+      "festivals",
+      "royal-fortresses"
+    ],
+    "month": "2027-12",
+    "month_en": "December 2027",
+    "month_ru": "Декабрь 2027",
+    "title_en": "New Year in Rajasthan: Forts, Desert Dunes & NYE Gala",
+    "title_ru": "Новый год в Раджастхане: форты, дюны и праздничный ужин",
+    "dates_en": "Mon 27 Dec 2027 – Wed 5 Jan 2028",
+    "dates_ru": "Пн 27 дек 2027 – Ср 5 янв 2028",
     "start_date": "2027-12-27",
     "end_date": "2028-01-05",
     "days": 10,
     "nights": 9,
-    "season": "winter",
-    "tag_type": "main",
-    "region_en": "Delhi · Jaipur · Jodhpur · Udaipur",
-    "region_ru": "Дели · Джайпур · Джодхпур · Удайпур",
-    "dates_en": "Mon 27 Dec 2027 – Wed 5 Jan 2028",
-    "dates_ru": "27 дек 2027 – 5 янв 2028",
-    "title_en": "New Year in Rajasthan: Heritage Palaces, Forts & Lakes",
-    "title_ru": "Новый год в Раджастхане: дворцы, форты и озёра",
-    "short_en": "New Year in Rajasthan",
-    "short_ru": "Новый год в Раджастхане",
-    "summary_en": "Ring in 2028 amidst Rajasthan's royal forts, winter desert skies and Udaipur's lakeside palaces—designed for unhurried New Year travel.",
-    "summary_ru": "Встреча 2028 года среди раджпутских крепостей, ясного зимнего неба и озёрных дворцов Удайпура — в размеренном праздничном ритме.",
-    "badge_en": "New Year 2028",
-    "badge_ru": "Новый год 2028",
-    "price_3": 1550,
-    "price_4": 1775,
-    "price_5": 2360,
-    "single_supp": 465,
+    "price_twin_usd": 1550,
+    "single_supplement_usd": 465,
     "deposit_pct": 15,
+    "deposit_usd": 233,
+    "hotel_tier_en": "3★ Comfort Hotels + NYE Gala Dinner (B&B)",
+    "hotel_tier_ru": "Отели 3★ + новогодний гала-ужин (B&B)",
     "seats_total": 12,
     "seats_left": 12,
-    "min_guests": 6,
-    "gonogo_15d": "2027-12-12",
-    "gonogo_legacy_note": "2027-10-01",
-    "accent": "#1b2e4b",
-    "highlights_en": [
-      "Crisp peak-winter palace circuit: Jaipur, Mehrangarh (Jodhpur) & Lake Pichola (Udaipur)",
-      "Optional heritage gala dinner supplement quoted transparently on confirmation",
-      "Ideal match for Russia's New Year break and European winter holidays",
-      "Private AC Tempo Traveller & Vikramjeet Singh start to finish"
+    "min_group_size": 6,
+    "sales_open_date": "2027-07-01",
+    "go_no_go_date": "2027-10-01",
+    "status": "open",
+    "language": "ru",
+    "language_en": "Personally led by Vikramjeet Singh (RU small group · EN on request)",
+    "language_ru": "Лично с Викрамджитом Сингхом (русскоязычная мини-группа)",
+    "pace_en": "Moderate pace",
+    "pace_ru": "Умеренный темп",
+    "flights_included": false,
+    "flights_note_en": "International flights to DEL excluded. Friday 31 Dec 2027 is an official Russian holiday; check 2028 New Year calendar before locking return flights. Winter morning fog can delay late flights at DEL.",
+    "flights_note_ru": "Перелёты в Дели не включены. Пятница 31 декабря 2027 г. — официальный выходной в РФ. Учитывайте возможный утренний туман в Дели в декабре–январе.",
+    "image": "images/monuments/udaipur_lake_pichola_01.jpeg",
+    "summary_en": "Ring in 2028 among Rajasthan's forts and desert dunes — personally led by Vikramjeet Singh (free calendar throughout Dec 2027). Festive New Year's Eve Gala Dinner included.",
+    "summary_ru": "Встретьте 2028 год среди фортов, озёр и барханов Раджастхана — лично с Викрамджитом Сингхом. Праздничный новогодний гала-ужин 31 декабря включён в стоимость.",
+    "highlight_tag_en": "NYE Gala Dinner Included",
+    "highlight_tag_ru": "Новогодний ужин включён",
+    "included_en": [
+      "AC Tempo Traveller (6–12 guests) with driver",
+      "Pan-India IITG Licensed Guide Vikramjeet Singh",
+      "9 nights 3★ heritage/comfort hotels with breakfast",
+      "Mandatory New Year's Eve Gala Dinner (31 Dec 2027)",
+      "All monument entries & Lake Pichola boat ride"
     ],
-    "highlights_ru": [
-      "Лучшая зимняя погода для Раджастхана: Джайпур, Джодхпур и озеро Пичола (Удайпур)",
-      "Праздничный новогодний ужин (при обязательной доплате отеля) согласуется заранее прозрачно",
-      "Идеальное попадание в новогодние каникулы",
-      "Личный Tempo Traveller с кондиционером и сопровождение Викрамджита Сингха"
+    "included_ru": [
+      "Tempo Traveller с кондиционером и водителем",
+      "Лицензированный всеиндийский гид IITG Викрамджит Сингх",
+      "9 ночей в отелях 3★ с завтраками",
+      "Новогодний гала-ужин 31 декабря 2027 г.",
+      "Все билеты и лодка по озеру Пичола"
     ],
-    "itinerary_note_en": "10 days / 9 nights · Peak festive season; book early before hotel blocks close.",
-    "itinerary_note_ru": "10 дней / 9 ночей · Пиковый новогодний сезон; места в отелях закрепляются заблаговременно."
+    "itinerary_en": [
+      [
+        "Day 1 · 27 Dec",
+        "Arrival in Delhi",
+        "Welcome briefing and rest. Overnight Delhi."
+      ],
+      [
+        "Day 2 · 28 Dec",
+        "Delhi Highlights & Drive to Agra",
+        "Humayun's Tomb & Qutub Minar, drive to Agra. Overnight Agra."
+      ],
+      [
+        "Day 3 · 29 Dec",
+        "Taj Mahal & Agra Fort to Jaipur",
+        "Sunrise Taj Mahal, Agra Fort & drive via Abhaneri stepwell. Overnight Jaipur."
+      ],
+      [
+        "Day 4 · 30 Dec",
+        "Jaipur Forts & Palaces",
+        "Amber Fort, City Palace, Jantar Mantar & Hawa Mahal. Overnight Jaipur."
+      ],
+      [
+        "Day 5 · 31 Dec",
+        "Drive to Jodhpur & NYE Gala Dinner",
+        "Travel to Jodhpur/desert resort; evening New Year's Eve Gala Dinner & welcome 2028. Overnight Jodhpur."
+      ],
+      [
+        "Day 6 · 1 Jan",
+        "Relaxed New Year in Jodhpur",
+        "Late breakfast, Mehrangarh Fort & Jaswant Thada. Overnight Jodhpur."
+      ],
+      [
+        "Day 7 · 2 Jan",
+        "Ranakpur & Kumbhalgarh",
+        "Marble pillars of Ranakpur & Kumbhalgarh wall. Overnight Kumbhalgarh."
+      ],
+      [
+        "Day 8 · 3 Jan",
+        "Udaipur Lakes & City Palace",
+        "City Palace, Jagdish Temple & Lake Pichola sunset boat. Overnight Udaipur."
+      ],
+      [
+        "Day 9 · 4 Jan",
+        "Chittorgarh / Return to Delhi",
+        "Flight UDR → DEL (excl.) or return overland option. Overnight Delhi."
+      ],
+      [
+        "Day 10 · 5 Jan",
+        "Departure from Delhi",
+        "Breakfast and transfer to DEL Airport."
+      ]
+    ],
+    "itinerary_ru": [
+      [
+        "День 1 · 27 дек",
+        "Прибытие в Дели",
+        "Встреча и отдых. Ночь в Дели."
+      ],
+      [
+        "День 2 · 28 дек",
+        "Дели и переезд в Агру",
+        "Хумаюн и Кутб-Минар, дорога в Агру. Ночь в Агре."
+      ],
+      [
+        "День 3 · 29 дек",
+        "Тадж-Махал и форт Агры — Джайпур",
+        "Рассвет у Таджа, форт Агры и колодец Абханери. Ночь в Джайпуре."
+      ],
+      [
+        "День 4 · 30 дек",
+        "Форты и дворцы Джайпура",
+        "Форт Амбер, Городской дворец, Джантар-Мантар и Хава-Махал. Ночь в Джайпуре."
+      ],
+      [
+        "День 5 · 31 дек",
+        "Джодхпур и новогодний гала-ужин",
+        "Переезд в Джодхпур; вечером праздничный гала-ужин и встреча 2028 года. Ночь в Джодхпуре."
+      ],
+      [
+        "День 6 · 1 янв",
+        "Спокойный день в Джодхпуре",
+        "Поздний завтрак, форт Мехрангарх и Джасвант Тхада. Ночь в Джодхпуре."
+      ],
+      [
+        "День 7 · 2 янв",
+        "Ранакпур и Кумбхалгарх",
+        "Храм Ранакпур и стена Кумбхалгарха. Ночь в Кумбхалгархе."
+      ],
+      [
+        "День 8 · 3 янв",
+        "Удайпур и озеро Пичола",
+        "Городской дворец, храм Джагдиш и закатная лодка по озеру. Ночь в Удайпуре."
+      ],
+      [
+        "День 9 · 4 янв",
+        "Возвращение в Дели",
+        "Перелёт UDR → DEL (не вкл.) или наземный вариант. Ночь в Дели."
+      ],
+      [
+        "День 10 · 5 янв",
+        "Вылет из Дели",
+        "Трансфер в аэропорт DEL."
+      ]
+    ],
+    "next_departure_slug": "rajasthan-tigers-2027-02",
+    "approx_rub_twin": 128600,
+    "approx_rub_rate": 83,
+    "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
+    "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
+    "price_4star_usd": 1775,
+    "price_5star_usd": 2360
   }
 ]
