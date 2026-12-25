@@ -222,7 +222,7 @@ nav a.on { color: var(--gold); opacity: 1; border-bottom-color: var(--gold); }
 /* Hero & Trust Strip */
 .hero {
   position: relative;
-  min-height: 88vh;
+  min-height: clamp(460px, 60vh, 620px);
   display: flex;
   align-items: flex-end;
   color: #fff;
@@ -232,13 +232,75 @@ nav a.on { color: var(--gold); opacity: 1; border-bottom-color: var(--gold); }
 .hero .ov {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(13, 22, 32, .55), rgba(13, 22, 32, .1) 35%, rgba(13, 22, 32, .9));
+  background: linear-gradient(180deg, rgba(13, 22, 32, .55), rgba(13, 22, 32, .12) 35%, rgba(13, 22, 32, .92));
 }
-.hc { position: relative; max-width: 1280px; width: 100%; margin: 0 auto; padding: 0 24px 86px; }
-.hc h1 { font-size: clamp(2.5rem, 6vw, 4.9rem); font-weight: 400; max-width: 900px; margin: 14px 0 18px; letter-spacing: -.02em; }
+.hc { position: relative; max-width: 1280px; width: 100%; margin: 0 auto; padding: 0 24px 56px; }
+.hc h1 { font-size: clamp(2.3rem, 5.4vw, 4.4rem); font-weight: 400; max-width: 900px; margin: 12px 0 14px; letter-spacing: -.02em; }
 .hc h1 em { color: var(--gold); font-weight: 400; }
-.hc p { max-width: 620px; font-weight: 300; opacity: .92; margin-bottom: 28px; font-size: 1.05rem; }
-.acts { display: flex; gap: 14px; flex-wrap: wrap; }
+.hc p { max-width: 640px; font-weight: 300; opacity: .92; margin-bottom: 24px; font-size: 1.02rem; }
+.acts { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn.gold-ol { background: rgba(13, 22, 32, .45); border: 1px solid var(--gold); color: var(--gold); }
+.btn.gold-ol:hover { background: var(--gold); color: var(--ink); }
+
+/* Above-the-fold Format Gateway (Private Tours vs 2027 Group Departures) */
+.fmt-strip { padding: 30px 0 34px; background: var(--cream); border-bottom: 1px solid var(--line); }
+.fmt-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.fmt-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 24px 28px;
+  border-radius: 4px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gd);
+  box-shadow: 0 6px 20px rgba(13, 22, 32, .05);
+}
+.fmt-card.group {
+  background: var(--ink);
+  color: #fff;
+  border-color: rgba(201, 169, 97, .35);
+  border-top: 3px solid var(--gold);
+}
+.fmt-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.fmt-badge {
+  display: inline-block;
+  font-size: .63rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 30px;
+  background: rgba(201, 169, 97, .16);
+  color: var(--gd);
+}
+.fmt-card.group .fmt-badge { background: var(--gold); color: var(--ink); }
+.fmt-meta { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); font-weight: 600; }
+.fmt-card.group .fmt-meta { color: rgba(255, 255, 255, .72); }
+.fmt-card h2 { font-size: clamp(1.45rem, 2.3vw, 1.9rem); margin: 4px 0 6px; }
+.fmt-card.group h2 { color: #fff; }
+.fmt-card p { font-size: .88rem; color: var(--mut); line-height: 1.5; }
+.fmt-card.group p { color: rgba(255, 255, 255, .82); }
+.fmt-dates { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.fmt-pill {
+  font-size: .72rem;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, .08);
+  border: 1px solid rgba(201, 169, 97, .38);
+  color: #f4ead2;
+  transition: background .18s, color .18s;
+}
+.fmt-pill:hover { background: var(--gold); color: var(--ink); }
+.fmt-acts { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+.fmt-link { font-size: .74rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--gd); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.fmt-card.group .fmt-link { color: var(--gold); }
+@media (max-width: 820px) {
+  .fmt-grid { grid-template-columns: 1fr; }
+  .fmt-card { padding: 20px; }
+  .hc { padding-bottom: 40px; }
+}
 
 .trust {
   display: flex;

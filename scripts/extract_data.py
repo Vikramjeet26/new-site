@@ -694,14 +694,14 @@ def extract_journeys(urls: list[str]) -> list[dict]:
 
         # Ensure IND-02B inherits standard private tour FAQs if missing
         faqs_en = en_p["faqs"] or [
-            {"q": "Is this journey private?", "a": "Yes — every itinerary in our Private Tours catalogue is exclusively for your party, with your own guide, AC car and driver. Prefer to share costs on fixed dates? Browse our 2027 Group Departures (6–12 guests)."},
+            {"q": "Is this journey private?", "a": "Yes — every itinerary in our Private Tours catalogue is exclusively for your party, with your own guide, AC car and driver. Prefer to share costs on fixed dates? Browse our 2027 Group Departures (2–12 guests, guaranteed from 2)."},
             {"q": "Can I change the itinerary?", "a": "Yes. This itinerary is a starting point. Tell me your interests, pace and dates and I will adjust it before I quote."},
             {"q": "Which languages are available?", "a": "Vikramjeet guides in English and Russian."},
             {"q": "How demanding is this journey?", "a": "Comfortable rhythm with time at each site. The pace rating is moderate pace."},
             {"q": "How do I book, and when will I know the price?", "a": "Send a request with your dates. You receive a personal itinerary and quotation within 24 hours."}
         ]
         faqs_ru = ru_p["faqs"] or [
-            {"q": "Это частное путешествие?", "a": "Да — каждый маршрут в разделе «Туры» проводится только для вас и ваших спутников, с личным гидом, авто и водителем. Хотите разделить стоимость на фиксированные даты? Смотрите раздел «Групповые туры» (6–12 гостей)."},
+            {"q": "Это частное путешествие?", "a": "Да — каждый маршрут в разделе «Туры» проводится только для вас и ваших спутников, с личным гидом, авто и водителем. Хотите разделить стоимость на фиксированные даты? Смотрите раздел «Групповые туры» (2–12 гостей, выезд от 2 чел.)."},
             {"q": "Можно ли изменить маршрут?", "a": "Да. Эта программа — отправная точка. Расскажите об интересах, темпе и датах, и я скорректирую маршрут до расчёта стоимости."},
             {"q": "На каких языках проводятся туры?", "a": "Викрамджит проводит экскурсии на русском и английском."},
             {"q": "Насколько тур физически сложный?", "a": "Комфортный ритм, время на каждом объекте. Оценка темпа: умеренный темп."},

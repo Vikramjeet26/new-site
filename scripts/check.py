@@ -55,6 +55,11 @@ def run_checks(target: Path, mode: str) -> int:
     if not ind01 or ind01["pricing"].get("group_4", {}).get("pp") != 90 or ind01["pricing"].get("group_3", {}).get("pp") != 100:
         errors.append("IND-01 day tour 3/4 guest pricing mismatch")
 
+    departures = json.loads((ROOT / "data/departures.json").read_text(encoding="utf-8"))
+    bad_min = [d["departure_id"] for d in departures if d.get("min_group_size") != 2]
+    if bad_min:
+        errors.append(f"Departures with min_group_size != 2: {bad_min}")
+
     # 2. Scan generated HTML files (skip _staging/ and templates/ when validating project root)
     skip_dirs = {".git", "images", "templates"}
     if target == ROOT:
@@ -130,8 +135,10 @@ def run_checks(target: Path, mode: str) -> int:
             errors.append(f"[{rel}] Untranslated Russian label on EN page")
         if is_ru and re.search(r'aria-label="(?:Month|Region|Status)"', txt):
             errors.append(f"[{rel}] Untranslated English aria-label on RU page")
-        if is_ru and "(min 6)" in txt:
-            errors.append(f"[{rel}] Untranslated '(min 6)' on RU page")
+        if is_ru and re.search(r"\(min [246]\)", txt):
+            errors.append(f"[{rel}] Untranslated '(min N)' on RU page")
+        if re.search(r"go\s*/\s*no[-\s]?go", txt, re.I):
+            errors.append(f"[{rel}] Removed 'Go/No-Go' wording still present")
         if is_ru and "fonts.googleapis.com" in txt and "subset=cyrillic" not in txt:
             errors.append(f"[{rel}] Missing subset=cyrillic in Google Fonts on RU page")
         if is_ru and re.search(r"Гид,\s+с всеиндийской|гидом,\s+с всеиндийской|лицензированный всеиндийский лицензированный", txt):
