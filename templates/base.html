@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="{{lang}}" data-rub-rate="{{rub_rate}}" data-inr-rate="{{inr_rate}}">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','{{gtm_id}}');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{meta_description}}">
+{{robots_meta}}
+<link rel="canonical" href="{{canonical_url}}">
+<link rel="alternate" hreflang="en" href="{{en_url}}">
+<link rel="alternate" hreflang="ru" href="{{ru_url}}">
+<link rel="alternate" hreflang="x-default" href="{{en_url}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{og_title}}">
+<meta property="og:description" content="{{meta_description}}">
+<meta property="og:url" content="{{canonical_url}}">
+<meta property="og:image" content="{{og_image}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0d1620">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="{{fonts_url}}" rel="stylesheet">
+<link rel="stylesheet" href="{{css_href}}">
+{{jsonld_scripts}}
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{gtm_id}}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<a class="skip" href="#main">{{skip_label}}</a>
+<header class="hd" id="hd">
+  <div class="hdi">
+    <a class="brand" href="{{home_href}}">India<em>PrivateGuide</em></a>
+    <nav id="nav" aria-label="{{nav_aria}}">
+      {{nav_links}}
+      <a class="navcta" href="{{plan_href}}">{{plan_label}}</a>
+    </nav>
+    <div class="hd-tools">
+      <div class="cur-sw" role="group" aria-label="{{cur_aria}}">
+        <button type="button" data-cur="USD" aria-pressed="false">USD</button>
+        <button type="button" data-cur="RUB" aria-pressed="false">RUB</button>
+        <button type="button" data-cur="INR" aria-pressed="false">INR</button>
+      </div>
+      <a class="lang" href="{{alt_lang_href}}" hreflang="{{alt_lang}}">{{alt_lang_label}}</a>
+      <a class="btn sm hcta" href="{{plan_href}}">{{header_cta_label}}</a>
+      <button type="button" class="burger" id="bg" aria-label="{{menu_aria}}" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+{{main_content}}
+</main>
+<div class="mbar">
+  <a class="btn sm" href="{{plan_href}}">{{mbar_cta_label}}</a>
+  <a class="btn sm dk" href="https://wa.me/{{phone_wa}}" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+<a class="fab" href="https://wa.me/{{phone_wa}}" target="_blank" rel="noopener">WhatsApp</a>
+<footer>
+  <div class="wrap fi">
+    <div>
+      <b>India Private Guide</b>
+      <span>{{footer_tagline}}</span>
+      <span class="fi-addr">{{public_address}}</span>
+    </div>
+    <div>
+      {{footer_social}}
+      <a href="mailto:{{email}}">{{email}}</a>
+    </div>
+    <div>
+      {{footer_links}}
+    </div>
+  </div>
+  <p class="cp">{{copyright}}</p>
+</footer>
+<script src="{{site_js_href}}" defer></script>
+{{extra_scripts}}
+</body>
+</html>

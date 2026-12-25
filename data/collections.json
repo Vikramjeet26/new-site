@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "festivals",
+    "kind": "departures",
+    "image": "images/monuments/vrindavan_prem_mandir_01.jpeg",
+    "title": {
+      "en": "India Festival Journeys 2027",
+      "ru": "Фестивали Индии 2027"
+    },
+    "card_title": {
+      "en": "Festivals 2027",
+      "ru": "Фестивали Индии 2027"
+    },
+    "description": {
+      "en": "Small-group journeys timed precisely to India’s 2027 festival calendar, led personally with safe logistics and cultural context.",
+      "ru": "Культурные и духовные выезды, приуроченные к точным датам индийского лунного календаря 2027 года."
+    },
+    "card_description": {
+      "en": "Holi, Ardh Kumbh Snan (7 Apr), Kullu Dussehra, Diwali, Pushkar Fair, Dev Deepawali & NYE Rajasthan.",
+      "ru": "Культурные и духовные выезды, приуроченные к точным датам индийского лунного календаря 2027 года."
+    },
+    "meta_title": {
+      "en": "India Festival Tours 2027",
+      "ru": "Фестивальные туры по Индии 2027"
+    },
+    "meta_description": {
+      "en": "Holi, Haridwar Ardh Kumbh Snan (7 Apr), Kullu Dussehra, Diwali, Pushkar Camel Fair, Varanasi Dev Deepawali & New Year in Rajasthan.",
+      "ru": "Холи, Ардх-Кумбха Снан 7 апреля, Куллу Дассера, Дивали, ярмарка Пушкар, Дев Дипавали в Варанаси и Новый год в Раджастхане."
+    },
+    "alt": {
+      "en": "India Festivals 2027",
+      "ru": "Фестивали Индии 2027"
+    }
+  },
+  {
+    "slug": "golden-triangle",
+    "kind": "journeys",
+    "image": "images/monuments/agra_taj_mahal_01.jpeg",
+    "title": {
+      "en": "Golden Triangle",
+      "ru": "Золотой треугольник"
+    },
+    "description": {
+      "en": "Private Delhi, Agra and Jaipur journeys from 2-day expresses to 8-day cultural extensions.",
+      "ru": "Частные маршруты по Дели, Агре и Джайпуру: от 2-дневного экспресса до 8-дневного погружения."
+    },
+    "alt": {
+      "en": "Taj Mahal in Agra on the Golden Triangle route",
+      "ru": "Тадж-Махал в Агре на маршруте Золотой треугольник"
+    }
+  },
+  {
+    "slug": "royal-fortresses",
+    "kind": "journeys",
+    "image": "images/monuments/jodhpur_mehrangarh_01.jpeg",
+    "title": {
+      "en": "Royal Fortresses & Citadels",
+      "ru": "Королевские крепости и цитадели"
+    },
+    "card_title": {
+      "en": "Royal Fortresses & Citadels",
+      "ru": "Королевские крепости и цитадели"
+    },
+    "description": {
+      "en": "Regal bastions, desert palaces, sea forts and the historic seats of dynasties.",
+      "ru": "Грозные бастионы, пустынные дворцы, морские форты и резиденции династий."
+    },
+    "card_description": {
+      "en": "Regal bastions, desert palaces, sea forts and the historic seats of dynasties.",
+      "ru": "Грозные бастионы, пустынные дворцы, морские форты и резиденции династий."
+    },
+    "meta_title": {
+      "en": "Royal Fortresses & Citadels",
+      "ru": "Королевские крепости и цитадели"
+    },
+    "meta_description": {
+      "en": "Regal bastions, desert palaces, sea forts and the historic seats of dynasties.",
+      "ru": "Грозные бастионы, пустынные дворцы, морские форты и резиденции династий."
+    },
+    "alt": {
+      "en": "Mehrangarh Fort, Jodhpur",
+      "ru": "Королевские крепости и цитадели"
+    }
+  },
+  {
+    "slug": "grand-tours-of-india",
+    "kind": "journeys",
+    "image": "images/monuments/kumbhalgarh_fort_01.jpeg",
+    "title": {
+      "en": "Grand Tours of India",
+      "ru": "Большие путешествия по Индии"
+    },
+    "description": {
+      "en": "Unhurried multi-region journeys of 8 to 16 days across Rajasthan, the Himalayas, Central India and Maharashtra.",
+      "ru": "Обстоятельные маршруты на 8–16 дней по Раджастану, Гималаям, Центральной Индии и Махараштре."
+    },
+    "alt": {
+      "en": "Kumbhalgarh Fort walls in Rajasthan",
+      "ru": "Стены форта Кумбхалгарх в Раджастане"
+    }
+  },
+  {
+    "slug": "spiritual-multifaith",
+    "kind": "journeys",
+    "image": "images/monuments/delhi_jama_masjid_01.jpeg",
+    "title": {
+      "en": "Spiritual & Multi-Faith",
+      "ru": "Духовность и многоконфессиональность"
+    },
+    "card_title": {
+      "en": "Spiritual & Multi-Faith",
+      "ru": "Духовность и многоконфессиональность"
+    },
+    "description": {
+      "en": "River rituals, holy shrines, Buddhist pilgrim sites and rock temples.",
+      "ru": "Ритуалы на реке, святыни, места буддийского паломничества и скальные храмы."
+    },
+    "card_description": {
+      "en": "River rituals, holy shrines, Buddhist pilgrim sites and rock temples.",
+      "ru": "Ритуалы на реке, святыни, места буддийского паломничества и скальные храмы."
+    },
+    "meta_title": {
+      "en": "Spiritual & Multi-Faith",
+      "ru": "Духовность и многоконфессиональность"
+    },
+    "meta_description": {
+      "en": "River rituals, holy shrines, Buddhist pilgrim sites and rock temples.",
+      "ru": "Ритуалы на реке, святыни, места буддийского паломничества и скальные храмы."
+    },
+    "alt": {
+      "en": "Jama Masjid",
+      "ru": "Духовность и многоконфессиональность"
+    }
+  },
+  {
+    "slug": "himalayan-escapes",
+    "kind": "journeys",
+    "image": "images/monuments/darjeeling_tiger_hill_01.jpeg",
+    "title": {
+      "en": "Himalayan Escapes",
+      "ru": "Гималайские путешествия"
+    },
+    "card_title": {
+      "en": "Himalayan Escapes",
+      "ru": "Гималайские путешествия"
+    },
+    "description": {
+      "en": "Mountain vistas, heritage trains, hill stations and monasteries.",
+      "ru": "Горные виды, исторические железные дороги, горные курорты и монастыри."
+    },
+    "card_description": {
+      "en": "Mountain vistas, heritage trains, hill stations and monasteries.",
+      "ru": "Горные виды, исторические железные дороги, горные курорты и монастыри."
+    },
+    "meta_title": {
+      "en": "Himalayan Escapes",
+      "ru": "Гималайские путешествия"
+    },
+    "meta_description": {
+      "en": "Mountain vistas, heritage trains, hill stations and monasteries.",
+      "ru": "Горные виды, исторические железные дороги, горные курорты и монастыри."
+    },
+    "alt": {
+      "en": "Tiger Hill",
+      "ru": "Гималайские путешествия"
+    }
+  },
+  {
+    "slug": "unesco-world-heritage",
+    "kind": "journeys",
+    "image": "images/monuments/agra_taj_mahal_01.jpeg",
+    "title": {
+      "en": "UNESCO World Heritage Trail",
+      "ru": "Маршрут Всемирного наследия ЮНЕСКО"
+    },
+    "card_title": {
+      "en": "UNESCO World Heritage Trail",
+      "ru": "Маршрут Всемирного наследия ЮНЕСКО"
+    },
+    "description": {
+      "en": "Masterpieces of Mughal, Rajput, Chandela, Buddhist and Deccan civilisation, experienced privately.",
+      "ru": "Шедевры могольской, раджпутской, чандельской, буддийской и декканской цивилизаций — в частном формате."
+    },
+    "card_description": {
+      "en": "Masterpieces of Mughal, Rajput, Chandela, Buddhist and Deccan civilisation, experienced privately.",
+      "ru": "Шедевры могольской, раджпутской, чандельской, буддийской и декканской цивилизаций — в частном формате."
+    },
+    "meta_title": {
+      "en": "UNESCO World Heritage Trail",
+      "ru": "Маршрут Всемирного наследия ЮНЕСКО"
+    },
+    "meta_description": {
+      "en": "Masterpieces of Mughal, Rajput, Chandela, Buddhist and Deccan civilisation, experienced privately.",
+      "ru": "Шедевры могольской, раджпутской, чандельской, буддийской и декканской цивилизаций — в частном формате."
+    },
+    "alt": {
+      "en": "Taj Mahal",
+      "ru": "Маршрут Всемирного наследия ЮНЕСКО"
+    }
+  },
+  {
+    "slug": "wildlife-eco-safaris",
+    "kind": "journeys",
+    "image": "images/monuments/ranthambore_tiger_01.jpeg",
+    "title": {
+      "en": "Wildlife & Eco-Safaris",
+      "ru": "Дикая природа и эко-сафари"
+    },
+    "card_title": {
+      "en": "Wildlife & Eco-Safaris",
+      "ru": "Дикая природа и эко-сафари"
+    },
+    "description": {
+      "en": "Tiger reserves, wetland birding and pristine habitats.",
+      "ru": "Тигриные заповедники, наблюдение за птицами и нетронутая природа."
+    },
+    "card_description": {
+      "en": "Tiger reserves, wetland birding and pristine habitats.",
+      "ru": "Тигриные заповедники, наблюдение за птицами и нетронутая природа."
+    },
+    "meta_title": {
+      "en": "Wildlife & Eco-Safaris",
+      "ru": "Дикая природа и эко-сафари"
+    },
+    "meta_description": {
+      "en": "Tiger reserves, wetland birding and pristine habitats.",
+      "ru": "Тигриные заповедники, наблюдение за птицами и нетронутая природа."
+    },
+    "alt": {
+      "en": "Ranthambore Tiger Safari",
+      "ru": "Дикая природа и эко-сафари"
+    }
+  },
+  {
+    "slug": "hidden-heritage",
+    "kind": "journeys",
+    "image": "images/monuments/orchha_orchha_palace_01.jpeg",
+    "title": {
+      "en": "Hidden Heritage",
+      "ru": "Скрытое наследие Индии"
+    },
+    "description": {
+      "en": "Lesser-known medieval towns, rock-cut caves, stepwells, sea forts and off-beat heritage routes away from mass tourism.",
+      "ru": "Малоизвестные средневековые города, скальные пещеры, ступенчатые колодцы и морские форты вдали от массового туризма."
+    },
+    "alt": {
+      "en": "Orchha Fort Complex in Madhya Pradesh",
+      "ru": "Дворцовый комплекс Орчхи в Мадхья-Прадеше"
+    }
+  },
+  {
+    "slug": "deccan-rock-cut",
+    "kind": "journeys",
+    "image": "images/monuments/mumbai_elephanta_caves_01.jpeg",
+    "title": {
+      "en": "Deccan & Rock-Cut Heritage",
+      "ru": "Наследие Декана и скальных храмов"
+    },
+    "card_title": {
+      "en": "Deccan & Rock-Cut Heritage",
+      "ru": "Наследие Декана и скальных храмов"
+    },
+    "description": {
+      "en": "Ajanta and Ellora caves, Maratha sea forts and Deccan citadels.",
+      "ru": "Пещеры Аджанты и Эллоры, морские форты маратхов и цитадели Декана."
+    },
+    "card_description": {
+      "en": "Ajanta and Ellora caves, Maratha sea forts and Deccan citadels.",
+      "ru": "Пещеры Аджанты и Эллоры, морские форты маратхов и цитадели Декана."
+    },
+    "meta_title": {
+      "en": "Deccan & Rock-Cut Heritage",
+      "ru": "Наследие Декана и скальных храмов"
+    },
+    "meta_description": {
+      "en": "Ajanta and Ellora caves, Maratha sea forts and Deccan citadels.",
+      "ru": "Пещеры Аджанты и Эллоры, морские форты маратхов и цитадели Декана."
+    },
+    "alt": {
+      "en": "Elephanta Caves",
+      "ru": "Наследие Декана и скальных храмов"
+    }
+  },
+  {
+    "slug": "express-escapes",
+    "kind": "journeys",
+    "image": "images/monuments/jaipur_jaigarh_fort_01.jpeg",
+    "title": {
+      "en": "Express Escapes",
+      "ru": "Экспресс-путешествия"
+    },
+    "card_title": {
+      "en": "Express Escapes",
+      "ru": "Экспресс-путешествия"
+    },
+    "description": {
+      "en": "Efficient private journeys for short stays, one to four days.",
+      "ru": "Эффективные частные туры для коротких поездок — от одного до четырёх дней."
+    },
+    "card_description": {
+      "en": "Efficient private journeys for short stays, one to four days.",
+      "ru": "Эффективные частные туры для коротких поездок — от одного до четырёх дней."
+    },
+    "meta_title": {
+      "en": "Express Escapes",
+      "ru": "Экспресс-путешествия"
+    },
+    "meta_description": {
+      "en": "Efficient private journeys for short stays, one to four days.",
+      "ru": "Эффективные частные туры для коротких поездок — от одного до четырёх дней."
+    },
+    "alt": {
+      "en": "Jaigarh Fort, Jaipur",
+      "ru": "Экспресс-путешествия"
+    }
+  }
+]

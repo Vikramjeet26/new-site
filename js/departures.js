@@ -3,11 +3,14 @@
   function getRoot(){
     var s = document.currentScript && document.currentScript.src;
     if (s) return s.replace(/js\/departures\.js.*$/, '');
-    return lang === 'ru' ? '../' : '';
+    var p = (location.pathname || '/').replace(/^\/+|\/+$/g, '');
+    if (!p) return '';
+    return '../'.repeat(p.split('/').length);
   }
   var root = getRoot();
-  var fmtUsd = function(n){ return '$' + Number(n).toLocaleString('en-US'); };
-  var fmtRub = function(n, rate){ var r = Math.round((n * (rate || 83)) / 100) * 100; return r.toLocaleString('ru-RU').replace(/,/g,' ') + ' ₽'; };
+  var rubRate = Number(document.documentElement.dataset.rubRate || 83);
+  var fmtUsd = function(n){ return '$' + Math.round(n).toLocaleString('en-US'); };
+  var fmtRub = function(n, rate){ var r = Math.round((n * (rate || rubRate)) / 100) * 100; return '~' + r.toLocaleString('ru-RU').replace(/,/g,'\u00a0') + '\u00a0₽'; };
   var statusLabel = {
     en: { open:'Open', few_seats:'Few seats', confirmed:'Confirmed', sold_out:'Sold out', completed:'Completed' },
     ru: { open:'Открыто', few_seats:'Мало мест', confirmed:'Гарантирован', sold_out:'Мест нет', completed:'Завершён' }
@@ -22,14 +25,17 @@
     var stTxt = d.is_addon ? (lang==='ru'?'Адд-он':'Add-On') : (statusLabel[lang][d.status] || d.status);
     var optBadge = d.optional && !d.is_addon ? '<span class="dep-badge opt">' + (lang==='ru'?'Опция':'Optional') + '</span>' : '';
     var href = (lang === 'ru' ? root + 'ru/departures/' : root + 'departures/') + d.slug + '/';
-    var rubLine = lang === 'ru' ? (' · ~' + fmtRub(d.price_twin_usd, d.approx_rub_rate)) : '';
-    var seatsTxt = d.status === 'completed' ? (lang==='ru'?'Завершён':'Past date') : (lang==='ru' ? (d.seats_left + ' из ' + d.seats_total + ' мест') : (d.seats_left + ' of ' + d.seats_total + ' left'));
+    var priceInner = lang === 'ru'
+      ? '<span data-usd="' + Math.round(d.price_twin_usd) + '" data-fmt="dual">' + fmtRub(d.price_twin_usd, d.approx_rub_rate) + ' (' + fmtUsd(d.price_twin_usd) + ')</span>'
+      : '<span data-usd="' + Math.round(d.price_twin_usd) + '">' + fmtUsd(d.price_twin_usd) + '</span>';
+    var seatsTxt = d.status === 'completed' ? (lang==='ru'?'Завершён':'Past date') : (lang==='ru' ? (d.seats_left + ' из ' + d.seats_total + ' мест') : (d.seats_left + '/' + d.seats_total + ' left'));
+    var langHint = lang === 'ru' ? ' · RU мини-группа' : ' · RU group (EN on req.)';
     return '<a class="dep-card" href="' + href + '" data-month="' + d.month + '" data-region="' + d.region + '" data-status="' + d.status + '" data-addon="' + (d.is_addon?1:0) + '" data-tour-format="group_departure" data-departure-id="' + d.departure_id + '" data-tour-code="' + d.tour_code + '" data-price-usd="' + d.price_twin_usd + '">' +
       '<div class="dth"><img src="' + imgPrefix + d.image + '" alt="' + title.replace(/"/g,'&quot;') + '" loading="lazy" onerror="ph(this)"><span class="dep-badge ' + stCls + '">' + stTxt + '</span>' + optBadge + '</div>' +
       '<div class="dbd"><span class="dep-dates">' + dates + ' · ' + d.days + (lang==='ru'?' дн.':' days') + '</span>' +
       '<h3>' + title + '</h3><p>' + summary + '</p>' +
       '<span class="dep-tag">' + tag + '</span>' +
-      '<div class="dep-foot"><div class="dep-price"><b>' + fmtUsd(d.price_twin_usd) + (lang==='ru'?' / чел.':' / pp') + '</b><small>3★ B&amp;B' + rubLine + ' · ' + seatsTxt + '</small></div>' +
+      '<div class="dep-foot"><div class="dep-price"><b>' + priceInner + (lang==='ru'?' / чел.':' / pp') + '</b><small>3★ B&amp;B · ' + seatsTxt + langHint + '</small></div>' +
       '<span class="more">' + (lang==='ru'?'Подробнее →':'View →') + '</span></div></div></a>';
   }
 
@@ -60,6 +66,7 @@
       if (fr) fr.onchange = applyFilters;
       if (fs) fs.onchange = applyFilters;
     }
+    if (typeof window.ipgApplyCurrency === 'function') window.ipgApplyCurrency();
     // 3. Hydrate /plan/ booking format dropdown (#dep_select)
     var ds = document.getElementById('dep_select');
     if (ds) {

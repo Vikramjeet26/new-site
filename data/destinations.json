@@ -1,0 +1,470 @@
+[
+  {
+    "slug": "delhi",
+    "image": "images/monuments/delhi_akshardham_01.jpeg",
+    "title": {
+      "en": "Delhi",
+      "ru": "Дели"
+    },
+    "meta_title": {
+      "en": "Delhi: Private Tours and Guide",
+      "ru": "Дели: частные туры и гид"
+    },
+    "description": {
+      "en": "India's capital, where Mughal, Sultanate and colonial heritage sit side by side.",
+      "ru": "Столица Индии, где бок о бок стоят наследие Могольской империи, Делийского султаната и колониальной эпохи."
+    },
+    "alt": {
+      "en": "Akshardham",
+      "ru": "Акшардхам"
+    },
+    "monument_slugs": [
+      "swaminarayan-akshardham",
+      "gurudwara-bangla-sahib",
+      "humayuns-tomb",
+      "india-gate",
+      "jama-masjid",
+      "lotus-temple",
+      "qutub-minar",
+      "red-fort",
+      "chandni-chowk"
+    ]
+  },
+  {
+    "slug": "agra",
+    "image": "images/monuments/agra_agra_fort_01.jpeg",
+    "title": {
+      "en": "Agra & Fatehpur Sikri",
+      "ru": "Агра и Фатехпур-Сикри"
+    },
+    "meta_title": {
+      "en": "Agra & Fatehpur Sikri: Private Tours and Guide",
+      "ru": "Агра и Фатехпур-Сикри: частные туры и гид"
+    },
+    "description": {
+      "en": "The Taj Mahal, Agra Fort, Fatehpur Sikri and the tombs of Akbar and Itimad-ud-Daulah.",
+      "ru": "Тадж-Махал, форт Агры, Фатехпур-Сикри и мавзолеи Акбара и Итимад-уд-Даулы."
+    },
+    "alt": {
+      "en": "Agra Fort",
+      "ru": "Форт Агры"
+    },
+    "monument_slugs": [
+      "agra-fort",
+      "itimad-ud-daulah",
+      "taj-mahal",
+      "fatehpur-sikri",
+      "mehtab-bagh",
+      "akbars-tomb-sikandra",
+      "prem-mandir-vrindavan"
+    ]
+  },
+  {
+    "slug": "jaipur",
+    "image": "images/monuments/abhaneri_chand_baori_01.jpeg",
+    "title": {
+      "en": "Jaipur & Abhaneri",
+      "ru": "Джайпур и Абханери"
+    },
+    "meta_title": {
+      "en": "Jaipur & Abhaneri: Private Tours and Guide",
+      "ru": "Джайпур и Абханери: частные туры и гид"
+    },
+    "description": {
+      "en": "The Pink City, its hill forts and palaces, and the ancient Chand Baori stepwell.",
+      "ru": "Розовый город, его горные форты и дворцы и древний ступенчатый колодец Чанд-Баори."
+    },
+    "alt": {
+      "en": "Chand Baori",
+      "ru": "Чанд-Баори"
+    },
+    "monument_slugs": [
+      "chand-baori",
+      "amber-fort",
+      "city-palace-jaipur",
+      "hawa-mahal",
+      "jal-mahal",
+      "jantar-mantar-jaipur",
+      "nahargarh-fort",
+      "jaigarh-fort"
+    ]
+  },
+  {
+    "slug": "khajuraho",
+    "image": "images/monuments/gwalior_gwalior_fort_01.jpeg",
+    "title": {
+      "en": "Khajuraho, Orchha & Gwalior",
+      "ru": "Каджурахо, Орчха и Гвалиор"
+    },
+    "meta_title": {
+      "en": "Khajuraho, Orchha & Gwalior: Private Tours and Guide",
+      "ru": "Каджурахо, Орчха и Гвалиор: частные туры и гид"
+    },
+    "description": {
+      "en": "Khajuraho's UNESCO temples, Panna Tiger Reserve and the palaces of Orchha and Gwalior.",
+      "ru": "Храмы Каджурахо (ЮНЕСКО), заповедник Панна и дворцы Орчхи и Гвалиора."
+    },
+    "alt": {
+      "en": "Gwalior Fort",
+      "ru": "Форт Гвалиор"
+    },
+    "monument_slugs": [
+      "gwalior-fort",
+      "khajuraho-temples",
+      "lakshmana-temple-khajuraho",
+      "chausath-yogini-temple-mitawali",
+      "orchha-fort-complex",
+      "panna-tiger-reserve",
+      "raneh-falls",
+      "jai-vilas-palace"
+    ]
+  },
+  {
+    "slug": "varanasi",
+    "image": "images/monuments/sarnath_dhamek_stupa_01.jpeg",
+    "title": {
+      "en": "Varanasi & Sarnath",
+      "ru": "Варанаси и Сарнатх"
+    },
+    "meta_title": {
+      "en": "Varanasi & Sarnath: Private Tours and Guide",
+      "ru": "Варанаси и Сарнатх: частные туры и гид"
+    },
+    "description": {
+      "en": "The Ganges ghats, evening aarti and Sarnath, where the Buddha gave his first sermon.",
+      "ru": "Гхаты на Ганге, вечерняя арти и Сарнатх, где Будда произнёс первую проповедь."
+    },
+    "alt": {
+      "en": "Dhamek Stupa",
+      "ru": "Ступа Дхамек"
+    },
+    "monument_slugs": [
+      "dhamek-stupa",
+      "dashashwamedh-ghat",
+      "ganga-aarti",
+      "manikarnika-ghat",
+      "varanasi-sunrise-boat-ride",
+      "kashi-vishwanath-temple"
+    ]
+  },
+  {
+    "slug": "bodh-gaya",
+    "image": "images/monuments/bodhgaya_mahabodhi_01.jpeg",
+    "title": {
+      "en": "Bodh Gaya & the Buddhist Circuit",
+      "ru": "Бодх-Гая и буддийский маршрут"
+    },
+    "meta_title": {
+      "en": "Bodh Gaya & the Buddhist Circuit: Private Tours and Guide",
+      "ru": "Бодх-Гая и буддийский маршрут: частные туры и гид"
+    },
+    "description": {
+      "en": "Bodh Gaya, Gaya, Rajgir, Nalanda and Patna: the ancient pilgrim circuit of Bihar.",
+      "ru": "Бодх-Гая, Гая, Раджгир, Наланда и Патна — древний паломнический маршрут Бихара."
+    },
+    "alt": {
+      "en": "Mahabodhi",
+      "ru": "Храм Махабодхи"
+    },
+    "monument_slugs": [
+      "mahabodhi-temple",
+      "vishnupad-temple-gaya",
+      "nalanda-mahavihara",
+      "takht-sri-patna-sahib",
+      "griddhakuta-vulture-peak",
+      "vishwa-shanti-stupa-rajgir"
+    ]
+  },
+  {
+    "slug": "jodhpur",
+    "image": "images/monuments/jodhpur_blue_city_01.jpeg",
+    "title": {
+      "en": "Jodhpur, Ranakpur & Kumbhalgarh",
+      "ru": "Джодхпур, Ранакпур и Кумбхалгарх"
+    },
+    "meta_title": {
+      "en": "Jodhpur, Ranakpur & Kumbhalgarh: Private Tours and Guide",
+      "ru": "Джодхпур, Ранакпур и Кумбхалгарх: частные туры и гид"
+    },
+    "description": {
+      "en": "The Blue City beneath Mehrangarh, Ranakpur's marble Jain temple and Kumbhalgarh's great wall.",
+      "ru": "Голубой город под фортом Мехрангарх, мраморный храм Ранакпур и великая стена Кумбхалгарха."
+    },
+    "alt": {
+      "en": "The Blue City",
+      "ru": "Голубой город Джодхпур"
+    },
+    "monument_slugs": [
+      "jodhpur-blue-city",
+      "jaswant-thada",
+      "mehrangarh-fort",
+      "kumbhalgarh-fort",
+      "ranakpur-jain-temple",
+      "umaid-bhawan-palace"
+    ]
+  },
+  {
+    "slug": "udaipur",
+    "image": "images/monuments/chittorgarh_chittorgarh_fort_01.jpeg",
+    "title": {
+      "en": "Udaipur & Chittorgarh",
+      "ru": "Удайпур и Читторгарх"
+    },
+    "meta_title": {
+      "en": "Udaipur & Chittorgarh: Private Tours and Guide",
+      "ru": "Удайпур и Читторгарх: частные туры и гид"
+    },
+    "description": {
+      "en": "The City of Lakes, the Eklingji shrine and the legendary fortress of Chittorgarh.",
+      "ru": "Город озёр, храм Эклингджи и легендарная крепость Читторгарх."
+    },
+    "alt": {
+      "en": "Chittorgarh Fort",
+      "ru": "Форт Читторгарх"
+    },
+    "monument_slugs": [
+      "chittorgarh-fort",
+      "city-palace-udaipur",
+      "jag-mandir-udaipur",
+      "lake-pichola",
+      "jagdish-temple-udaipur",
+      "saheliyon-ki-bari",
+      "eklingji-temple"
+    ]
+  },
+  {
+    "slug": "jaisalmer",
+    "image": "images/monuments/bikaner_junagarh_fort_01.jpeg",
+    "title": {
+      "en": "Jaisalmer & Bikaner",
+      "ru": "Джайсалмер и Биканер"
+    },
+    "meta_title": {
+      "en": "Jaisalmer & Bikaner: Private Tours and Guide",
+      "ru": "Джайсалмер и Биканер: частные туры и гид"
+    },
+    "description": {
+      "en": "The Golden City of the Thar with its living fort, and Bikaner's Junagarh Fort.",
+      "ru": "Золотой город пустыни Тар с живым фортом и форт Джунагарх в Биканере."
+    },
+    "alt": {
+      "en": "Junagarh Fort",
+      "ru": "Форт Джунагарх"
+    },
+    "monument_slugs": [
+      "junagarh-fort-bikaner",
+      "karni-mata-temple-deshnok",
+      "rampuria-havelis-bikaner",
+      "jaisalmer-fort",
+      "patwon-ki-haveli",
+      "sam-sand-dunes",
+      "gadisar-lake",
+      "bhandasar-jain-temple"
+    ]
+  },
+  {
+    "slug": "ranthambore",
+    "image": "images/monuments/bharatpur_keoladeo_01.jpeg",
+    "title": {
+      "en": "Ranthambore, Bundi & Bharatpur",
+      "ru": "Рантхамбор, Бунди и Бхаратпур"
+    },
+    "meta_title": {
+      "en": "Ranthambore, Bundi & Bharatpur: Private Tours and Guide",
+      "ru": "Рантхамбор, Бунди и Бхаратпур: частные туры и гид"
+    },
+    "description": {
+      "en": "India's famous tiger reserve, Bundi's stepwells and the Keoladeo bird sanctuary.",
+      "ru": "Один из самых известных тигровых заповедников Индии, ступенчатые колодцы Бунди и птичий заповедник Кеоладео."
+    },
+    "alt": {
+      "en": "Keoladeo",
+      "ru": "Национальный парк Кеоладео"
+    },
+    "monument_slugs": [
+      "keoladeo-national-park",
+      "taragarh-fort-bundi",
+      "ranthambore-fort",
+      "ranthambore-tiger-safari",
+      "raniji-ki-baori"
+    ]
+  },
+  {
+    "slug": "himachal",
+    "image": "images/monuments/bir_paragliding_01.jpeg",
+    "title": {
+      "en": "Himachal Pradesh",
+      "ru": "Химачал-Прадеш"
+    },
+    "meta_title": {
+      "en": "Himachal Pradesh: Private Tours and Guide",
+      "ru": "Химачал-Прадеш: частные туры и гид"
+    },
+    "description": {
+      "en": "Colonial Shimla, the UNESCO Toy Train, the Kullu Valley and the Tibetan heart of McLeod Ganj.",
+      "ru": "Колониальная Шимла, узкоколейка ЮНЕСКО, долина Куллу и тибетское сердце Мак-Леод Гандж."
+    },
+    "alt": {
+      "en": "Paragliding",
+      "ru": "Парапланеризм в Бир-Биллинге"
+    },
+    "monument_slugs": [
+      "bir-billing-paragliding",
+      "mcleod-ganj",
+      "hadimba-devi-temple",
+      "solang-valley",
+      "bhootnath-temple-mandi",
+      "naggar-castle",
+      "roerich-art-gallery-naggar",
+      "christ-church-shimla",
+      "the-ridge-shimla",
+      "kalka-shimla-railway",
+      "vashisht-hot-springs",
+      "viceregal-lodge-shimla"
+    ]
+  },
+  {
+    "slug": "amritsar",
+    "image": "images/monuments/amritsar_golden_temple_01.jpeg",
+    "title": {
+      "en": "Amritsar",
+      "ru": "Амритсар"
+    },
+    "meta_title": {
+      "en": "Amritsar: Private Tours and Guide",
+      "ru": "Амритсар: частные туры и гид"
+    },
+    "description": {
+      "en": "The Golden Temple, Jallianwala Bagh and the Wagah border ceremony.",
+      "ru": "Золотой храм, Джалианвала-Баг и церемония на границе Вагах."
+    },
+    "alt": {
+      "en": "Golden Temple",
+      "ru": "Золотой храм"
+    },
+    "monument_slugs": [
+      "golden-temple",
+      "wagah-border-ceremony",
+      "jallianwala-bagh"
+    ]
+  },
+  {
+    "slug": "darjeeling-sikkim",
+    "image": "images/monuments/darjeeling_ghoom_monastery_01.jpeg",
+    "title": {
+      "en": "Darjeeling & Sikkim",
+      "ru": "Дарджилинг и Сикким"
+    },
+    "meta_title": {
+      "en": "Darjeeling & Sikkim: Private Tours and Guide",
+      "ru": "Дарджилинг и Сикким: частные туры и гид"
+    },
+    "description": {
+      "en": "Tea estates, Buddhist monasteries and Kanchenjunga from Darjeeling, Kalimpong and Gangtok.",
+      "ru": "Чайные плантации, буддийские монастыри и Канченджанга: Дарджилинг, Калимпонг и Гангток."
+    },
+    "alt": {
+      "en": "Ghoom Monastery",
+      "ru": "Монастырь Гум"
+    },
+    "monument_slugs": [
+      "ghoom-monastery",
+      "darjeeling-tea-gardens",
+      "darjeeling-himalayan-railway",
+      "rumtek-monastery",
+      "deolo-hill-kalimpong",
+      "zang-dhok-palri-monastery",
+      "tiger-hill-darjeeling",
+      "enchey-monastery",
+      "tsomgo-lake",
+      "mg-marg-gangtok"
+    ]
+  },
+  {
+    "slug": "mumbai",
+    "image": "images/monuments/mumbai_elephanta_caves_01.jpeg",
+    "title": {
+      "en": "Mumbai & the Konkan Coast",
+      "ru": "Мумбаи и побережье Конкан"
+    },
+    "meta_title": {
+      "en": "Mumbai & the Konkan Coast: Private Tours and Guide",
+      "ru": "Мумбаи и побережье Конкан: частные туры и гид"
+    },
+    "description": {
+      "en": "Mumbai's waterfront, Elephanta Caves, the Murud-Janjira sea fort and Raigad.",
+      "ru": "Набережная Мумбаи, пещеры Элефанта, морской форт Мурад-Джанджира и Райгад."
+    },
+    "alt": {
+      "en": "Elephanta Caves",
+      "ru": "Пещеры Элефанты"
+    },
+    "monument_slugs": [
+      "elephanta-caves",
+      "gateway-of-india",
+      "marine-drive-mumbai",
+      "murud-janjira-fort",
+      "raigad-fort",
+      "chhatrapati-shivaji-maharaj-terminus"
+    ]
+  },
+  {
+    "slug": "pune-nashik",
+    "image": "images/monuments/lonavala_karla_caves_01.jpeg",
+    "title": {
+      "en": "Pune & Nashik",
+      "ru": "Пуна и Нашик"
+    },
+    "meta_title": {
+      "en": "Pune & Nashik: Private Tours and Guide",
+      "ru": "Пуна и Нашик: частные туры и гид"
+    },
+    "description": {
+      "en": "Maratha Pune, the Karla and Bhaja caves, and Nashik on the sacred Godavari.",
+      "ru": "Пуна времён маратхов, пещеры Карла и Бхаджа и Нашик на священной Годавари."
+    },
+    "alt": {
+      "en": "Karla Caves",
+      "ru": "Пещеры Карла"
+    },
+    "monument_slugs": [
+      "karla-caves",
+      "trimbakeshwar-temple",
+      "shaniwar-wada",
+      "bhaja-caves",
+      "lohagad-fort",
+      "aga-khan-palace",
+      "pataleshwar-cave-temple",
+      "pandavleni-caves-nashik",
+      "ramkund-nashik"
+    ]
+  },
+  {
+    "slug": "aurangabad",
+    "image": "images/monuments/ajanta_ajanta_caves_01.jpeg",
+    "title": {
+      "en": "Aurangabad, Ellora & Ajanta",
+      "ru": "Аурангабад, Эллора и Аджанта"
+    },
+    "meta_title": {
+      "en": "Aurangabad, Ellora & Ajanta: Private Tours and Guide",
+      "ru": "Аурангабад, Эллора и Аджанта: частные туры и гид"
+    },
+    "description": {
+      "en": "Rock-cut caves at Ajanta and Ellora, Daulatabad Fort, Khuldabad and Lonar crater.",
+      "ru": "Скальные пещеры Аджанты и Эллоры, форт Даулатабад, Хулдабад и кратер Лонар."
+    },
+    "alt": {
+      "en": "Ajanta Caves",
+      "ru": "Пещеры Аджанты"
+    },
+    "monument_slugs": [
+      "ajanta-caves",
+      "bibi-ka-maqbara",
+      "daulatabad-fort",
+      "kailasa-temple-ellora",
+      "aurangzeb-tomb-khuldabad",
+      "lonar-crater-lake"
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "q": {
+      "en": "What is the minimum group size and Go/No-Go date?",
+      "ru": "Какой минимальный размер группы и что такое дата Go/No-Go?"
+    },
+    "a": {
+      "en": "Main 2027 departures require 6 guests minimum (4 for the Varanasi Dev Deepawali Add-On). On each tour's Go/No-Go date (32–87 days before departure), we either confirm the run or refund 100% of deposits (or credit them toward a custom private itinerary).",
+      "ru": "Для основных выездов минимум — 6 человек (для расширения Дев Дипавали — 4 человека). На дату Go/No-Go (за 32–87 дней до старта) мы подтверждаем выезд. Если минимум не набран, депозит возвращается в размере 100% или переносится на частный тур."
+    }
+  },
+  {
+    "q": {
+      "en": "What deposit is required and how do payments work?",
+      "ru": "Какой депозит нужен и как оплачивать из России?"
+    },
+    "a": {
+      "en": "Fixed-date group departures take a 15% refundable-if-not-confirmed deposit (hotel-inclusive private packages take 15–30%). Private Land-Only Tier 1 bookings can be confirmed with flight screenshots and settled in USD/EUR cash on Day 1 in Delhi.",
+      "ru": "Для частных туров с отелями и фиксированных мини-групп депозит составляет 15–30% (стандарт на группах 2027 — 15%). Для частного тарифа «Только гид и авто» (Land-Only) можно зафиксировать даты по авиабилетам с оплатой в USD/EUR наличными в Дели (или UPI через приложение Cheq/Sberbank). Остаток по пакетам оплачивается наличными по прилёте или по инвойсу на счёт SBI."
+    }
+  },
+  {
+    "q": {
+      "en": "What is included and excluded in every quoted price?",
+      "ru": "Что включено и что оплачивается отдельно?"
+    },
+    "a": {
+      "en": "Included: AC private vehicle with driver, Pan-India IITG licensed guide, B&B hotels (where selected), and all listed monument/safari/permit tickets. Excluded: domestic & international flights, visa, travel insurance, lunches/dinners, drinks, and tips.",
+      "ru": "Включены: кондиционированное авто с водителем, всеиндийский лицензированный гид IITG, отели выбранной категории с завтраками (B&B) и все входные билеты в памятники. Не включены: авиабилеты, виза, страховка, обеды, ужины и чаевые."
+    }
+  },
+  {
+    "q": {
+      "en": "How does the Single Supplement work on group departures?",
+      "ru": "Какая доплата за одноместное размещение (Single Supplement)?"
+    },
+    "a": {
+      "en": "Base group prices are per person sharing a twin room. Solo travellers wanting a private room pay a ~30% single supplement (within the 25–35% industry band).",
+      "ru": "На групповых выездах 2027 года стандартная доплата за одноместный номер составляет ~30% от стоимости места (рыночный коридор 25–35%). При желании можно подобрать пару для размещения twin."
+    }
+  },
+  {
+    "q": {
+      "en": "What visa is required?",
+      "ru": "Нужна ли виза гражданам РФ?"
+    },
+    "a": {
+      "en": "Most nationalities qualify for India's e-Tourist Visa online at indianvisaonline.gov.in (for Russian citizens, the 30-day e-Tourist Visa carries no government fee in 2026 — always verify live portal rules before travel).",
+      "ru": "В 2026 году 30-дневная туристическая электронная виза (e-Visa) для граждан РФ выдаётся без консульского сбора (проверяйте актуальные условия на indianvisaonline.gov.in не позднее чем за 4–7 дней до вылета)."
+    }
+  },
+  {
+    "q": {
+      "en": "What if monument ticket fees rise before travel?",
+      "ru": "Могут ли измениться цены на входные билеты?"
+    },
+    "a": {
+      "en": "Monument fees are pass-through costs valid at the booking date. If official ASI or state fees increase before travel, only the exact difference is adjusted at cost with receipt.",
+      "ru": "Все билеты включены по тарифам на дату бронирования. Если власти Индии повышают стоимость входных билетов до начала поездки, разница корректируется строго по фактическому чеку без наценки."
+    }
+  }
+]

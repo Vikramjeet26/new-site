@@ -3,8 +3,8 @@
   "brand": "India Private Guide",
   "guide_en": "Vikramjeet Singh",
   "guide_ru": "Викрамджит Сингх",
-  "version": "v36",
-  "lastmod": "2026-12-24",
+  "version": "v37",
+  "lastmod": "2026-12-25",
   "gtm_id": "GTM-NK6GJXPM",
   "ga4_id": "G-WL029BB4B4",
   "ym_id": "114972867",
@@ -22,5 +22,88 @@
   "vk_id": "243914378",
   "fb_url": "https://www.facebook.com/indiaprivateguide.official",
   "ig_url": "https://www.instagram.com/indiaprivateguide/",
-  "tripadvisor_url": "https://www.tripadvisor.com/Search?q=India+Private+Guide+Vikramjeet+Singh"
+  "tripadvisor_url": "https://www.tripadvisor.com.sg/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html",
+  "copyright_years": "2026–2027",
+  "tripadvisor_review_url": "https://www.tripadvisor.com.sg/UserReviewEdit-g304551-d34800368-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html",
+  "tripadvisor_location_id": "34800368",
+  "currency": {
+    "base": "USD",
+    "defaults": {
+      "en": "USD",
+      "ru": "RUB"
+    },
+    "rates": {
+      "USD": 1,
+      "RUB": 83,
+      "INR": 92.39
+    },
+    "rub_rate_note_en": "Approximate RUB/INR conversions (1 USD = 83 RUB · 1 USD = 92.39 INR). Final quotes are issued in USD.",
+    "rub_rate_note_ru": "Ориентировочный курс: 1 USD ≈ 83 ₽ · 92,39 ₹. Итоговый расчёт фиксируется в USD."
+  },
+  "visa_note": {
+    "en": "30-day tourist e-Visa fee waived for Russian citizens in 2026 — always verify live rules at indianvisaonline.gov.in before travel",
+    "ru": "30-дневная туристическая е-виза для граждан РФ без консульского сбора в 2026 г. — проверяйте актуальный статус на indianvisaonline.gov.in перед поездкой"
+  },
+  "private_tour_count": 23,
+  "group_departure_count": 10,
+  "social": {
+    "en": [
+      {
+        "label": "WhatsApp +91 97113 49497",
+        "url": "https://wa.me/919711349497"
+      },
+      {
+        "label": "Telegram @indiaprivateguide",
+        "url": "https://t.me/indiaprivateguide"
+      },
+      {
+        "label": "Instagram @indiaprivateguide",
+        "url": "https://www.instagram.com/indiaprivateguide/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/indiaprivateguide.official"
+      },
+      {
+        "label": "TripAdvisor Reviews",
+        "url": "https://www.tripadvisor.com.sg/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html"
+      }
+    ],
+    "ru": [
+      {
+        "label": "WhatsApp +91 97113 49497",
+        "url": "https://wa.me/919711349497"
+      },
+      {
+        "label": "Telegram (личка) @indiaprivateguide",
+        "url": "https://t.me/indiaprivateguide"
+      },
+      {
+        "label": "Telegram-канал _ru",
+        "url": "https://t.me/indiaprivateguide_ru"
+      },
+      {
+        "label": "ВКонтакте",
+        "url": "https://vk.ru/indiaprivateguide"
+      },
+      {
+        "label": "Отзывы на TripAdvisor",
+        "url": "https://www.tripadvisor.com.sg/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html"
+      }
+    ]
+  },
+  "same_as": {
+    "en": [
+      "https://t.me/indiaprivateguide",
+      "https://www.tripadvisor.com.sg/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html",
+      "https://www.instagram.com/indiaprivateguide/",
+      "https://www.facebook.com/indiaprivateguide.official"
+    ],
+    "ru": [
+      "https://t.me/indiaprivateguide",
+      "https://t.me/indiaprivateguide_ru",
+      "https://vk.ru/indiaprivateguide",
+      "https://www.tripadvisor.com.sg/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html"
+    ]
+  }
 }
