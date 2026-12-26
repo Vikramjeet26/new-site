@@ -509,7 +509,7 @@ class SiteBuilder:
                 f'<div class="terms-strip"><b>Единые условия:</b> {esc(rate_note)} Цены <b>включают</b> входные билеты в памятники '
                 '(актуально на дату брони; при повышении госпошлин доплачивается разница по чеку), кондиционированное авто с водителем и всеиндийского гида IITG. '
                 '<b>Отели (многодневные):</b> завтраки (B&amp;B, twin). '
-                f'<b>Не включено:</b> авиабилеты, виза ({esc(visa)}), страховка, обеды, ужины и напитки, чаевые гиду и водителю (по вашему усмотрению). '
+                f'<b>Не включено:</b> авиабилеты, виза ({esc(visa)}), страховка, обеды, ужины и личные расходы. '
                 '<b>Оплата:</b> депозит <b>15–30%</b> для туров с отелями и групповых выездов (доплата за 1-местное размещение на группах 25–35%).</div>'
             )
         rate_note = self.site["currency"]["rub_rate_note_en"]
@@ -517,7 +517,7 @@ class SiteBuilder:
             f'<div class="terms-strip"><b>Standard Terms:</b> {esc(rate_note)} All prices <b>include</b> monument entry fees '
             '(valid at booking date; adjusted at cost if official fees change prior to travel), AC private vehicle with driver, and Pan-India IITG licensed guide. '
             '<b>Hotels (multi-day):</b> daily breakfast (B&amp;B) twin share. '
-            f'<b>Excluded:</b> domestic/international flights, visa ({esc(visa)}), insurance, lunches, dinners &amp; drinks, tips to guide and driver (at your discretion). '
+            f'<b>Excluded:</b> domestic/international flights, visa ({esc(visa)}), insurance, lunches, dinners &amp; personal expenses. '
             '<b>Booking:</b> Private Land-Only (Tier 1) requires flexible advance / balance on Day 1; hotel packages &amp; fixed-date group departures take a '
             '<b>15–30% deposit</b> (single supplement 25–35% on groups).</div>'
         )
@@ -1292,8 +1292,7 @@ class SiteBuilder:
             f'<li>{"Международные и внутренние авиабилеты" if lang=="ru" else "International & domestic flights"}</li>'
             f'<li>{esc(self.site["visa_note"][lang])}</li>'
             f'<li>{"Медицинская страховка" if lang=="ru" else "Travel insurance"}</li>'
-            f'<li>{"Обеды, ужины и напитки" if lang=="ru" else "Lunches, dinners &amp; drinks"}</li>'
-            f'<li>{"Чаевые гиду и водителю (по вашему усмотрению)" if lang=="ru" else "Tips to guide and driver (at your discretion)"}</li></ul></div></div>'
+            f'<li>{"Обеды, ужины и личные расходы (чаевые — исключительно по желанию)" if lang=="ru" else "Lunches, dinners, personal expenses &amp; optional gratuities"}</li></ul></div></div>'
             f'<h2>{"Программа по дням" if lang=="ru" else "Day-by-Day Itinerary"}</h2>{days_html}'
             f'<h2>{"Размер группы, темп и перелёты" if lang=="ru" else "Group Size, Pace & Flights"}</h2>'
             f'<p><b>{"Группа и темп:" if lang=="ru" else "Group & pace:"}</b> {("1–12 гостей (100% гарантия от 1 чел.)" if not d.get("is_addon") else "1–10 гостей (100% гарантия от 1 чел.)") if lang=="ru" else ("1–12 guests (100% guaranteed from 1)" if not d.get("is_addon") else "1–10 guests (100% guaranteed from 1)")} · {esc(pace)} · {esc(lang_note)}. '
