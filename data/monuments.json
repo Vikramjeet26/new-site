@@ -25896,5 +25896,3209 @@
       "images/monuments/lonar_lonar_crater_02.jpeg",
       "images/monuments/lonar_lonar_crater_03.jpeg"
     ]
+  },
+  {
+    "region": "ladakh",
+    "slug": "pangong-tso-lake",
+    "hero_image": "images/monuments/ladakh_pangong_lake_01.jpeg",
+    "card_label": {
+      "en": "Pangong Tso Lake",
+      "ru": "Озеро Пангонг-Цо"
+    },
+    "card_alt": {
+      "en": "Pangong Lake with turquoise water and snow-capped Himalayan peaks, Ladakh",
+      "ru": "Озеро Пангонг с бирюзовой водой и заснеженными вершинами Гималаев, Ладакх"
+    },
+    "title": {
+      "en": "Pangong Tso Lake, Ladakh",
+      "ru": "Озеро Пангонг-Цо, Ладакх"
+    },
+    "subtitle": {
+      "en": "A high-altitude endorheic salt lake at 4,225 metres shifting from deep sapphire to bright turquoise beneath barren Ladakhi peaks.",
+      "ru": "Высокогорное солёное озеро на высоте 4 225 метров, меняющее цвет от глубокого сапфирового до ярко-бирюзового среди хребтов Ладакха."
+    },
+    "meta_title": {
+      "en": "Pangong Tso Lake Ladakh Guide: Altitude, Permits and Tips",
+      "ru": "Озеро Пангонг-Цо в Ладакхе: высота, пермиты и советы"
+    },
+    "meta_description": {
+      "en": "Visit Pangong Tso in Ladakh: best sunrise light, acclimatization before 4,225 m, Inner Line Permits, Shyok route from Nubra and guided tours.",
+      "ru": "Озеро Пангонг-Цо в Ладакхе: рассветные краски, акклиматизация на высоте 4 225 м, пермиты, дорога из Нубры и авторские туры."
+    },
+    "schema_description": {
+      "en": "High-altitude brackish alpine lake in eastern Ladakh at 4,225 metres elevation, famed for shifting blue waters and stark Himalayan mountain walls.",
+      "ru": "Высокогорное солёное озеро в восточном Ладакхе на высоте 4 225 метров, знаменитое меняющимися оттенками синего и горными панорамами."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Spangmik (Pangong)",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Спангмик (Пангонг)",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Eastern Ladakh (~150 km from Leh via Chang La)"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 4,225 metres (13,862 ft)"
+        },
+        {
+          "label": "Permits",
+          "value": "Inner Line Permit / Environmental Fee required"
+        },
+        {
+          "label": "Allow",
+          "value": "Overnight stay (recommended) or long day trip"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Восточный Ладакх (~150 км от Леха через перевал Чанг-Ла)"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 4 225 метров над уровнем моря"
+        },
+        {
+          "label": "Разрешения",
+          "value": "Требуется пермит Inner Line и экосбор"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "Ночёвка на берегу (рекомендуется) или полный день"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Stretching roughly 134 kilometres across the high Changthang plateau into Tibet, Pangong Tso is Ladakh's most celebrated natural spectacle. Even though its brackish water freezes solid through winter, from late spring to early autumn the lake reflects intense Himalayan light in shifting bands of cobalt, emerald and turquoise.",
+        "Reaching Pangong via the scenic Shyok River route from Nubra Valley and returning to Leh over Chang La pass keeps the loop varied and avoids repeating the same mountain road twice. Spending one night beside the shore lets you experience both sunset and crisp dawn light once day-trippers depart."
+      ],
+      "ru": [
+        "Протянувшись примерно на 134 километра по высокогорному плато Чангтанг до границы с Тибетом, Пангонг-Цо стало главным природным символом Ладакха. Зимой его солёная вода полностью промерзает, а с конца весны до ранней осени озеро переливается оттенками кобальта, изумруда и бирюзы.",
+        "Удобнее всего заезжать сюда из долины Нубра вдоль реки Шьок, а возвращаться в Лех через перевал Чанг-Ла — так вы не повторяете одну и ту же дорогу дважды. Ночёвка у берега даёт возможность увидеть закат и тихий рассвет без дневных туристических групп."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Color bands shifting across the water every hour as cloud shadows move over the ridges.",
+        "Brahminy ducks and migratory waterbirds along the quiet gravelly coves near Spangmik and Man.",
+        "Snow-dusted peaks reflected in calm early-morning water before afternoon winds pick up."
+      ],
+      "ru": [
+        "Смену оттенков воды каждый час по мере движения солнца и теней облаков по хребтам.",
+        "Горных уток и перелётных птиц у тихих галечных бухт близ Спангмика и Мана.",
+        "Зеркальные отражения заснеженных вершин в утренней воде до начала дневного ветра."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Only sleep at Pangong after at least 2–3 acclimatized days in Leh and Nubra — nights at 4,225 m are cold and thin-aired.",
+        "Pack warm windproof layers, sunglasses and lip balm even in July and August.",
+        "Mobile reception is limited around the lake; download offline maps and carry cash."
+      ],
+      "ru": [
+        "Планируйте ночёвку на Пангонге только после 2–3 дней акклиматизации в Лехе и Нубре — на 4 225 м воздух разрежён и ночи холодные.",
+        "Возьмите тёплую ветрозащитную куртку, очки от солнца и бальзам для губ даже в июле и августе.",
+        "Мобильная связь на озере ограничена — имейте при себе наличные и офлайн-карты."
+      ]
+    },
+    "why_guide": {
+      "en": "High-altitude pacing and Inner Line Permits make Pangong smoother with an organized local driver and guide. We schedule oxygen backup, check pass conditions on Chang La and Shyok, and time your arrival for quiet light.",
+      "ru": "На большой высоте важны правильный темп акклиматизации и своевременное оформление пермитов. С гидом и местным водителем у вас есть кислородный баллон в машине, актуальная информация по перевалам и спокойное время у озера без спешки."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "nubra-valley-diskit-hunder",
+          "label": "Nubra Valley, Diskit & Hunder"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Thiksey Monastery"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Hemis Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "nubra-valley-diskit-hunder",
+          "label": "Долина Нубра, Дискит и Хундер"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Монастырь Тикси"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Монастырь Хемис"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "ladakh",
+    "slug": "leh-palace",
+    "hero_image": "images/monuments/ladakh_leh_palace_01.jpeg",
+    "card_label": {
+      "en": "Leh Palace",
+      "ru": "Дворец Леха"
+    },
+    "card_alt": {
+      "en": "Nine-storey Leh Palace rising above Leh old town against Himalayan peaks, Ladakh",
+      "ru": "Девятиэтажный дворец Леха над старым городом на фоне вершин Гималаев, Ладакх"
+    },
+    "title": {
+      "en": "Leh Palace (Lhachen Palkhar)",
+      "ru": "Дворец Леха (Лхачен Палкхар)"
+    },
+    "subtitle": {
+      "en": "A monumental seventeenth-century nine-storey stone and timber royal residence overlooking Leh Old Town and the Stok Kangri range.",
+      "ru": "Монументальный девятиэтажный дворец XVII века из камня и дерева, возвышающийся над старым Лехом и хребтом Сток-Кангри."
+    },
+    "meta_title": {
+      "en": "Leh Palace Guide: History, Views and Visiting Tips",
+      "ru": "Дворец Леха в Ладакхе: история, виды и советы по визиту"
+    },
+    "meta_description": {
+      "en": "Explore Leh Palace in Ladakh: built by King Sengge Namgyal in the 17th century, rooftop views of Stok Kangri, old town lanes and walking tips.",
+      "ru": "Дворец Леха в Ладакхе: история XVII века, панорама Сток-Кангри с крыши, старый город и советы по посещению."
+    },
+    "schema_description": {
+      "en": "Seventeenth-century nine-storey former royal palace built by King Sengge Namgyal overlooking Leh town in Ladakh.",
+      "ru": "Бывший королевский девятиэтажный дворец XVII века, построенный царём Сенге Намгьялом над городом Лех в Ладакхе."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Leh",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Лех",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Namgyal Hill, overlooking Leh Old Town"
+        },
+        {
+          "label": "Built",
+          "value": "Early 17th century (King Sengge Namgyal)"
+        },
+        {
+          "label": "Architecture",
+          "value": "Nine storeys of mud-brick, stone & carved timber"
+        },
+        {
+          "label": "Allow",
+          "value": "1–1.5 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Холм Намгьял над старым городом Леха"
+        },
+        {
+          "label": "Построен",
+          "value": "Начало XVII века (царь Сенге Намгьял)"
+        },
+        {
+          "label": "Архитектура",
+          "value": "Девять этажей из камня, сырцового кирпича и резного дерева"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1–1,5 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Commanding the rocky spur of Namgyal Hill above Leh, this austere nine-storey fortress-palace was built in the early seventeenth century by King Sengge Namgyal of the Namgyal dynasty, echoing the Tibetan architectural language later famous in Lhasa's Potala Palace. Its upper floors housed the royal family while lower storeys held storerooms and stables.",
+        "After Dogra forces captured Ladakh in the nineteenth century, the royal court moved across the Indus to Stok Palace. Today conserved by the Archaeological Survey of India, Leh Palace rewards a gentle climb with timber-framed balconies, quiet museum galleries and sweeping views over Leh's mud-brick old quarter and the snow-capped Zanskar and Stok ranges."
+      ],
+      "ru": [
+        "Возвышаясь на скалистом отроге холма Намгьял над Лехом, этот суровый девятиэтажный дворец-крепость был возведён в начале XVII века царём Сенге Намгьялом в традициях тибетской монументальной архитектуры. На верхних этажах жила царская семья, а нижние служили складами и конюшнями.",
+        "В XIX веке королевский двор переехал в дворец Сток на другом берегу Инда. Сегодня памятник охраняется Археологической службой Индии: внутри сохранились резные деревянные балконы, небольшие выставочные залы и великолепная смотровая крыша с видами на старые кварталы Леха и хребет Сток."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Carved wooden projecting balconies and tapering earthen walls that glow warm gold in late afternoon.",
+        "Panoramic views from the upper terrace toward Shanti Stupa, Leh Old Town and Stok Kangri.",
+        "Namgyal Tsemo Gompa perched higher on the rocky crag directly above the palace."
+      ],
+      "ru": [
+        "Резные деревянные балконы и сужающиеся кверху стены, которые загораются золотом в предзакатном свете.",
+        "Панораму с верхней террасы на ступу Шанти, старый город и вершину Сток-Кангри.",
+        "Монастырь Намгьял Цемо на скалистом гребне прямо над дворцом."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Save the palace climb for Day 2 in Leh after initial acclimatization, and walk slowly up the stone staircases.",
+        "Late afternoon gives the warmest light on the palace façade and surrounding peaks.",
+        "Watch your head through low wooden doorways and carry a phone flashlight for dim interior corridors."
+      ],
+      "ru": [
+        "Оставьте подъём на второй день в Лехе после первичной акклиматизации и поднимайтесь по лестницам без спешки.",
+        "Во второй половине дня фасад дворца и горы напротив освещены наиболее мягким светом.",
+        "Осторожнее в низких деревянных проёмах; в тёмных внутренних переходах пригодится фонарик на телефоне."
+      ]
+    },
+    "why_guide": {
+      "en": "Walking down from Leh Palace through the historic mud-brick alleys of Old Leh with a guide connects Namgyal royal history with restored heritage homes, centuries-old chortens and the bustling Main Bazaar below.",
+      "ru": "Спуск от дворца через старые глинобитные улочки Леха с гидом связывает историю династии Намгьял с восстановленными старинными домами, древними чортенами и главным базаром внизу."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "shanti-stupa-leh",
+          "label": "Shanti Stupa, Leh"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Thiksey Monastery"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Hemis Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "shanti-stupa-leh",
+          "label": "Ступа Шанти, Лех"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Монастырь Тикси"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Монастырь Хемис"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "ladakh",
+    "slug": "shanti-stupa-leh",
+    "hero_image": "images/monuments/ladakh_shanti_stupa_01.jpeg",
+    "card_label": {
+      "en": "Shanti Stupa, Leh",
+      "ru": "Ступа Шанти, Лех"
+    },
+    "card_alt": {
+      "en": "Whitewashed Buddhist stupas and hilltop monastery architecture under deep blue Ladakh skies",
+      "ru": "Белоснежные буддийские ступы и монастырская архитектура на фоне глубокого синего неба Ладакха"
+    },
+    "title": {
+      "en": "Shanti Stupa, Leh",
+      "ru": "Ступа Шанти (Ступа Мира), Лех"
+    },
+    "subtitle": {
+      "en": "A gleaming white hilltop peace pagoda overlooking Leh Valley, built jointly by Japanese and Ladakhi Buddhists.",
+      "ru": "Белоснежная ступа мира на холме Чанспа над долиной Леха, возведённая совместно японскими и ладакхскими буддистами."
+    },
+    "meta_title": {
+      "en": "Shanti Stupa Leh Guide: Sunset Views and Visiting Tips",
+      "ru": "Ступа Шанти в Лехе: закатные виды и советы по посещению"
+    },
+    "meta_description": {
+      "en": "Visit Shanti Stupa in Leh, Ladakh: built in 1991 for world peace, 360-degree valley views, sunset light, driving vs stairs and acclimatization tips.",
+      "ru": "Ступа Шанти в Лехе (Ладакх): построена в 1991 году, панорама долины на 360°, закатный свет, подъезд на авто и советы."
+    },
+    "schema_description": {
+      "en": "White-domed Buddhist Peace Pagoda on a hilltop in Chanspa, Leh, Ladakh, built in 1991 by Japanese and Ladakhi Buddhists.",
+      "ru": "Белоснежная буддийская ступа мира на холме в районе Чанспа в Лехе (Ладакх), открытая в 1991 году."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chanspa, Leh",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Чанспа, Лех",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Chanspa hilltop, ~5 km from Leh centre"
+        },
+        {
+          "label": "Completed",
+          "value": "1991 (inaugurated by the 14th Dalai Lama)"
+        },
+        {
+          "label": "Best time",
+          "value": "Sunrise or late afternoon / sunset"
+        },
+        {
+          "label": "Allow",
+          "value": "45–60 minutes"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Холм Чанспа, ~5 км от центра Леха"
+        },
+        {
+          "label": "Открыта",
+          "value": "1991 год (освящена Далай-ламой XIV)"
+        },
+        {
+          "label": "Лучшее время",
+          "value": "Рассвет или предзакатные часы"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "45–60 минут"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Perched on a prominent ridge in Chanspa opposite Leh Palace, Shanti Stupa is a two-level white Peace Pagoda completed in 1991 by Japanese Buddhist monk Gyomyo Nakamura and Ladakhi artisans to promote world peace and mark 2,500 years of Buddhism. Relics of the Buddha are enshrined at its base, blessed by the 14th Dalai Lama.",
+        "Because a smooth motorable road runs right up to the back gate, Shanti Stupa is an ideal gentle sight on your second afternoon in Leh without climbing all 500 steep stairs from town. From its marble terrace, the entire Indus-side bowl of Leh, Namgyal Hill and the snowy Stok range unfold in every direction."
+      ],
+      "ru": [
+        "На высоком холме Чанспа напротив дворца Леха возвышается белоснежная двухъярусная Ступа Шанти. Её завершили в 1991 году японские и ладакхские буддисты как символ мира во всём мире; в основании хранятся священные реликвии Будды, освящённые Далай-ламой XIV.",
+        "К задним воротам ведёт удобная автомобильная дорога, поэтому ступу легко посетить на второй день в Лехе без утомительного подъёма по 500 ступеням. С её террасы открывается круговая панорама долины Леха, дворца на скале и снежных вершин хребта Сток."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Gilt reliefs around the drum depicting scenes from the life of the Buddha.",
+        "Direct sightlines across town to Leh Palace lit by afternoon sun.",
+        "Evening illumination against the deep twilight sky over the mountains."
+      ],
+      "ru": [
+        "Позолоченные барельефы по периметру ступы со сценами из жизни Будды.",
+        "Прямой вид через город на дворец Леха в лучах вечернего солнца.",
+        "Вечернюю подсветку белой ступы на фоне тёмно-синего горного неба."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Drive to the upper gate rather than climbing the 500-step staircase while still acclimatizing to 3,500 m.",
+        "Walk clockwise (kora) around the stupa terrace and keep voices quiet near the meditation hall.",
+        "Carry a fleece or jacket for sunset — temperatures drop fast on the exposed hilltop."
+      ],
+      "ru": [
+        "Пока идёт акклиматизация на 3 500 м, лучше подъехать к верхним воротам на машине, а не подниматься по 500 ступеням.",
+        "Обходите ступу по часовой стрелке и соблюдайте тишину у зала для медитаций.",
+        "На закат обязательно возьмите флиску или куртку — на открытом холме быстро становится прохладно."
+      ]
+    },
+    "why_guide": {
+      "en": "Pairing Shanti Stupa with Leh Palace and the Sham Valley in one unhurried circuit gives you clear orientation to Leh's geography and Buddhist iconography right at the start of your Ladakh journey.",
+      "ru": "Совместив Ступу Шанти с дворцом Леха и долиной Шам в один спокойный день, вы сразу сориентируетесь в географии долины Инда и символике буддийских ступ в самом начале маршрута по Ладакху."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Leh Palace"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Thiksey Monastery"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Hemis Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Дворец Леха"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Монастырь Тикси"
+        },
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Монастырь Хемис"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "ladakh",
+    "slug": "thiksey-monastery",
+    "hero_image": "images/monuments/ladakh_thiksey_monastery_01.jpeg",
+    "card_label": {
+      "en": "Thiksey Monastery",
+      "ru": "Монастырь Тикси"
+    },
+    "card_alt": {
+      "en": "Twelve-storey white and ochre Thiksey Monastery cascading down a rocky hill in the Indus Valley, Ladakh",
+      "ru": "Двенадцатиярусный бело-охристый монастырь Тикси на скалистом холме в долине Инда, Ладакх"
+    },
+    "title": {
+      "en": "Thiksey Monastery, Ladakh",
+      "ru": "Монастырь Тикси, Ладакх"
+    },
+    "subtitle": {
+      "en": "Central Ladakh's iconic twelve-storey Gelugpa hillside gompa, famous for morning monk chants and its 15-metre Maitreya Buddha.",
+      "ru": "Знаменитый двенадцатиярусный монастырь школы Гелуг в долине Инда, известный утренними молебнами и 15-метровой статуей Будды Майтреи."
+    },
+    "meta_title": {
+      "en": "Thiksey Monastery Ladakh Guide: Morning Prayers and Tips",
+      "ru": "Монастырь Тикси в Ладакхе: утренняя пуджа и советы"
+    },
+    "meta_description": {
+      "en": "Visit Thiksey Monastery near Leh, Ladakh: founded in 1433, 15 m Maitreya Buddha statue, sunrise prayers, rooftop views and private Indus Valley tours.",
+      "ru": "Монастырь Тикси под Лехом (Ладакх): основан в 1433 году, 15-метровый Будда Майтрея, утренние песнопения и туры по долине Инда."
+    },
+    "schema_description": {
+      "en": "Twelve-storey Gelugpa Buddhist monastery founded in 1433 on a hilltop in the Indus Valley about 19 km east of Leh, Ladakh.",
+      "ru": "Двенадцатиярусный буддийский монастырь школы Гелуг, основанный в 1433 году на холме в долине Инда в 19 км от Леха."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thiksey, Leh",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Тикси, Лех",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Indus Valley, ~19 km southeast of Leh"
+        },
+        {
+          "label": "Founded",
+          "value": "1433 (Gelugpa / Yellow Hat order)"
+        },
+        {
+          "label": "Highlight",
+          "value": "15-metre gilded Maitreya Buddha & dawn chanting"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Долина Инда, ~19 км к юго-востоку от Леха"
+        },
+        {
+          "label": "Основан",
+          "value": "1433 год (школа Гелуг)"
+        },
+        {
+          "label": "Жемчужина",
+          "value": "15-метровая статуя Будды Майтреи и утренний молебен"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Rising in twelve tiered storeys of whitewashed monks' quarters crowned by crimson and ochre temples, Thiksey Monastery is often called Ladakh's 'Mini Potala' for its dramatic resemblance to Lhasa's landmark. Founded in 1433 by Palden Sherab, it remains the largest monastery complex in central Ladakh and a living centre of the Gelugpa tradition.",
+        "Inside the Maitreya Temple — created to commemorate the 14th Dalai Lama's 1970 visit — a serene 15-metre gilded clay-and-copper statue of the Future Buddha rises across two full floors. Arriving around 6:30–7:00 AM lets you sit quietly during morning assembly prayers accompanied by long brass horns, cymbals and deep chanting."
+      ],
+      "ru": [
+        "Поднимаясь двенадцатью ярусами белых келий к охристым и бордовым залам на вершине скалы, Тикси часто называют «малой Поталой» Ладакха. Основанный в 1433 году, он остаётся крупнейшим действующим монастырским комплексом школы Гелуг в центральной части долины Инда.",
+        "В храме Майтреи, созданном к визиту Далай-ламы XIV в 1970 году, на высоту двух этажей возвышается 15-метровая позолоченная статуя Будды Грядущего — самая большая в Ладакхе. Приехав к 6:30–7:00 утра, можно тихо присутствовать на утренней службе с длинными горнами и глубоким горловым пением монахов."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The two-storey gilded Maitreya Buddha statue with serene lotus-petal eyes.",
+        "The central assembly hall (Dukhang) lined with silk-wrapped volumes of the Tengyur.",
+        "Expansive Indus floodplain views from the upper roof toward Shey, Stok and Matho."
+      ],
+      "ru": [
+        "Двухэтажную позолоченную статую Будды Майтреи в отдельном храме.",
+        "Главный зал собраний (Дукханг) с полками священных текстов Тенгьюр в шёлковых переплётах.",
+        "Панораму долины Инда с верхней крыши — в ясный день видны Шей, Сток и Матхо."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Leave Leh early if attending morning prayers (typically around 6:30–7:00 AM — verify locally the evening before).",
+        "Dress warmly in the cool morning courtyard and ask before photographing monks or prayer halls.",
+        "Combine easily in one Indus Valley day with Shey Palace and Hemis Monastery further east."
+      ],
+      "ru": [
+        "Для утренней службы выезжайте из Леха рано (обычно около 6:30–7:00 — точное время лучше уточнить накануне).",
+        "Оденьтесь тепло для утреннего дворика и всегда уточняйте правила фотосъёмки внутри храмов.",
+        "Удобно объединить в один выезд по долине Инда с дворцом Шей и монастырём Хемис."
+      ]
+    },
+    "why_guide": {
+      "en": "A guide coordinates early morning prayer timing, explains the difference between Ladakh's Gelugpa and Drukpa lineages, and decodes the protector-deity murals and ritual instruments inside the assembly hall.",
+      "ru": "Гид точно подстраивает выезд к началу утренней пуджи, объясняет различия между школами Гелуг и Друкпа и помогает прочесть символику настенных фресок и ритуальных инструментов."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Hemis Monastery"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Leh Palace"
+        },
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Pangong Tso Lake"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "hemis-monastery",
+          "label": "Монастырь Хемис"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Дворец Леха"
+        },
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Озеро Пангонг-Цо"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "ladakh",
+    "slug": "hemis-monastery",
+    "hero_image": "images/monuments/ladakh_hemis_monastery_01.jpeg",
+    "card_label": {
+      "en": "Hemis Monastery",
+      "ru": "Монастырь Хемис"
+    },
+    "card_alt": {
+      "en": "Masked Cham dancers performing in the courtyard of Hemis Monastery, Ladakh",
+      "ru": "Монахи в ритуальных масках исполняют танец Чам во дворе монастыря Хемис, Ладакх"
+    },
+    "title": {
+      "en": "Hemis Monastery, Ladakh",
+      "ru": "Монастырь Хемис, Ладакх"
+    },
+    "subtitle": {
+      "en": "Ladakh's largest and wealthiest Drukpa Kagyu monastery, tucked in a hidden side gorge and renowned for its museum and masked Cham festival.",
+      "ru": "Крупнейший и самый богатый монастырь школы Друкпа Кагью в Ладакхе, скрытый в горном ущелье и знаменитый музеем и танцами Чам."
+    },
+    "meta_title": {
+      "en": "Hemis Monastery Ladakh Guide: History, Museum and Festival",
+      "ru": "Монастырь Хемис в Ладакхе: история, музей и фестиваль"
+    },
+    "meta_description": {
+      "en": "Explore Hemis Monastery near Leh, Ladakh: re-established in 1672 by Sengge Namgyal, Drukpa lineage, sacred museum, Cham dance festival and tips.",
+      "ru": "Монастырь Хемис в Ладакхе: история XVII века, школа Друкпа Кагью, богатый музей, фестиваль танцев Чам и советы по визиту."
+    },
+    "schema_description": {
+      "en": "Principal seat of the Drukpa Kagyu Buddhist lineage in Ladakh, tucked into a mountain gorge 45 km from Leh and famous for its summer Hemis Festival.",
+      "ru": "Главный монастырь линии Друкпа Кагью в Ладакхе в 45 км от Леха, известный своей исторической коллекцией и летним фестивалем Хемис."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hemis, Leh",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Хемис, Лех",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Side gorge off the Indus Valley (~45 km from Leh)"
+        },
+        {
+          "label": "Re-established",
+          "value": "1672 (patronized by King Sengge Namgyal)"
+        },
+        {
+          "label": "Lineage",
+          "value": "Drukpa Kagyu (Tibetan Buddhism)"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Боковое ущелье долины Инда (~45 км от Леха)"
+        },
+        {
+          "label": "Возрождён",
+          "value": "1672 год (при царе Сенге Намгьяле)"
+        },
+        {
+          "label": "Традиция",
+          "value": "Друкпа Кагью (тибетский буддизм)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Hidden behind a bend in a steep rocky gorge 45 kilometres southeast of Leh, Hemis remained invisible from the main Indus trade valley — a setting that helped preserve its vast library, gilded stupas and sacred art for centuries. Re-established in 1672 under the patronage of King Sengge Namgyal and Lama Stagsang Raspa, it serves as the principal seat of the Drukpa Kagyu order in Ladakh.",
+        "Its spacious stone courtyard hosts the colorful summer Hemis Tsechu festival honoring Guru Padmasambhava with swirling masked Cham dances. Year-round, the monastery's well-curated museum displays centuries-old thangkas, bronze statues, ritual weapons and royal treasures."
+      ],
+      "ru": [
+        "Скрытый за изгибом скалистого ущелья в 45 километрах от Леха, Хемис почти не виден с главной дороги долины Инда — это помогло на века сохранить его библиотеку, позолоченные ступы и сокровищницу. Возрождённый в 1672 году при царе Сенге Намгьяле, он является главным центром школы Друкпа Кагью в Ладакхе.",
+        "В просторном каменном дворе проходит яркий летний фестиваль Хемис Цечу в честь Гуру Падмасамбхавы с ритуальными танцами Чам в масках. В остальные месяцы туристов особенно впечатляет музей монастыря с древними танками, бронзовыми статуями и предметами царского быта."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Seventeenth-century mineral-pigment paintings of the Eighty-Four Mahasiddhas along the courtyard gallery.",
+        "The copper-gilt statue of Guru Padmasambhava inside the main temple hall.",
+        "The underground Hemis Museum holding rare Kashmir-influenced bronzes and silk thangkas."
+      ],
+      "ru": [
+        "Фрески XVII века с изображениями восьмидесяти четырёх махасиддхов в галерее двора.",
+        "Позолоченную статую Гуру Падмасамбхавы в главном храме.",
+        "Музей Хемиса с редкой бронзовой пластикой и старинными шёлковыми танками."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Photography is prohibited inside the Hemis Museum — leave bags or cameras safely locked at the entrance.",
+        "Pair Hemis with Thiksey and Shey on a single Indus Valley circuit to maximize your day without rushing.",
+        "A small café near the courtyard serves hot Ladakhi butter tea and light snacks."
+      ],
+      "ru": [
+        "Внутри музея Хемиса фотосъёмка запрещена — камеры и рюкзаки оставляют в камере хранения у входа.",
+        "Удобно объединить Хемис с Тикси и Шей в один насыщенный день по долине Инда.",
+        "У двора работает небольшое кафе, где можно выпить горячий чай и перекусить."
+      ]
+    },
+    "why_guide": {
+      "en": "Hemis carries rich stories — from Guru Padmasambhava and Drukpa iconography to Nicholas Roerich's Himalayan expeditions and the famous nineteenth-century Notovitch legend — all far clearer when unpacked on-site with a knowledgeable guide.",
+      "ru": "С Хемисом связано множество историй — от иконографии Гуру Падмасамбхавы до гималайских маршрутов Рериха и знаменитой легенды XIX века о «рукописи Нотовича», которые интересно разобрать прямо на месте с гидом."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Thiksey Monastery"
+        },
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Pangong Tso Lake"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Leh Palace"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Монастырь Тикси"
+        },
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Озеро Пангонг-Цо"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Дворец Леха"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "ladakh",
+    "slug": "nubra-valley-diskit-hunder",
+    "hero_image": "images/monuments/ladakh_nubra_hunder_01.jpeg",
+    "card_label": {
+      "en": "Nubra Valley, Diskit & Hunder",
+      "ru": "Долина Нубра, Дискит и Хундер"
+    },
+    "card_alt": {
+      "en": "Green oasis meadows, clear mountain stream and wooden footbridge below stark peaks in Hunder, Nubra Valley",
+      "ru": "Зелёный оазис, прозрачный горный ручей и деревянный мостик под суровыми хребтами в Хундере, долина Нубра"
+    },
+    "title": {
+      "en": "Nubra Valley: Diskit, Hunder & Turtuk",
+      "ru": "Долина Нубра: Дискит, Хундер и Туртук"
+    },
+    "subtitle": {
+      "en": "A dramatic Silk Route valley beyond Khardung La where green river oases, silver sand dunes, Bactrian camels and Diskit Monastery meet.",
+      "ru": "Долина древнего Шёлкового пути за перевалом Кхардунг-Ла: зелёные оазисы, песчаные дюны, двугорбые верблюды и монастырь Дискит."
+    },
+    "meta_title": {
+      "en": "Nubra Valley Guide: Diskit, Hunder Dunes & Turtuk",
+      "ru": "Долина Нубра в Ладакхе: Дискит, Хундер и Туртук"
+    },
+    "meta_description": {
+      "en": "Cross Khardung La to Ladakh's Nubra Valley: Diskit's 32 m Maitreya Buddha, Hunder dunes and Bactrian camels, Turtuk Balti village and tips.",
+      "ru": "Долина Нубра в Ладакхе за перевалом Кхардунг-Ла: монастырь Дискит, дюны Хундера с верблюдами, деревня Туртук и советы."
+    },
+    "schema_description": {
+      "en": "High-altitude river valley north of Leh in Ladakh accessed via Khardung La, encompassing Diskit Monastery, Hunder sand dunes and historic Turtuk village.",
+      "ru": "Высокогорная долина к северу от Леха в Ладакхе за перевалом Кхардунг-Ла, включающая монастырь Дискит, дюны Хундера и деревню Туртук."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hunder & Diskit (Nubra)",
+        "addressRegion": "Ladakh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Хундер и Дискит (Нубра)",
+        "addressRegion": "Ладакх",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Northern Ladakh (~125 km from Leh via Khardung La)"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 3,050–3,150 m (lower & milder than Leh)"
+        },
+        {
+          "label": "Highlights",
+          "value": "Diskit Maitreya statue, Hunder dunes & Turtuk"
+        },
+        {
+          "label": "Allow",
+          "value": "2 nights (with Turtuk excursion)"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Северный Ладакх (~125 км от Леха через Кхардунг-Ла)"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 3 050–3 150 м (ниже и мягче, чем в Лехе)"
+        },
+        {
+          "label": "Главное",
+          "value": "Статуя Майтреи в Диските, дюны Хундера и Туртук"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "2 ночи (с поездкой в Туртук)"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Crossing the high Khardung La pass from Leh drops you into the wide, sunlit confluence of the Shyok and Nubra rivers — once an important caravan corridor linking Ladakh to Yarkand on the Silk Route. Because the valley floor sits lower than Leh, apricot orchards, willow groves and clear glacier streams flourish right beside pale sand dunes and sheer granite walls.",
+        "Above the valley stands fourteenth-century Diskit Monastery with its towering 32-metre Maitreya Buddha facing down the river. At Hunder, double-humped Bactrian camels graze near the dunes, while a scenic day excursion further along the Shyok leads to Turtuk — a lush, historic Balti village of stone paths and walnut groves."
+      ],
+      "ru": [
+        "Спуск с высокого перевала Кхардунг-Ла открывает широкую солнечную долину слияния рек Шьок и Нубра — в прошлом важный караванный путь из Ладакха в Яркенд. Поскольку дно долины лежит ниже Леха, абрикосовые сады, ивовые рощи и чистые ручьи здесь соседствуют со светлыми песчаными дюнами и отвесными скалами.",
+        "Над долиной возвышается монастырь Дискит XIV века с 32-метровой статуей Будды Майтреи. В Хундере у дюн обитают двугорбые бактрийские верблюды — потомки караванных животных, а дневная поездка вдоль реки Шьок приведёт в Туртук, колоритную балтийскую деревню с каменными тропами и ореховыми садами."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The 32-metre gold-and-crimson Maitreya statue below Diskit Monastery overlooking the Shyok plain.",
+        "Double-humped Bactrian camels and willow-lined glacier streams around Hunder.",
+        "Traditional stone granaries, natural cold-storage cellars and apricot orchards in Turtuk."
+      ],
+      "ru": [
+        "32-метровую статую Будды Майтреи у монастыря Дискит с панорамой на долину Шьока.",
+        "Двугорбых верблюдов-бактрианов и зелёные оазисы с горными ручьями у Хундера.",
+        "Каменные постройки, абрикосовые сады и природные холодильники-погреба в деревне Туртук."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Keep your stop at Khardung La pass brief (15–20 minutes) to avoid altitude headaches before descending into Nubra.",
+        "Inner Line Permits are mandatory for Nubra and Turtuk — carry printed copies and passport/ID.",
+        "From Nubra, continue directly along the Shyok River to Pangong Tso rather than backtracking to Leh."
+      ],
+      "ru": [
+        "На самом перевале Кхардунг-Ла не задерживайтесь дольше 15–20 минут, чтобы избежать головной боли от высоты.",
+        "Для поездки в Нубру и Туртук обязательны пермиты Inner Line — держите распечатанные копии и паспорт под рукой.",
+        "Из Нубры удобнее ехать сразу к озеру Пангонг вдоль реки Шьок, не возвращаясь в Лех."
+      ]
+    },
+    "why_guide": {
+      "en": "Local Ladakh drivers know the Shyok river crossings and pass schedules, while a guide brings Silk Route caravan history, Diskit's Buddhist heritage and Turtuk's distinct Balti culture into focus.",
+      "ru": "Местные водители отлично знают капризные участки вдоль реки Шьок и режим перевалов, а гид связывает воедино историю караванов Шёлкового пути, буддийское наследие Дискита и самобытную культуру балти в Туртуке."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Pangong Tso Lake"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Leh Palace"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Thiksey Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "ladakh",
+          "slug": "pangong-tso-lake",
+          "label": "Озеро Пангонг-Цо"
+        },
+        {
+          "region": "ladakh",
+          "slug": "leh-palace",
+          "label": "Дворец Леха"
+        },
+        {
+          "region": "ladakh",
+          "slug": "thiksey-monastery",
+          "label": "Монастырь Тикси"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "key-monastery-spiti",
+    "hero_image": "images/monuments/spiti_key_monastery_01.jpeg",
+    "card_label": {
+      "en": "Key Monastery, Spiti",
+      "ru": "Монастырь Ки, Спити"
+    },
+    "card_alt": {
+      "en": "Key Monastery perched on a steep hill above the Spiti River valley, Himachal Pradesh",
+      "ru": "Монастырь Ки на крутом холме над долиной реки Спити, Химачал-Прадеш"
+    },
+    "title": {
+      "en": "Key Monastery (Kye Gompa), Spiti",
+      "ru": "Монастырь Ки (Кье Гомпа), Спити"
+    },
+    "subtitle": {
+      "en": "Spiti Valley's largest Tibetan Buddhist monastery, rising like a whitewashed fortress at 4,166 metres above the braided Spiti River.",
+      "ru": "Крупнейший буддийский монастырь долины Спити, возвышающийся белой крепостью на высоте 4 166 метров над рекой Спити."
+    },
+    "meta_title": {
+      "en": "Key Monastery Spiti Guide: History, Altitude and Tips",
+      "ru": "Монастырь Ки в Спити: история, высота и советы по визиту"
+    },
+    "meta_description": {
+      "en": "Visit Key Monastery (Kye Gompa) near Kaza in Spiti Valley: 4,166 m hilltop setting, ancient murals, monk butter tea, Kibber & Langza circuit.",
+      "ru": "Монастырь Ки (Кье Гомпа) рядом с Казой в Спити: высота 4 166 м, древние фрески, вид на долину и маршрут через Киббер и Лангзу."
+    },
+    "schema_description": {
+      "en": "Iconic hilltop Tibetan Buddhist monastery of the Gelugpa sect at 4,166 metres above sea level near Kaza in Spiti Valley, Himachal Pradesh.",
+      "ru": "Знаменитый высокогорный буддийский монастырь школы Гелуг на высоте 4 166 метров рядом с Казой в долине Спити, Химачал-Прадеш."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Key Village (Kaza)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ки (Каза)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "About 14 km north of Kaza, Spiti Valley"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 4,166 metres (13,668 ft)"
+        },
+        {
+          "label": "Lineage",
+          "value": "Gelugpa (founded c. 11th century)"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Около 14 км к северу от Казы, долина Спити"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 4 166 метров над уровнем моря"
+        },
+        {
+          "label": "Традиция",
+          "value": "Школа Гелуг (основан около XI века)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Crowning a dramatic conical hill at 4,166 metres above the wide braided channels of the Spiti River, Key Monastery is the defining silhouette of Himachal's trans-Himalayan cold desert. Centuries of raids, earthquakes and careful rebuilding produced its distinctive Pasada-style fortress geometry — stacked white boxes, narrow staircases and sunlit prayer terraces.",
+        "Home to hundreds of Gelugpa monks and young novices, Key remains deeply welcoming. Visitors are often invited into the warm kitchen for salted butter tea or herbal seabuckthorn tea, before continuing up the road to Kibber village, Chicham Bridge and the high fossil villages of Langza, Hikkim and Komic."
+      ],
+      "ru": [
+        "На крутом коническом холме на высоте 4 166 метров над широким руслом реки Спити стоит монастырь Ки — главный символ высокогорной пустыни Химачал-Прадеша. Века набегов, землетрясений и восстановлений придали ему облик ступенчатой белой крепости с узкими лестницами и солнечными террасами.",
+        "Здесь живут и учатся сотни монахов школы Гелуг. Гостей часто угощают горячим тибетским чаем с маслом или облепиховым чаем, после чего удобно продолжить день к деревне Киббер, мосту Чичам и высокогорным деревням Лангза, Хикким и Комик."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The iconic viewpoint on the hill slope just above the monastery framing the entire gompa against the valley.",
+        "Dark prayer halls preserving ancient murals, thangkas, stucco deities and wind-instrument alcoves.",
+        "Rooftop panoramas stretching down the silver-blue Spiti River."
+      ],
+      "ru": [
+        "Классическую смотровую точку на склоне чуть выше монастыря с панорамой на всю долину.",
+        "Тёмные молельные залы с древними фресками, танками и ритуальными трубами.",
+        "Виды с верхних крыш на серебристо-синее русло реки Спити."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Approach Spiti clockwise via Shimla and Kinnaur so your body reaches 4,166 m gradually and comfortably.",
+        "Walk slowly up the steep interior stairs, stay hydrated and dress in windproof layers.",
+        "Keep voices soft inside shrines and ask before photographing inside prayer rooms."
+      ],
+      "ru": [
+        "Лучше ехать в Спити по часовой стрелке через Шимлу и Киннаур — так акклиматизация к 4 166 м проходит плавно.",
+        "Поднимайтесь по крутым лестницам не спеша, пейте достаточно воды и наденьте ветрозащитный слой.",
+        "Соблюдайте тишину в храмах и уточняйте у монахов, разрешена ли съёмка внутри."
+      ]
+    },
+    "why_guide": {
+      "en": "A guide connects Key's thousand-year history with nearby Tabo and Dhankar, introduces monastery etiquette respectfully, and manages the full high-altitude loop around Kibber, Chicham Bridge and Langza in one balanced day.",
+      "ru": "Гид связывает тысячелетнюю историю Ки с соседними Табо и Данкаром, помогает соблюсти монастырский этикет и грамотно выстраивает кольцевой день через Киббер, мост Чичам и Лангзу."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Dhankar Monastery"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Tabo Monastery"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kunzum-pass-chandratal",
+          "label": "Kunzum Pass & Chandratal Lake"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Монастырь Данкар"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Монастырь Табо"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kunzum-pass-chandratal",
+          "label": "Перевал Кунзум и озеро Чандратал"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "tabo-monastery",
+    "hero_image": "images/monuments/spiti_tabo_monastery_01.jpeg",
+    "card_label": {
+      "en": "Tabo Monastery",
+      "ru": "Монастырь Табо"
+    },
+    "card_alt": {
+      "en": "Mud-brick temples and stupas of 1,000-year-old Tabo Monastery beneath barren cliffs in Spiti Valley",
+      "ru": "Глинобитные храмы и ступы тысячелетнего монастыря Табо у скалистых склонов долины Спити"
+    },
+    "title": {
+      "en": "Tabo Monastery, Spiti",
+      "ru": "Монастырь Табо, Спити"
+    },
+    "subtitle": {
+      "en": "Founded in 996 CE, the Himalayas' oldest continuously operating Buddhist monastery — famed as the 'Ajanta of the Himalayas'.",
+      "ru": "Основанный в 996 году старейший непрерывно действующий монастырь Гималаев, известный как «Аджанта Гималаев»."
+    },
+    "meta_title": {
+      "en": "Tabo Monastery Spiti Guide: 996 CE Murals and Tips",
+      "ru": "Монастырь Табо в Спити: фрески 996 года и советы"
+    },
+    "meta_description": {
+      "en": "Discover Tabo Monastery in Spiti Valley: founded in 996 CE by Yeshe-Ö and Rinchen Zangpo, 1,000-year-old murals, clay statues and cliff caves.",
+      "ru": "Монастырь Табо в Спити: основан в 996 году, тысячелетние фрески и глиняные скульптуры, пещеры для медитации и советы по визиту."
+    },
+    "schema_description": {
+      "en": "Earthen Buddhist monastery complex founded in 996 CE in Tabo village, Spiti Valley, renowned for its preserved 10th–11th century murals and stucco sculptures.",
+      "ru": "Древний глинобитный буддийский монастырь, основанный в 996 году в деревне Табо (Спити), знаменитый фресками и глиняными скульптурами X–XI веков."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tabo, Spiti Valley",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Табо, долина Спити",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Tabo village (~48 km southeast of Kaza)"
+        },
+        {
+          "label": "Founded",
+          "value": "996 CE (Royal Lama Yeshe-Ö & Rinchen Zangpo)"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 3,050–3,280 metres"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours (plus cliff caves)"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Деревня Табо (~48 км к юго-востоку от Казы)"
+        },
+        {
+          "label": "Основан",
+          "value": "996 год н. э. (царь Йеше-О и Ринчен Зангпо)"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 3 050–3 280 метров"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа (включая пещеры на склоне)"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Unlike Key or Dhankar clinging to jagged peaks, Tabo sits quietly on the flat floor of the Spiti Valley behind low earthen walls. Do not let its humble mud-plaster exterior fool you: founded in 996 CE by the Western Tibetan king Yeshe-Ö and the great translator Rinchen Zangpo, Tabo is the oldest continuously operating Buddhist monastery in the Indian Himalayas.",
+        "Step through the low timber door of the main Assembly Hall (Tsuglagkhang) and allow your eyes to adjust to the dim light. Thirty-three life-sized painted stucco deities project directly from the walls around the central four-faced Vairocana, surrounded by narrative murals preserved for over a millennium by Spiti's dry mountain air."
+      ],
+      "ru": [
+        "В отличие от Ки и Данкара на отвесных скалах, Табо тихо стоит на ровном дне долины за невысокой глиняной стеной. Но скромный внешний вид обманчив: основанный в 996 году западнотибетским царём Йеше-О и переводчиком Ринченом Зангпо, Табо — старейший непрерывно действующий буддийский монастырь индийских Гималаев.",
+        "Переступив порог главного зала Цуглакханг, дайте глазам привыкнуть к полумраку: со стен выступают тридцать три расписные глиняные скульптуры божеств вокруг четырёхликого Вайрочаны, а настенные росписи сохранились более тысячи лет благодаря сухому горному климату Спити."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The three-dimensional Vajradhatu mandala of 33 stucco sculptures inside the 996 CE Assembly Hall.",
+        "Nine ancient earthen temples and 23 chortens enclosed inside the historic walled compound.",
+        "Meditation caves carved into the rocky cliff face rising directly behind the village."
+      ],
+      "ru": [
+        "Объёмную мандалу из 33 глиняных скульптур в главном зале 996 года.",
+        "Девять древних глинобитных храмов и 23 чортена внутри исторической ограды.",
+        "Пещеры для медитации монахов, высеченные в скале прямо над деревней."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Photography is strictly prohibited inside the historic temples to protect the 1,000-year-old pigments.",
+        "Carry a small hand torch (without pointing strong beams directly at fragile murals) or wait a minute for your eyes to adapt.",
+        "Tabo's moderate ~3,200 m elevation makes it an ideal overnight acclimatization stop before climbing to Kaza."
+      ],
+      "ru": [
+        "Фотосъёмка внутри древних храмов строго запрещена ради сохранности тысячелетних красок.",
+        "Возьмите небольшой фонарик (не направляйте яркий луч вплотную на фрески) и дайте глазам привыкнуть к темноте.",
+        "Умеренная высота Табо (~3 200 м) делает деревню идеальной ночёвкой перед подъёмом в Казу."
+      ]
+    },
+    "why_guide": {
+      "en": "Because Tabo's interiors are dimly lit and carry no explanatory placards, visiting with a guide unlocks the stories of Rinchen Zangpo, the Kashmiri-Tibetan artistic style and the Buddhist mandala surrounding you.",
+      "ru": "Залы Табо почти не освещены и не имеют музейных табличек — с гидом вы разберёте сюжеты росписей, роль Ринчена Зангпо, кашмирско-тибетский стиль искусства и смысл объёмной мандалы."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Dhankar Monastery"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Nako Lake & Village"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Key Monastery, Spiti"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Монастырь Данкар"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Озеро и деревня Нако"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Монастырь Ки, Спити"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "dhankar-monastery",
+    "hero_image": "images/monuments/spiti_dhankar_monastery_01.jpeg",
+    "card_label": {
+      "en": "Dhankar Monastery",
+      "ru": "Монастырь Данкар"
+    },
+    "card_alt": {
+      "en": "Cliffside Dhankar Monastery balanced on eroded rock pinnacles above the Spiti valley, Himachal Pradesh",
+      "ru": "Монастырь Данкар на отвесных скальных останцах над долиной Спити, Химачал-Прадеш"
+    },
+    "title": {
+      "en": "Dhankar Monastery & Cliff Fort, Spiti",
+      "ru": "Монастырь и крепость Данкар, Спити"
+    },
+    "subtitle": {
+      "en": "Spiti's former medieval capital balanced precariously on jagged wind-carved cliffs overlooking the Spiti–Pin river confluence.",
+      "ru": "Бывшая средневековая столица Спити на острых выветренных скалах над слиянием рек Спити и Пин."
+    },
+    "meta_title": {
+      "en": "Dhankar Monastery Spiti Guide: Cliff Views and Tips",
+      "ru": "Монастырь Данкар в Спити: виды со скал и советы"
+    },
+    "meta_description": {
+      "en": "Visit cliffside Dhankar Monastery between Tabo and Kaza in Spiti: former capital of Spiti, dramatic Spiti-Pin confluence views and Dhankar Lake hike.",
+      "ru": "Монастырь Данкар между Табо и Казой в Спити: древняя столица, слияние рек Спити и Пин, тропа к озеру Данкар и советы."
+    },
+    "schema_description": {
+      "en": "Historic cliffside Buddhist monastery and former fort perched at 3,894 metres above the confluence of the Spiti and Pin rivers in Himachal Pradesh.",
+      "ru": "Исторический буддийский монастырь-крепость на высоте 3 894 метра на отвесных скалах над слиянием рек Спити и Пин."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhankar (Spiti Valley)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Данкар (долина Спити)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Between Tabo and Kaza (~34 km from Kaza)"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 3,894 metres (12,774 ft)"
+        },
+        {
+          "label": "Significance",
+          "value": "Former seat of the Nonos (rulers of Spiti)"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5 hours (3–4 hours with Dhankar Lake trek)"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Между Табо и Казой (~34 км от Казы)"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 3 894 метров над уровнем моря"
+        },
+        {
+          "label": "История",
+          "value": "Бывшая резиденция правителей Спити (Ноно)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5 часа (3–4 часа с треком к озеру Данкар)"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Balanced along a knife-edge spur of sculpted siltstone pinnacles nearly 300 metres above the valley floor, Dhankar ('Fort on a Cliff') once served as the traditional capital of Spiti's local rulers. Its commanding height gave lookouts clear views along both the Spiti River and the mouth of the Pin Valley.",
+        "Because the fragile cliff beneath the 1,000-year-old complex faces steady erosion, a newer monastery now stands on firmer ground below, while the old cliff gompa remains open in small numbers for its intimate prayer rooms, rooftop views and rare statue of Vairocana. Fit, acclimatized travelers can also hike about 45–60 minutes uphill to serene alpine Dhankar Lake."
+      ],
+      "ru": [
+        "Закрепившись на острых скальных зубцах почти в 300 метрах над долиной, Данкар («крепость на утёсе») веками служил столицей местных правителей Спити. Отсюда просматривались и главное русло Спити, и выход из соседней долины Пин.",
+        "Из-за постепенной эрозии хрупких скал ниже построили новый монастырь, однако древняя постройка на утёсе по-прежнему открыта для небольших групп — ради камерных залов, панорамы с крыши и редкой статуи Вайрочаны. Хорошо акклиматизированные путешественники могут также подняться пешком (45–60 минут) к высокогорному озеру Данкар."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The sweeping view down onto the braided turquoise confluence of the Spiti and Pin rivers.",
+        "Eroded mud-and-conglomerate hoodoo spires framing the whitewashed walls.",
+        "The four-figure Vairocana shrine inside the old cliff monastery."
+      ],
+      "ru": [
+        "Захватывающий вид сверху на слияние рек Спити и Пин.",
+        "Выветренные скальные столбы, окружающие белые стены монастыря.",
+        "Небольшое святилище Вайрочаны в старом здании на утёсе."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Respect visitor-capacity limits inside the fragile old cliff structure and tread gently on narrow rooftops.",
+        "Wear sturdy footwear with good grip — the rocky approach paths and stairs can be gravelly.",
+        "Attempt the steep climb to Dhankar Lake (~4,270 m) only if you feel well acclimatized and start before midday wind."
+      ],
+      "ru": [
+        "Соблюдайте ограничения по числу посетителей внутри хрупкого старого здания и будьте осторожны на узких крышах.",
+        "Наденьте удобную обувь с хорошим протектором для каменистых троп и ступеней.",
+        "Поднимайтесь к озеру Данкар (~4 270 м) только при хорошем самочувствии и до полуденного ветра."
+      ]
+    },
+    "why_guide": {
+      "en": "Dhankar sits off a steep spur road above the main highway; with a private SUV and guide you can pair it effortlessly with Tabo Monastery and a scenic detour into Pin Valley before reaching Kaza.",
+      "ru": "К Данкару ведёт крутой серпантин от основной трассы; на внедорожнике с гидом его легко совместить с монастырём Табо и заездом в долину Пин по пути в Казу."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Tabo Monastery"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Key Monastery, Spiti"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kunzum-pass-chandratal",
+          "label": "Kunzum Pass & Chandratal Lake"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Монастырь Табо"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Монастырь Ки, Спити"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kunzum-pass-chandratal",
+          "label": "Перевал Кунзум и озеро Чандратал"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "kunzum-pass-chandratal",
+    "hero_image": "images/monuments/spiti_chandratal_lake_01.jpeg",
+    "card_label": {
+      "en": "Kunzum Pass & Chandratal Lake",
+      "ru": "Перевал Кунзум и озеро Чандратал"
+    },
+    "card_alt": {
+      "en": "Crystal-clear deep blue alpine waters of Chandratal Lake surrounded by barren Spiti peaks",
+      "ru": "Кристально чистая синяя вода высокогорного озера Чандратал в окружении хребтов Спити"
+    },
+    "title": {
+      "en": "Kunzum Pass & Chandratal Lake, Spiti",
+      "ru": "Перевал Кунзум и озеро Чандратал, Спити"
+    },
+    "subtitle": {
+      "en": "The high 4,551-metre mountain gateway linking Spiti to Lahaul and Manali, leading to the crescent-shaped 'Moon Lake' of Chandratal.",
+      "ru": "Высокогорный перевал 4 551 м на пути из Спити в Манали и бирюзовое «Лунное озеро» Чандратал."
+    },
+    "meta_title": {
+      "en": "Chandratal Lake & Kunzum Pass Guide: Season and Tips",
+      "ru": "Озеро Чандратал и перевал Кунзум: сезон и советы"
+    },
+    "meta_description": {
+      "en": "Cross Kunzum Pass (4,551 m) to Chandratal Lake in Spiti: June–September road season, 1 km lakeside walk, altitude care and Manali circuit tips.",
+      "ru": "Перевал Кунзум (4 551 м) и озеро Чандратал в Спити: сезон июнь–сентябрь, прогулка к озеру, акклиматизация и дорога в Манали."
+    },
+    "schema_description": {
+      "en": "High Himalayan mountain pass (4,551 m) and crescent-shaped alpine lake (4,250 m) connecting Spiti Valley with Lahaul and Manali in Himachal Pradesh.",
+      "ru": "Высокогорный перевал Кунзум (4 551 м) и альпийское озеро Чандратал (4 250 м), соединяющие долину Спити с Лахаулом и Манали."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chandratal (Lahaul & Spiti)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Чандратал (Лахаул и Спити)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Spiti–Lahaul border, en route to Manali"
+        },
+        {
+          "label": "Altitude",
+          "value": "Kunzum La 4,551 m · Chandratal Lake ~4,250 m"
+        },
+        {
+          "label": "Road season",
+          "value": "Typically June to late September (snow-dependent)"
+        },
+        {
+          "label": "Allow",
+          "value": "2–3 hours stop or overnight camp"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Граница Спити и Лахаула на пути в Манали"
+        },
+        {
+          "label": "Высота",
+          "value": "Кунзум-Ла 4 551 м · Чандратал ~4 250 м"
+        },
+        {
+          "label": "Сезон дороги",
+          "value": "Обычно с июня по конец сентября (по снегу)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "2–3 часа или ночёвка в кэмпе"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Fluttering with prayer flags around a small shrine to Goddess Kunzum Devi, Kunzum Pass (4,551 m) is the dramatic crest separating arid Spiti from the glacier-fed Chandra Valley and Manali beyond. Local drivers traditionally circle the stone stupa slowly for a safe crossing before descending toward Batal.",
+        "A narrow dirt track branches off the pass toward Chandratal — the 'Moon Lake' — a crescent-shaped glacial basin at roughly 4,250 metres. Vehicles park about a kilometre away to protect the fragile alpine meadows, leaving an easy level walk to crystal-clear shallows that mirror the surrounding Chandra Bhaga peaks."
+      ],
+      "ru": [
+        "Украшенный молитвенными флажками вокруг небольшого храма богини Кунзум Деви, перевал Кунзум-Ла (4 551 м) отделяет засушливую долину Спити от ледниковой долины Чандры и дороги на Манали. Водители по традиции медленно объезжают каменную ступу на удачу перед спуском к Баталу.",
+        "Узкая горная грунтовка уводит с перевала к озеру Чандратал («Лунное озеро») в форме полумесяца на высоте около 4 250 м. Машины останавливаются за километр ради сохранения альпийских лугов, и последние 15 минут вы идёте пешком к прозрачной воде с отражением заснеженных хребтов."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Prayer flags and panoramic views of the Bara Shigri glacier range from Kunzum Pass.",
+        "Transparent turquoise shallows along Chandratal's pebbled shoreline.",
+        "Subtle color shifts from pale emerald at sunrise to deep cobalt by midday."
+      ],
+      "ru": [
+        "Молитвенные флажки и виды на ледники хребта Бара-Шигри с перевала Кунзум.",
+        "Прозрачную бирюзовую воду у галечного берега Чандратала.",
+        "Смену красок озера от светло-изумрудного утром до глубокого синего днём."
+      ]
+    },
+    "tips": {
+      "en": [
+        "The Kunzum–Chandratal road depends on snow clearance (usually opening late May or early June); always keep a flexible weather buffer.",
+        "No camping is permitted right on the lakeshore — camps sit a few kilometres back and have limited evening electricity.",
+        "Carry warm layers, rain protection and water; swimming or littering in the sacred lake is strictly forbidden."
+      ],
+      "ru": [
+        "Открытие перевала Кунзум зависит от схода снега (обычно конец мая — начало июня); всегда держите запас по погоде.",
+        "Палаточные лагеря расположены в нескольких километрах от берега, а электричество в них обычно дают только вечером.",
+        "Возьмите тёплую одежду и воду; купание и мусор у священного озера строго запрещены."
+      ]
+    },
+    "why_guide": {
+      "en": "The Batal–Chandratal track is narrow and rocky, with glacial water crossings that strengthen by afternoon. Traveling in high-clearance mountain SUVs with an experienced guide keeps crossings early, safe and backed by a Kinnaur Plan B if late snow closes Kunzum.",
+      "ru": "Участок Батал — Чандратал узкий и каменистый, а ледниковые ручьи после полудня становятся полноводнее. На горных внедорожниках с опытным гидом переезд проходит рано утром и безопасно, с резервным планом возврата через Киннаур при непогоде."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Key Monastery, Spiti"
+        },
+        {
+          "region": "himachal",
+          "slug": "hadimba-devi-temple",
+          "label": "Hadimba Devi Temple, Manali"
+        },
+        {
+          "region": "himachal",
+          "slug": "roerich-art-gallery-naggar",
+          "label": "Roerich Estate, Naggar"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "key-monastery-spiti",
+          "label": "Монастырь Ки, Спити"
+        },
+        {
+          "region": "himachal",
+          "slug": "hadimba-devi-temple",
+          "label": "Храм Хадимба Деви, Манали"
+        },
+        {
+          "region": "himachal",
+          "slug": "roerich-art-gallery-naggar",
+          "label": "Усадьба Рериха, Наггар"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "chitkul-sangla-valley",
+    "hero_image": "images/monuments/kinnaur_sangla_kamru_fort_01.jpeg",
+    "card_label": {
+      "en": "Sangla Valley, Kamru Fort & Chitkul",
+      "ru": "Долина Сангла, форт Камру и Читкул"
+    },
+    "card_alt": {
+      "en": "Multi-storey timber and stone Kamru Fort tower in Sangla Valley, Kinnaur, Himachal Pradesh",
+      "ru": "Многоярусная деревянно-каменная башня форта Камру в долине Сангла, Киннаур, Химачал-Прадеш"
+    },
+    "title": {
+      "en": "Sangla Valley, Kamru Fort & Chitkul, Kinnaur",
+      "ru": "Долина Сангла, форт Камру и Читкул, Киннаур"
+    },
+    "subtitle": {
+      "en": "Lush apple orchards, Kath-Kuni timber fort towers and India's last inhabited village along the emerald Baspa River.",
+      "ru": "Яблоневые сады, башни в стиле катх-куни и последняя жилая деревня Индии вдоль изумрудной реки Баспа."
+    },
+    "meta_title": {
+      "en": "Sangla Valley, Kamru Fort & Chitkul Guide: Kinnaur",
+      "ru": "Долина Сангла, форт Камру и Читкул: гид по Киннауру"
+    },
+    "meta_description": {
+      "en": "Explore Kinnaur's Baspa Valley: ancient wooden Kamru Fort and Bering Nag Temple in Sangla, apple orchards and border village Chitkul (3,450 m).",
+      "ru": "Долина Баспа в Киннауре: деревянный форт Камру и храм Беринг-Наг в Сангле, яблоневые сады и пограничная деревня Читкул (3 450 м)."
+    },
+    "schema_description": {
+      "en": "Scenic Baspa River valley in Kinnaur, Himachal Pradesh, featuring traditional Kath-Kuni wooden Kamru Fort in Sangla and border village Chitkul.",
+      "ru": "Живописная долина реки Баспа в Киннауре (Химачал-Прадеш) со старинным деревянным фортом Камру в Сангле и деревней Читкул."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Sangla & Chitkul (Kinnaur)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Сангла и Читкул (Киннаур)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Baspa Valley, Kinnaur (~220 km from Shimla)"
+        },
+        {
+          "label": "Altitude",
+          "value": "Sangla ~2,680 m · Chitkul ~3,450 m"
+        },
+        {
+          "label": "Architecture",
+          "value": "Traditional Kath-Kuni timber-and-stone towers"
+        },
+        {
+          "label": "Allow",
+          "value": "1–2 nights"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Долина Баспа, Киннаур (~220 км от Шимлы)"
+        },
+        {
+          "label": "Высота",
+          "value": "Сангла ~2 680 м · Читкул ~3 450 м"
+        },
+        {
+          "label": "Архитектура",
+          "value": "Традиционные башни катх-куни из дерева и камня"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1–2 ночи"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Turning off the dramatic Sutlej canyon at Karcham brings you into the Baspa Valley — Kinnaur's greenest pocket of cedar forests, terraced buckwheat fields and apple orchards. Perched above Sangla town stands Kamru Fort, an imposing multi-storey tower built in traditional Himalayan Kath-Kuni dry-stone and deodar timber joinery, housing a revered shrine to Goddess Kamakhya Devi.",
+        "Twenty-six kilometres further up the valley lies Chitkul (3,450 m), the last inhabited village before the Indo-Tibetan border. Slate-roofed wooden houses, the historic Mathi Devi temple and crystal-clear river meadows make Sangla and Chitkul the ideal gradual acclimatization gateway before heading into Spiti."
+      ],
+      "ru": [
+        "Поворот с каньона Сатледжа у Карчама ведёт в долину Баспа — самый зелёный уголок Киннаура с кедровыми лесами, террасными полями и яблоневыми садами. Над Санглой возвышается форт Камру — впечатляющая многоярусная башня в традиционной гималайской технике катх-куни (чередование камня и деодара), внутри которой находится почитаемое святилище богини Камакхья Деви.",
+        "В 26 километрах выше по реке лежит Читкул (3 450 м) — последняя жилая деревня перед границей с Тибетом. Деревянные дома под сланцевыми крышами, старинный храм Матхи Деви и чистые речные луга делают Санглу и Читкул лучшей ступенью акклиматизации на пути в Спити."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Intricately carved deodar balconies and alternating stone-and-timber courses on Kamru Fort.",
+        "Bering Nag Temple and the small wooden Buddhist temple sharing Sangla's old village courtyard.",
+        "Riverfront meadows and carved wooden facades in Chitkul beneath snow-streaked ridges."
+      ],
+      "ru": [
+        "Резные балконы из гималайского кедра и чередование каменной и деревянной кладки форта Камру.",
+        "Храм Беринг-Наг и небольшой деревянный буддийский храм в старой части Санглы.",
+        "Берега реки Баспа и старинные деревянные дома в Читкуле на фоне снежных вершин."
+      ]
+    },
+    "tips": {
+      "en": [
+        "At Kamru Fort, visitors are typically asked to wear a traditional Kinnauri cap and waist sash provided at the gate, and remove leather belts/shoes.",
+        "A short 15–20 minute uphill walk through apple orchards leads from Sangla road to Kamru Fort.",
+        "Even in June, Chitkul turns brisk by late afternoon — pack a warm fleece."
+      ],
+      "ru": [
+        "У входа в форт Камру гостей обычно просят надеть традиционную киннаурскую шапочку и пояс, а также снять обувь и кожаный ремень.",
+        "От дороги в Сангле до форта ведёт приятная 15–20-минутная тропа вверх через яблоневые сады.",
+        "Даже в июне в Читкуле к вечеру становится свежо — возьмите тёплую кофту."
+      ]
+    },
+    "why_guide": {
+      "en": "Kinnaur blends Hindu and Tibetan Buddhist traditions in a way rarely seen elsewhere in India. A guide explains the seismic brilliance of Kath-Kuni timber architecture, local temple customs and the road timing onward to Kalpa and Spiti.",
+      "ru": "В Киннауре индуизм и тибетский буддизм переплетаются уникальным образом. Гид расскажет о сейсмостойкой архитектуре катх-куни, местных храмовых традициях и грамотно рассчитает переезд дальше в Калпу и Спити."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kalpa-kinner-kailash",
+          "label": "Kalpa & Kinner Kailash"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Nako Lake & Village"
+        },
+        {
+          "region": "himachal",
+          "slug": "the-ridge-shimla",
+          "label": "The Ridge, Shimla"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kalpa-kinner-kailash",
+          "label": "Калпа и Киннер Кайлаш"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Озеро и деревня Нако"
+        },
+        {
+          "region": "himachal",
+          "slug": "the-ridge-shimla",
+          "label": "Ридж, Шимла"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "kalpa-kinner-kailash",
+    "hero_image": "images/monuments/kinnaur_kalpa_kinner_kailash_01.jpeg",
+    "card_label": {
+      "en": "Kalpa & Kinner Kailash",
+      "ru": "Калпа и Киннер Кайлаш"
+    },
+    "card_alt": {
+      "en": "Golden sunrise alpenglow illuminating the snow-covered Kinner Kailash massif above Kalpa, Kinnaur",
+      "ru": "Золотые лучи рассвета на заснеженном массиве Киннер Кайлаш над деревней Калпа, Киннаур"
+    },
+    "title": {
+      "en": "Kalpa & Kinner Kailash Viewpoint, Kinnaur",
+      "ru": "Калпа и массив Киннер Кайлаш, Киннаур"
+    },
+    "subtitle": {
+      "en": "A tranquil cedar-and-apple village perched at 2,960 metres face-to-face with the sacred 6,050-metre Kinner Kailash massif.",
+      "ru": "Тихая деревня среди кедров и яблоневых садов на высоте 2 960 м прямо напротив священного массива Киннер Кайлаш (6 050 м)."
+    },
+    "meta_title": {
+      "en": "Kalpa & Kinner Kailash Guide: Sunrise Views and Tips",
+      "ru": "Калпа и Киннер Кайлаш: рассветные виды и советы"
+    },
+    "meta_description": {
+      "en": "Stay in Kalpa, Kinnaur: dramatic sunrise alpenglow on Kinner Kailash (6,050 m), Suicide Point cliff road, Roghi village and Narayan-Nagini Temple.",
+      "ru": "Калпа в Киннауре: рассвет на вершинах Киннер Кайлаш (6 050 м), деревня Рогхи, храм Нараян-Нагини и дорога в Спити."
+    },
+    "schema_description": {
+      "en": "High-altitude heritage village in Kinnaur, Himachal Pradesh, renowned for front-row views of the sacred Kinner Kailash mountain range and apple orchards.",
+      "ru": "Высокогорная деревня в Киннауре (Химачал-Прадеш), знаменитая прямым видом на священный горный массив Киннер Кайлаш и яблоневыми садами."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kalpa (Kinnaur)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Калпа (Киннаур)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Above Reckong Peo, Kinnaur (~13 km uphill)"
+        },
+        {
+          "label": "Altitude",
+          "value": "Kalpa ~2,960 m · Kinner Kailash ~6,050 m"
+        },
+        {
+          "label": "Highlight",
+          "value": "First-light alpenglow on the sacred Shivling pillar"
+        },
+        {
+          "label": "Allow",
+          "value": "1 overnight stay"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Над Реконг-Пео, Киннаур (~13 км вверх)"
+        },
+        {
+          "label": "Высота",
+          "value": "Калпа ~2 960 м · Киннер Кайлаш ~6 050 м"
+        },
+        {
+          "label": "Главное",
+          "value": "Рассветный свет на священной скале Шивалингам"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1 ночёвка"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Set directly across the deep Sutlej Valley from the soaring wall of the Kinner Kailash massif (6,050 m), Kalpa offers one of the finest mountain panoramas reachable by road in Himachal Pradesh. At dawn, the first rays of sun ignite the jagged snow ridges and sacred rock pillar in deep orange and gold before the valley below even wakes.",
+        "Around Kalpa's quiet lanes sit traditional slate-roofed Kinnauri homes, ancient Narayan-Nagini Temple, Hu-Bu-Lan-Kar monastery and the dramatic cliffside drive to Roghi village — a peaceful midpoint between lush Sangla and the stark Tibetan rain-shadow desert ahead at Nako."
+      ],
+      "ru": [
+        "Расположенная прямо напротив грандиозной стены массива Киннер Кайлаш (6 050 м) через глубокое ущелье Сатледжа, Калпа дарит одну из самых впечатляющих горных панорам Химачал-Прадеша. На рассвете первые лучи зажигают заснеженные гребни оранжевым и золотым светом, пока долина внизу ещё спит в тени.",
+        "В тихих переулках Калпы сохранились старинные дома под сланцевыми крышами, деревянный храм Нараян-Нагини и монастырь Ху-Бу-Лан-Кар, а неподалёку проходит живописная скальная дорога к деревне Рогхи — идеальная остановка между зелёной Санглой и пустынным Нако."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Sunrise alpenglow turning the Kinner Kailash massif brilliant gold and crimson.",
+        "Intricate wooden carvings on the Narayan-Nagini temple complex in old Kalpa.",
+        "Vertiginous cliff-edge views along the short drive to Roghi village (Suicide Point)."
+      ],
+      "ru": [
+        "Рассветное сияние, окрашивающее вершины Киннер Кайлаш в золото и багрянец.",
+        "Тонкую резьбу по дереву в храмовом комплексе Нараян-Нагини в старой Калпе.",
+        "Головокружительные виды на ущелье Сатледжа по пути в деревню Рогхи."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Set an early alarm — mountain clouds frequently gather around Kinner Kailash by late morning, whereas sunrise is often crystal clear.",
+        "Walk gently through old Kalpa village and apple orchards without picking fruit from private trees.",
+        "Reckong Peo below Kalpa is the last larger market town for ATMs, fuel and snacks before Nako and Kaza."
+      ],
+      "ru": [
+        "Поставьте будильник на рассвет — к позднему утру вершины Киннер Кайлаш часто затягивает облаками, а на заре небо обычно чистое.",
+        "Гуляя по старой Калпе и садам, не срывайте яблоки и абрикосы с частных деревьев.",
+        "Реконг-Пео чуть ниже Калпы — последний крупный посёлок с банкоматами и магазинами перед Нако и Казой."
+      ]
+    },
+    "why_guide": {
+      "en": "Kalpa is where Kinnaur's forested green ridges begin giving way to arid trans-Himalayan cliffs. A guide helps handle Reckong Peo permit checks if required for foreign nationals entering Spiti via Kinnaur, and times morning departure smoothly toward Nako.",
+      "ru": "Именно здесь зелёные склоны Киннаура начинают сменяться суровыми горами Транс-Гималаев. Гид помогает с оформлением пермитов в Реконг-Пео (при необходимости для иностранных гостей на пути в Спити) и выстраивает удобный выезд в Нако."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "chitkul-sangla-valley",
+          "label": "Sangla Valley, Kamru Fort & Chitkul"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Nako Lake & Village"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Tabo Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "chitkul-sangla-valley",
+          "label": "Долина Сангла, форт Камру и Читкул"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "nako-lake-village",
+          "label": "Озеро и деревня Нако"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Монастырь Табо"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "spiti-kinnaur",
+    "slug": "nako-lake-village",
+    "hero_image": "images/monuments/kinnaur_nako_lake_01.jpeg",
+    "card_label": {
+      "en": "Nako Lake & Village",
+      "ru": "Озеро и деревня Нако"
+    },
+    "card_alt": {
+      "en": "High-altitude Nako Village and willow-ringed green Nako Lake set among arid Kinnaur mountains",
+      "ru": "Высокогорная деревня Нако и зелёное озеро Нако в окружении ив и засушливых гор Киннаура"
+    },
+    "title": {
+      "en": "Nako Lake & Monastery Village, Upper Kinnaur",
+      "ru": "Озеро и монастырская деревня Нако, Верхний Киннаур"
+    },
+    "subtitle": {
+      "en": "A high-altitude willow-ringed oasis at 3,662 metres marking the threshold into the trans-Himalayan desert of Spiti.",
+      "ru": "Высокогорный оазис с ивами на высоте 3 662 метра — порог в суровую пустыню Транс-Гималаев и Спити."
+    },
+    "meta_title": {
+      "en": "Nako Lake & Village Guide: Upper Kinnaur to Spiti",
+      "ru": "Озеро и деревня Нако: ворота из Киннаура в Спити"
+    },
+    "meta_description": {
+      "en": "Stop at Nako Village (3,662 m) between Kalpa and Tabo: willow-lined Nako Lake, 11th-century Nako Monastery murals, Khab confluence and tips.",
+      "ru": "Деревня Нако (3 662 м) между Калпой и Табо: озеро среди ив, древний монастырь XI века, слияние в Кхабе и советы."
+    },
+    "schema_description": {
+      "en": "High-altitude Himalayan village and sacred lake at 3,662 metres in Upper Kinnaur, Himachal Pradesh, featuring an 11th-century Buddhist monastery complex.",
+      "ru": "Высокогорная гималайская деревня и священное озеро на высоте 3 662 метра в Верхнем Киннауре с буддийским монастырём XI века."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nako (Upper Kinnaur)",
+        "addressRegion": "Himachal Pradesh",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Нако (Верхний Киннаур)",
+        "addressRegion": "Химачал-Прадеш",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Upper Kinnaur (~105 km from Kalpa, ~65 km to Tabo)"
+        },
+        {
+          "label": "Altitude",
+          "value": "About 3,662 metres (12,014 ft)"
+        },
+        {
+          "label": "Highlight",
+          "value": "Sacred Nako Lake & 11th-century monastery"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours stop (or quiet overnight)"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Верхний Киннаур (~105 км от Калпы, ~65 км до Табо)"
+        },
+        {
+          "label": "Высота",
+          "value": "Около 3 662 метров над уровнем моря"
+        },
+        {
+          "label": "Главное",
+          "value": "Священное озеро Нако и монастырь XI века"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа (или спокойная ночёвка)"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Climbing the dramatic Ka Loops above Khab — where the emerald Spiti River meets the Sutlej — carries you out of green Kinnaur into a stark moonscape of ochre cliffs. Suddenly, tucked into a high bowl at 3,662 metres, appears Nako: a cluster of flat-roofed stone houses, terraced barley fields and a serene willow-ringed mountain lake.",
+        "Above the village lanes stands the historic Nako Monastery complex, traditionally linked to the eleventh-century scholar Rinchen Zangpo, preserving four mud-brick shrines with vivid ancient mandalas alongside a newer temple inaugurated by the Dalai Lama."
+      ],
+      "ru": [
+        "Подъём по впечатляющему серпантину Ка-Лупс над Кхабом, где река Спити впадает в Сатледж, выводит из зелёного Киннаура в суровый мир охристых скал. И вдруг на высоте 3 662 метра открывается Нако — каменные дома с плоскими крышами, ячменные террасы и тихое озеро в кольце ив.",
+        "Выше по улочкам находится старинный монастырский комплекс Нако, традиционно связанный с деятельностью Ринчена Зангпо в XI веке: в четырёх глинобитных храмах сохранились древние мандалы, а рядом возведён новый храм, освящённый Далай-ламой."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Reflections of poplar and willow trees across the calm green surface of Nako Lake.",
+        "Stone-flagged village lanes, prayer wheels and a rock imprint revered as Guru Padmasambhava's footprint.",
+        "The sweeping stop at Khab Sangam below Nako where the Spiti and Sutlej rivers merge."
+      ],
+      "ru": [
+        "Отражение ив и тополей в спокойной зеленоватой воде озера Нако.",
+        "Каменные переулки, молитвенные барабаны и скалу, почитаемую как след Гуру Падмасамбхавы.",
+        "Видовую остановку у Кхаб-Сангам ниже Нако — место слияния рек Спити и Сатледж."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Walk unhurriedly around the lake and monastery — at 3,662 m it is often your first taste of thin air on the Shimla–Spiti route.",
+        "If the historic Nako shrines are locked, a local caretaker or monk can usually open them on request.",
+        "Photography is not permitted inside the ancient mural chambers."
+      ],
+      "ru": [
+        "Гуляйте вокруг озера и к монастырю в спокойном темпе — на 3 662 м многие впервые чувствуют разреженный воздух по пути из Шимлы в Спити.",
+        "Если старые храмы Нако закрыты, смотритель или монах обычно открывает их по просьбе гостей.",
+        "Внутри древних залов с росписями фотосъёмка запрещена."
+      ]
+    },
+    "why_guide": {
+      "en": "Nako makes a memorable lunch and heritage stop between Kalpa and Tabo. A guide helps locate the monastery caretaker, explains the Rinchen Zangpo link uniting Nako and Tabo, and keeps the afternoon drive into Spiti well ahead of dusk.",
+      "ru": "Нако — прекрасная остановка на обед и прогулку между Калпой и Табо. Гид поможет найти смотрителя старых храмов, раскроет историческую связь Нако и Табо через Ринчена Зангпо и рассчитает спокойный приезд в Спити до темноты."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kalpa-kinner-kailash",
+          "label": "Kalpa & Kinner Kailash"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Tabo Monastery"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Dhankar Monastery"
+        }
+      ],
+      "ru": [
+        {
+          "region": "spiti-kinnaur",
+          "slug": "kalpa-kinner-kailash",
+          "label": "Калпа и Киннер Кайлаш"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "tabo-monastery",
+          "label": "Монастырь Табо"
+        },
+        {
+          "region": "spiti-kinnaur",
+          "slug": "dhankar-monastery",
+          "label": "Монастырь Данкар"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "jaipur",
+    "slug": "pushkar-camel-fair",
+    "hero_image": "images/monuments/pushkar_camel_fair_01.jpeg",
+    "card_label": {
+      "en": "Pushkar Camel Fair",
+      "ru": "Ярмарка верблюдов в Пушкаре"
+    },
+    "card_alt": {
+      "en": "Pushkar Camel Fair tent camp at sunset, Rajasthan",
+      "ru": "Палаточный лагерь ярмарки верблюдов в Пушкаре на закате, Раджастхан"
+    },
+    "title": {
+      "en": "Pushkar Camel Fair (Kartik Mela)",
+      "ru": "Ярмарка верблюдов в Пушкаре (Картик Мела)"
+    },
+    "subtitle": {
+      "en": "One of Rajasthan's most iconic annual desert fairs, blending livestock trading, folk music and sacred bathing around Kartik Purnima.",
+      "ru": "Одна из самых колоритных ежегодных ярмарок Раджастхана: торговля верблюдами, народная музыка и священные омовения в дни Картик Пурнима."
+    },
+    "meta_title": {
+      "en": "Pushkar Camel Fair Guide: Dates, Tips and Private Tours",
+      "ru": "Ярмарка верблюдов в Пушкаре: советы, история и частные туры"
+    },
+    "meta_description": {
+      "en": "Plan a visit to Rajasthan's Pushkar Camel Fair: best days for livestock trading, desert sunset walks, etiquette and private tours from Jaipur.",
+      "ru": "Ярмарка верблюдов в Пушкаре: лучшие дни для фотосъёмки и торговли, закаты в пустыне, правила поведения и частные туры из Джайпура."
+    },
+    "schema_description": {
+      "en": "Annual livestock fair and religious gathering held on the desert outskirts of Pushkar, Rajasthan, leading up to the Kartik Purnima full moon.",
+      "ru": "Ежегодная ярмарка верблюдов и религиозный праздник на песчаной окраине Пушкара в Раджастхане, завершающийся полнолунием Картик Пурнима."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pushkar (Ajmer)",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Пушкар (Аджмер)",
+        "addressRegion": "Раджастхан",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Pushkar, Ajmer district (~145 km from Jaipur)"
+        },
+        {
+          "label": "Season",
+          "value": "Annual, October–November (around Kartik Purnima)"
+        },
+        {
+          "label": "2027 departure",
+          "value": "Pushkar Camel Fair & Rajasthan (5–14 Nov 2027)"
+        },
+        {
+          "label": "Allow",
+          "value": "Half day to 2 full days"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Пушкар, округ Аджмер (~145 км от Джайпура)"
+        },
+        {
+          "label": "Сезон",
+          "value": "Ежегодно, октябрь–ноябрь (к полнолунию Картик Пурнима)"
+        },
+        {
+          "label": "Выезд 2027",
+          "value": "Ярмарка в Пушкаре и Раджастхан (5–14 ноя 2027)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "От полдня до 2 полных дней"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Each autumn in the Hindu lunar month of Kartik, thousands of pastoralists, traders and pilgrims gather on the arid dunes bordering Pushkar for one of India's best-known cultural fairs. What began centuries ago as a major camel, horse and cattle market has grown into a vivid festival combining rural commerce, folk performances, turban-tying contests and sacred bathing along Pushkar Lake.",
+        "Timing shapes what you see. Animal trading peaks in the earlier days of the fair, while devotional crowds and evening lamps intensify as the Kartik Purnima full moon approaches. Walking the camps near sunrise or sunset offers soft light, warm dust haze and calmer encounters with herding families."
+      ],
+      "ru": [
+        "Каждую осень, в лунный месяц Картик, тысячи скотоводов, торговцев и паломников собираются на песчаных дюнах у Пушкара на одну из самых известных ярмарок Индии. Зародившийся как крупный рынок верблюдов, лошадей и скота, праздник давно соединил сельскую торговлю, фольклорные выступления, конкурсы завязывания тюрбанов и священные омовения у озера Пушкар.",
+        "Впечатления сильно зависят от дня визита. Торговля животными наиболее активна в начале ярмарки, а к полнолунию Картик Пурнима усиливается поток паломников и вечерние обряды с огнями. Прогулка по палаточным лагерям на рассвете или закате дарит мягкий свет, тёплую дымку и спокойное общение с семьями кочевников."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Early-morning camel herds silhouetted across the dunes before day crowds arrive.",
+        "Decorated camels, traditional brass bells and Marwari horses in the trading grounds.",
+        "Evening campfires, folk musicians and temporary tent villages glowing at dusk.",
+        "The transition from market stalls to Kartik Purnima rituals along the lake ghats."
+      ],
+      "ru": [
+        "Утренние караваны верблюдов на фоне дюн до приезда основных туристических групп.",
+        "Украшенных верблюдов с колокольчиками и марварских лошадей на торговых рядах.",
+        "Вечерние костры, народных музыкантов и палаточные лагеря в мягком свете заката.",
+        "Переход от оживлённой ярмарки к обрядам Картик Пурнима на гхатах озера."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Book accommodation early for fair dates — Pushkar fills fast, and comfortable camps sit near the fairground rim.",
+        "Carry a scarf or light mask for desert dust, closed walking shoes and small bills for local stalls and tea.",
+        "Ask before taking close-up portraits of families or traders, and agree clearly on any fee before booking a camel cart ride."
+      ],
+      "ru": [
+        "Бронируйте проживание заранее — на даты ярмарки Пушкар заполняется очень быстро.",
+        "Возьмите шарф или лёгкую повязку от пыли, закрытую удобную обувь и мелкие купюры для чайных лавок и сувениров.",
+        "Всегда спрашивайте разрешение перед съёмкой портретов крупным планом и заранее оговаривайте цену за прогулку на повозке с верблюдом."
+      ]
+    },
+    "why_guide": {
+      "en": "A Hindi-speaking guide helps navigate fairground shifts day by day, bridges natural conversations with herders, keeps photography respectful, and manages logistics between the tent camps, town ghats and highway onward to Jaipur or Jodhpur.",
+      "ru": "Гид со знанием хинди помогает ориентироваться в меняющемся расписании ярмарки, переводить живые разговоры с пастухами, соблюдать такт при фотосъёмке и без суеты выстроить переезд между лагерями, гхатами и трассой в Джайпур или Джодхпур."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "jaipur",
+          "slug": "brahma-temple-pushkar-lake",
+          "label": "Brahma Temple & Pushkar Lake"
+        },
+        {
+          "region": "jaipur",
+          "slug": "amber-fort",
+          "label": "Amber Fort, Jaipur"
+        },
+        {
+          "region": "jaipur",
+          "slug": "chand-baori",
+          "label": "Chand Baori, Abhaneri"
+        }
+      ],
+      "ru": [
+        {
+          "region": "jaipur",
+          "slug": "brahma-temple-pushkar-lake",
+          "label": "Храм Брахмы и озеро Пушкар"
+        },
+        {
+          "region": "jaipur",
+          "slug": "amber-fort",
+          "label": "Форт Амбер, Джайпур"
+        },
+        {
+          "region": "jaipur",
+          "slug": "chand-baori",
+          "label": "Чанд-Баори, Абханери"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "jaipur",
+    "slug": "brahma-temple-pushkar-lake",
+    "hero_image": "images/monuments/pushkar_brahma_temple_lake_01.jpeg",
+    "card_label": {
+      "en": "Brahma Temple & Pushkar Lake",
+      "ru": "Храм Брахмы и озеро Пушкар"
+    },
+    "card_alt": {
+      "en": "Sacred ghats surrounding Pushkar Lake at golden hour, Rajasthan",
+      "ru": "Священные гхаты вокруг озера Пушкар в закатном свете, Раджастхан"
+    },
+    "title": {
+      "en": "Brahma Temple & Pushkar Lake",
+      "ru": "Храм Брахмы и озеро Пушкар"
+    },
+    "subtitle": {
+      "en": "A rare temple dedicated to Brahma beside a sacred pilgrimage lake ringed by whitewashed ghats and Aravalli hills.",
+      "ru": "Один из редких в Индии храмов Брахмы на берегу священного озера, окружённого белыми гхатами и холмами Аравали."
+    },
+    "meta_title": {
+      "en": "Brahma Temple & Pushkar Lake Guide: History and Tips",
+      "ru": "Храм Брахмы и озеро Пушкар: история, советы и частные туры"
+    },
+    "meta_description": {
+      "en": "Visit the Jagatpita Brahma Temple and Pushkar Lake ghats in Rajasthan: legends, ghat etiquette, best light and private tours from Jaipur.",
+      "ru": "Храм Брахмы и священное озеро Пушкар в Раджастхане: легенды, этикет на гхатах, лучшее время для прогулки и частные туры из Джайпура."
+    },
+    "schema_description": {
+      "en": "Historic Hindu temple dedicated to Lord Brahma adjacent to sacred Pushkar Lake and its bathing ghats in Rajasthan.",
+      "ru": "Исторический индуистский храм бога Брахмы рядом со священным озером Пушкар и его гхатами для омовений в Раджастхане."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Pushkar (Ajmer)",
+        "addressRegion": "Rajasthan",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Пушкар (Аджмер)",
+        "addressRegion": "Раджастхан",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Pushkar town, ~145 km southwest of Jaipur"
+        },
+        {
+          "label": "Main shrine",
+          "value": "Jagatpita Brahma Mandir (marble sanctum & red spire)"
+        },
+        {
+          "label": "Sacred tradition",
+          "value": "52 bathing ghats around Pushkar Lake"
+        },
+        {
+          "label": "Allow",
+          "value": "2–3 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Город Пушкар, ~145 км к юго-западу от Джайпура"
+        },
+        {
+          "label": "Главный храм",
+          "value": "Джагатпита Брахма Мандир (мрамор и красная шикхара)"
+        },
+        {
+          "label": "Традиция",
+          "value": "52 гхата вокруг священного озера Пушкар"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "2–3 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Tucked beneath the low ridges of the Aravalli hills, Pushkar Lake is one of Hindu pilgrimage's oldest sacred water bodies, encircled by dozens of stepped ghats where devotees bathe and perform ancestral rites. According to tradition, the lake appeared where a lotus petal fell from the hand of Brahma, the creator deity.",
+        "Just steps from the water stands the Jagatpita Brahma Temple, instantly recognizable by its red spire and marble platform inlaid with silver coins. Though the shrine's lineage is ancient, the standing structure largely reflects fourteenth-century and later restorations. Few major temples in India are dedicated primarily to Brahma, making Pushkar a rare stop in Rajasthan."
+      ],
+      "ru": [
+        "У подножия невысоких холмов Аравали лежит озеро Пушкар — один из древнейших священных водоёмов Индии, опоясанный десятками ступенчатых гхатов для омовений и поминальных обрядов. По преданию, озеро возникло там, где упал лепесток лотоса из рук бога-творца Брахмы.",
+        "Рядом с водой возвышается храм Джагатпита Брахма Мандир с характерным красным шпилем и мраморной площадкой, инкрустированной серебряными монетами. Хотя сама традиция очень древняя, нынешнее здание в основном восходит к XIV веку и более поздним перестройкам. В Индии крайне мало крупных храмов, посвящённых именно Брахме, поэтому Пушкар занимает особое место в маршрутах по Раджастхану."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The red-painted shikhar spire and hamsa (goose) emblem above the Brahma Temple gate.",
+        "Silver coins embedded in the marble floor around the sanctum.",
+        "Evening bells and oil lamps reflected across the calm water from Varaha or Gau Ghat.",
+        "Small hilltop shrines such as Savitri Temple overlooking the town and desert hills."
+      ],
+      "ru": [
+        "Красный шпиль и изображение священного гуся-хамсы над входом в храм Брахмы.",
+        "Серебряные монеты, вмурованные в мраморный пол у святилища.",
+        "Вечерние звоны колоколов и огни на воде у гхатов Вараха или Гау-гхат.",
+        "Вид на город и пустынные холмы со стороны храма Савитри на возвышенности."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Remove shoes before stepping onto both the lake ghats and the temple courtyard; socks help when stone slabs heat up.",
+        "Cameras and phones are typically restricted inside the inner Brahma Temple sanctum — secure them at the designated deposit counter.",
+        "At the ghats, stay polite but firm if approached for unsolicited puja blessings or cash donations; agree on any ritual clearly first."
+      ],
+      "ru": [
+        "Снимайте обувь перед выходом на гхаты и во двор храма; днём на тёплых каменных плитах удобны носки.",
+        "Фотосъёмка и телефоны внутри основного зала храма Брахмы обычно запрещены — вещи оставляют в камере хранения.",
+        "На гхатах спокойно, но твёрдо отказывайтесь от навязчивых предложений провести пуджу или внести пожертвование, если вы не договаривались заранее."
+      ]
+    },
+    "why_guide": {
+      "en": "Pushkar's ghats can confuse first-time visitors due to persistent puja touts. Walking with a licensed guide keeps rituals respectful and transparent, explains the Brahma legend accurately, and pairs the lake smoothly with Jaipur or Jodhpur travel days.",
+      "ru": "На гхатах Пушкара новичкам бывает непросто из-за навязчивых «жрецов». С лицензированным гидом прогулка проходит спокойно и с уважением к традициям, вы узнаёте подлинный смысл легенды о Брахме и легко вписываете Пушкар в переезд между Джайпуром и Джодхпуром."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "jaipur",
+          "slug": "pushkar-camel-fair",
+          "label": "Pushkar Camel Fair"
+        },
+        {
+          "region": "jaipur",
+          "slug": "amber-fort",
+          "label": "Amber Fort, Jaipur"
+        },
+        {
+          "region": "jaipur",
+          "slug": "jantar-mantar-jaipur",
+          "label": "Jantar Mantar, Jaipur"
+        }
+      ],
+      "ru": [
+        {
+          "region": "jaipur",
+          "slug": "pushkar-camel-fair",
+          "label": "Ярмарка верблюдов в Пушкаре"
+        },
+        {
+          "region": "jaipur",
+          "slug": "amber-fort",
+          "label": "Форт Амбер, Джайпур"
+        },
+        {
+          "region": "jaipur",
+          "slug": "jantar-mantar-jaipur",
+          "label": "Джантар-Мантар, Джайпур"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "haridwar-rishikesh",
+    "slug": "har-ki-pauri-haridwar",
+    "hero_image": "images/monuments/haridwar_har_ki_pauri_01.jpeg",
+    "card_label": {
+      "en": "Har Ki Pauri, Haridwar",
+      "ru": "Хар-ки-Паури, Харидвар"
+    },
+    "card_alt": {
+      "en": "Pilgrims gathered along the Ganga ghats at Har Ki Pauri in Haridwar, Uttarakhand",
+      "ru": "Паломники на гхатах Ганги у Хар-ки-Паури в Харидваре, Уттаракханд"
+    },
+    "title": {
+      "en": "Har Ki Pauri, Haridwar",
+      "ru": "Хар-ки-Паури, Харидвар"
+    },
+    "subtitle": {
+      "en": "Haridwar's holiest river ghat, famed for its evening Ganga Aarti and as the focal point of Kumbh and Ardh Kumbh bathing.",
+      "ru": "Главный священный гхат Харидвара, известный вечерней церемонией Ганга Аарти и омовениями во время Кумбхи и Ардх-Кумбхи."
+    },
+    "meta_title": {
+      "en": "Har Ki Pauri Haridwar Guide: Ganga Aarti, History and Tips",
+      "ru": "Хар-ки-Паури в Харидваре: Ганга Аарти, советы и частные туры"
+    },
+    "meta_description": {
+      "en": "Guide to Har Ki Pauri in Haridwar: Brahma Kund legend, evening Ganga Aarti timing, Ardh Kumbh 2027 notes and respectful ghat tips.",
+      "ru": "Хар-ки-Паури в Харидваре: легенда Брахма-кунд, вечерняя Ганга Аарти, детали Ардх-Кумбхи 2027 и советы по посещению."
+    },
+    "schema_description": {
+      "en": "Historic sacred ghat on the banks of the Ganga River in Haridwar, Uttarakhand, famous for daily evening Ganga Aarti and Kumbh Mela gatherings.",
+      "ru": "Древний священный гхат на берегу Ганги в Харидваре (Уттаракханд), знаменитый вечерним обрядом Ганга Аарти и праздниками Кумбха-мела."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Haridwar",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Харидвар",
+        "addressRegion": "Уттаракханд",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Haridwar, Uttarakhand (~220 km from Delhi)"
+        },
+        {
+          "label": "Highlight",
+          "value": "Evening Ganga Aarti & Brahma Kund bathing steps"
+        },
+        {
+          "label": "2027 departure",
+          "value": "Uttarakhand & Ardh Kumbh Snan (3–11 Apr 2027)"
+        },
+        {
+          "label": "Allow",
+          "value": "2–3 hours (longer on festival days)"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Харидвар, Уттаракханд (~220 км от Дели)"
+        },
+        {
+          "label": "Главное событие",
+          "value": "Вечерняя Ганга Аарти и ступени Брахма-кунд"
+        },
+        {
+          "label": "Выезд 2027",
+          "value": "Уттаракханд и Ардх-Кумбха (3–11 апр 2027)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "2–3 часа (дольше в дни праздников)"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Where the Ganga leaves the Himalayan foothills and enters the North Indian plains lies Haridwar — literally 'Gateway to Hari' — and at its heart sits Har Ki Pauri. Hindu tradition associates the stone steps of Brahma Kund with a sacred drop of amrit (nectar of immortality) spilled during the churning of the cosmic ocean.",
+        "Every dusk, priests lift tiered brass oil lamps in synchronized arches while thousands of leaf-bowl diyas drift down the fast turquoise current. During the 2027 Haridwar Ardh Kumbh, major bathing days such as Nav Samvatsar draw large pilgrim crowds, so smart pacing and early arrival make all the difference."
+      ],
+      "ru": [
+        "Там, где Ганга выходит из предгорий Гималаев на равнины Северной Индии, расположен Харидвар — «Врата к Хари», а его духовным центром служит гхат Хар-ки-Паури. По преданию, именно у его главной купели Брахма-кунд упала капля амриты — нектара бессмертия.",
+        "Каждый вечер на закате жрецы синхронно поднимают многоярусные латунные светильники, пока тысячи лодочек из листьев с горящими огнями уносит быстрое течение. Во время Ардх-Кумбхи в Харидваре в 2027 году главные дни омовения, включая Нав Самватсар, собирают множество паломников, поэтому важны спокойный маршрут и ранний приезд."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The iconic white clock tower framing the central bathing channel across the footbridge.",
+        "Evening Ganga Aarti lamps and flower diyas released into the swift current.",
+        "The subtle contrast between Haridwar's older devotional atmosphere and Rishikesh's ashram vibe just upstream."
+      ],
+      "ru": [
+        "Белую часовую башню над центральным каналом для омовений напротив пешеходного моста.",
+        "Огни вечерней церемонии Ганга Аарти и плавающие корзинки с цветами на быстром течении.",
+        "Контраст между традиционной паломнической атмосферой Харидвара и более спокойным Ришикешем выше по течению."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Arrive 45–60 minutes before sunset to claim a clear, uncrowded viewing spot along the steps.",
+        "Wear modest clothing covering shoulders and knees, and carry footwear in a small cloth bag if moving between ghats.",
+        "On major festival or Ardh Kumbh days, inner lanes close to vehicles — expect extra walking or shuttle transfers."
+      ],
+      "ru": [
+        "Приходите за 45–60 минут до заката, чтобы спокойно занять удобное место с хорошим обзором.",
+        "Одевайтесь скромно (закрытые плечи и колени) и возьмите тканевый мешочек для обуви.",
+        "В дни крупных праздников и Ардх-Кумбхи въезд машин в центр ограничивается — будьте готовы к пешей прогулке или шаттлам."
+      ]
+    },
+    "why_guide": {
+      "en": "Har Ki Pauri's footbridges and crowds can overwhelm first-time visitors, especially near Kumbh dates. A private guide picks calmer vantage points, clarifies ritual etiquette and handles shuttles smoothly back toward Rishikesh or Dehradun.",
+      "ru": "На мостах и ступенях Хар-ки-Паури в толпе легко растеряться, особенно в дни Кумбхи. Лицензированный гид выбирает более спокойные точки обзора, объясняет правила поведения на обрядах и помогает без лишней суеты вернуться в Ришикеш или Дехрадун."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Triveni Ghat, Rishikesh"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Ram Jhula & Ganga Bridges"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "devprayag-sangam",
+          "label": "Devprayag Confluence"
+        }
+      ],
+      "ru": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Тривени-гхат, Ришикеш"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Рам-Джула и мосты Ришикеша"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "devprayag-sangam",
+          "label": "Слияние в Девпраяге"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "haridwar-rishikesh",
+    "slug": "rishikesh-ganga-bridges",
+    "hero_image": "images/monuments/rishikesh_ganga_01.jpeg",
+    "card_label": {
+      "en": "Ram Jhula & Ganga Bridges",
+      "ru": "Рам-Джула и мосты Ришикеша"
+    },
+    "card_alt": {
+      "en": "Suspension bridge over the Ganga River in Rishikesh, Uttarakhand",
+      "ru": "Подвесной мост через реку Гангу в Ришикеше, Уттаракханд"
+    },
+    "title": {
+      "en": "Ram Jhula, Janki Setu & Rishikesh Riverfront",
+      "ru": "Рам-Джула, Джанки-Сету и набережная Ришикеша"
+    },
+    "subtitle": {
+      "en": "Pedestrian suspension bridges linking Rishikesh's ashrams, temple spires and Himalayan riverfront cafés across the turquoise Ganga.",
+      "ru": "Пешеходные подвесные мосты, соединяющие ашрамы, храмы и тихие набережные Ришикеша над бирюзовой Гангой."
+    },
+    "meta_title": {
+      "en": "Rishikesh Bridges Guide: Ram Jhula, Janki Setu and Tips",
+      "ru": "Мосты Ришикеша: Рам-Джула, Джанки-Сету и советы по прогулке"
+    },
+    "meta_description": {
+      "en": "Walk Ram Jhula and Janki Setu over the Ganga in Rishikesh: ashram quarter views, monkey safety, riverfront cafés and private guided walks.",
+      "ru": "Рам-Джула и Джанки-Сету над Гангой в Ришикеше: кварталы ашрамов, виды на реку, советы по безопасности и прогулки с частным гидом."
+    },
+    "schema_description": {
+      "en": "Pedestrian suspension bridges spanning the Ganga River in Rishikesh, connecting Muni Ki Reti and the Swarg Ashram spiritual quarter.",
+      "ru": "Пешеходные подвесные мосты через реку Гангу в Ришикеше, соединяющие районы Муни-ки-Рети и Сварг-Ашрам."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rishikesh",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ришикеш",
+        "addressRegion": "Уттаракханд",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Muni Ki Reti / Swarg Ashram, Rishikesh"
+        },
+        {
+          "label": "Crossings",
+          "value": "Ram Jhula & Janki Setu pedestrian bridges"
+        },
+        {
+          "label": "Note",
+          "value": "Nearby Parmarth Niketan hosts a calmer evening Aarti"
+        },
+        {
+          "label": "Allow",
+          "value": "2–3 hours walking loop"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Муни-ки-Рети / Сварг-Ашрам, Ришикеш"
+        },
+        {
+          "label": "Переправы",
+          "value": "Пешеходные мосты Рам-Джула и Джанки-Сету"
+        },
+        {
+          "label": "Рядом",
+          "value": "У ашрама Пармартх Никетан проходит спокойная вечерняя Аарти"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "2–3 часа неспешной прогулки"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Here in the green foothills just upstream of Haridwar, the Ganga runs wide, clear and cold beneath Rishikesh's famous suspension bridges. Crossing on foot between Muni Ki Reti and Swarg Ashram reveals a lively patchwork of whitewashed ashrams, saffron-clad sadhus, bookshops, riverside steps and the distinctive tiered spire of Trayambakeshwar Temple nearby.",
+        "Pairing Ram Jhula with the wider Janki Setu downstream creates a natural circular walk along both banks, letting you observe daily yoga-town life without backtracking. On longer stays, it also sets up an easy morning detour upstream to the quiet meditation cave at Vashishta Gufa."
+      ],
+      "ru": [
+        "Выше по течению от Харидвара, среди зелёных предгорий Гималаев, Ганга течёт широкой и чистой под знаменитыми подвесными мостами Ришикеша. Пешая прогулка между районами Муни-ки-Рети и Сварг-Ашрам открывает живую мозаику белых ашрамов, садху в шафрановых одеждах, книжных лавок и ступеней у самой воды.",
+        "Соединив Рам-Джулу с более широким мостом Джанки-Сету ниже по течению, удобно пройти кольцевой маршрут по обоим берегам без лишних возвратов. При свободном утре отсюда легко съездить выше по реке к тихой медитационной пещере Васиштха-гуфа."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Morning mist rising off the turquoise Ganga framed by forested hills.",
+        "Parmarth Niketan ashram gardens and riverside statues along the Swarg Ashram bank.",
+        "Small stone shrines and sandalwood-scented lanes running parallel to the river."
+      ],
+      "ru": [
+        "Утреннюю дымку над бирюзовой Гангой в окружении лесистых склонов.",
+        "Сады и прибрежные скульптуры у ашрама Пармартх Никетан на восточном берегу.",
+        "Тихие переулки с маленькими храмами и лавками благовоний вдоль набережной."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Keep sunglasses, loose snacks and phones tucked away while crossing — macaques frequently linger on bridge cables.",
+        "Note that Lakshman Jhula has been closed to pedestrian traffic; use Ram Jhula and Janki Setu instead (and verify local status on the day).",
+        "Rishikesh's core spiritual zones are strictly vegetarian and alcohol-free."
+      ],
+      "ru": [
+        "Уберите очки, еду и телефоны при переходе — на тросах мостов часто сидят макаки.",
+        "Исторический мост Лакшман-Джула закрыт для пешеходов — для переправы используйте Рам-Джулу и Джанки-Сету.",
+        "В духовной части Ришикеша действует строгий запрет на алкоголь и мясную пищу."
+      ]
+    },
+    "why_guide": {
+      "en": "Walking with a local guide cuts through confusing pedestrian detours, pairs the bridges seamlessly with Beatles Ashram or Parmarth Aarti, and introduces the real history behind Rishikesh's major ashrams rather than tourist clichés.",
+      "ru": "Прогулка с гидом избавляет от путаницы с пешеходными обходами, удобно связывает мосты с ашрамом «Битлз» или вечерней Аарти у Пармартх Никетан и раскрывает реальную историю местных ашрамов без штампов."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Beatles Ashram (Chaurasi Kutia)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Triveni Ghat, Rishikesh"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Har Ki Pauri, Haridwar"
+        }
+      ],
+      "ru": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Ашрам «Битлз» (Чаураси Кутия)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Тривени-гхат, Ришикеш"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Хар-ки-Паури, Харидвар"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "haridwar-rishikesh",
+    "slug": "triveni-ghat-rishikesh",
+    "hero_image": "images/monuments/rishikesh_triveni_ghat_01.jpeg",
+    "card_label": {
+      "en": "Triveni Ghat, Rishikesh",
+      "ru": "Тривени-гхат, Ришикеш"
+    },
+    "card_alt": {
+      "en": "Evening Ganga Aarti ceremony at Triveni Ghat in Rishikesh, Uttarakhand",
+      "ru": "Вечерняя церемония Ганга Аарти на Тривени-гхате в Ришикеше, Уттаракханд"
+    },
+    "title": {
+      "en": "Triveni Ghat, Rishikesh",
+      "ru": "Тривени-гхат, Ришикеш"
+    },
+    "subtitle": {
+      "en": "Rishikesh's largest bathing ghat, gathering locals and pilgrims each dusk for a warm, accessible Ganga Aarti.",
+      "ru": "Самый крупный гхат Ришикеша, где каждый вечер местные жители и паломники собираются на душевную церемонию Ганга Аарти."
+    },
+    "meta_title": {
+      "en": "Triveni Ghat Rishikesh Guide: Evening Aarti and Tips",
+      "ru": "Тривени-гхат в Ришикеше: вечерняя Аарти и советы по визиту"
+    },
+    "meta_description": {
+      "en": "Experience evening Ganga Aarti at Triveni Ghat in Rishikesh: symbolic confluence, seating tips, nearby markets and private Uttarakhand tours.",
+      "ru": "Вечерняя Ганга Аарти на Тривени-гхате в Ришикеше: легенда о слиянии трёх рек, советы по местам и частные туры по Уттаракханду."
+    },
+    "schema_description": {
+      "en": "Largest sacred bathing ghat along the Ganga River in central Rishikesh, Uttarakhand, famous for daily evening Ganga Aarti.",
+      "ru": "Крупнейший священный гхат на реке Ганге в центре Ришикеша (Уттаракханд), известный ежедневной вечерней церемонией Ганга Аарти."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Rishikesh",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ришикеш",
+        "addressRegion": "Уттаракханд",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Central Rishikesh town"
+        },
+        {
+          "label": "Highlight",
+          "value": "Maha Ganga Aarti at sunset"
+        },
+        {
+          "label": "Atmosphere",
+          "value": "Devotional, spacious & family-friendly"
+        },
+        {
+          "label": "Allow",
+          "value": "60–90 minutes"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Центр Ришикеша"
+        },
+        {
+          "label": "Главное событие",
+          "value": "Вечерняя Маха Ганга Аарти на закате"
+        },
+        {
+          "label": "Атмосфера",
+          "value": "Тёплая, просторная и доступная"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "60–90 минут"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Named after the symbolic meeting of three sacred rivers — the Ganga, Yamuna and unseen Saraswati — Triveni Ghat serves as Rishikesh's main public riverfront. In the morning it stays brisk with bathers and offerings; by late afternoon, families, students and travelers gather on the wide stepped terrace facing the water.",
+        "Compared to Har Ki Pauri's vast pilgrimage energy, Triveni Ghat's sunset Aarti feels approachable and musical, accompanied by conch shells, clapping hymns and floating lamps along the current."
+      ],
+      "ru": [
+        "Названный в честь символического слияния трёх священных рек — Ганги, Ямуны и незримой Сарасвати — Тривени-гхат служит главной набережной Ришикеша. Утром здесь идут омовения и подношения, а ближе к закату широкие ступени заполняют семьи, студенты и путешественники.",
+        "По сравнению с масштабной энергией Хар-ки-Паури в Харидваре, вечерняя Аарти на Тривени-гхате ощущается более камерной и музыкальной — под звуки раковин, пение гимнов и мерцание плавающих лампадок."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "Synchronized flame lamps raised by young priests beside the river shrine.",
+        "Leaf boats filled with marigolds and wicks released at dusk.",
+        "Evening bells echoing across the open mountain valley."
+      ],
+      "ru": [
+        "Синхронное вращение огненных светильников у прибрежного алтаря.",
+        "Кораблики из листьев с бархатцами и фитильками, которые пускают по течению.",
+        "Эхо колоколов и раковин над широкой горной долиной."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Arrive 30 minutes before sunset to sit near the front rows without rushing.",
+        "Bring a light shawl outside peak summer — breezes off the Ganga cool quickly once the sun drops behind the ridge.",
+        "Keep shoes near the entrance racks and carry a small bag for personal items."
+      ],
+      "ru": [
+        "Приезжайте за полчаса до заката, чтобы спокойно сесть ближе к воде.",
+        "Вне жарких месяцев возьмите лёгкую накидку — после захода солнца от реки быстро тянет прохладой.",
+        "Обувь оставляют у входа; документы и телефон держите в небольшой сумке при себе."
+      ]
+    },
+    "why_guide": {
+      "en": "A guide handles parking in Rishikesh's busy market lanes around Triveni Ghat, translates the chants and symbolism behind the Aarti, and times your exit smoothly back to the hotel for dinner.",
+      "ru": "Гид берёт на себя логистику и парковку в оживлённых переулках центра, переводит смысл мантр и обряда Аарти и помогает спокойно вернуться в отель после завершения церемонии."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Ram Jhula & Ganga Bridges"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Beatles Ashram (Chaurasi Kutia)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Har Ki Pauri, Haridwar"
+        }
+      ],
+      "ru": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Рам-Джула и мосты Ришикеша"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Ашрам «Битлз» (Чаураси Кутия)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Хар-ки-Паури, Харидвар"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "haridwar-rishikesh",
+    "slug": "beatles-ashram-rishikesh",
+    "hero_image": "images/monuments/rishikesh_beatles_ashram_01.jpeg",
+    "card_label": {
+      "en": "Beatles Ashram",
+      "ru": "Ашрам «Битлз»"
+    },
+    "card_alt": {
+      "en": "Stone-clad meditation domes and painted murals inside the Beatles Ashram in Rishikesh",
+      "ru": "Каменные купола для медитации и настенные росписи в ашраме «Битлз» в Ришикеше"
+    },
+    "title": {
+      "en": "Beatles Ashram (Chaurasi Kutia), Rishikesh",
+      "ru": "Ашрам «Битлз» (Чаураси Кутия), Ришикеш"
+    },
+    "subtitle": {
+      "en": "A forest-wrapped former meditation retreat where the Beatles studied in 1968, now filled with ivy, stone domes and street art.",
+      "ru": "Бывший центр медитации в лесной тишине, где в 1968 году гостили «Битлз»: каменные купола, увитые плющом, и яркие фрески."
+    },
+    "meta_title": {
+      "en": "Beatles Ashram Rishikesh Guide: History, Murals and Tips",
+      "ru": "Ашрам «Битлз» в Ришикеше: история, фрески и советы по визиту"
+    },
+    "meta_description": {
+      "en": "Explore Chaurasi Kutia (Beatles Ashram) in Rishikesh: 1968 history, 84 meditation domes, mural halls, Rajaji Reserve setting and walking tips.",
+      "ru": "Чаураси Кутия (ашрам «Битлз») в Ришикеше: история 1968 года, 84 купола для медитации, росписи и прогулка на границе заповедника Раджаджи."
+    },
+    "schema_description": {
+      "en": "Former ashram of Maharishi Mahesh Yogi inside the edge of Rajaji Tiger Reserve in Rishikesh, famous for the Beatles' 1968 stay and mural-covered halls.",
+      "ru": "Бывший ашрам Махариши Махеш Йоги на границе заповедника Раджаджи в Ришикеше, знаменитый визитом «Битлз» в 1968 году и настенными росписями."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Swarg Ashram, Rishikesh",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Сварг-Ашрам, Ришикеш",
+        "addressRegion": "Уттаракханд",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Swarg Ashram bank, edge of Rajaji Tiger Reserve"
+        },
+        {
+          "label": "Historic link",
+          "value": "Visited by the Beatles in early 1968"
+        },
+        {
+          "label": "Architecture",
+          "value": "84 pebble-faced meditation domes (Chaurasi Kutia)"
+        },
+        {
+          "label": "Allow",
+          "value": "1.5–2 hours"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Берег Сварг-Ашрам, окраина заповедника Раджаджи"
+        },
+        {
+          "label": "История",
+          "value": "Визит группы The Beatles в начале 1968 года"
+        },
+        {
+          "label": "Архитектура",
+          "value": "84 каменных купола для медитации (Чаураси Кутия)"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "1,5–2 часа"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Officially known as Chaurasi Kutia ('84 meditation huts'), this forested hillside retreat served as Maharishi Mahesh Yogi's international training centre for Transcendental Meditation in the 1960s. In February 1968, the Beatles stayed here for several weeks, writing dozens of songs that later shaped the White Album and Abbey Road.",
+        "After years of abandonment, the site reopened as an atmospheric eco-heritage park managed by the forest department. Nature has softened the concrete arches and pebble-clad domes, while the grand Cathedral Hall holds vibrant contemporary murals celebrating Indian spirituality and 1960s music."
+      ],
+      "ru": [
+        "Официально комплекс называется Чаураси Кутия («84 хижины для медитации») — в 1960-е годы здесь находился международный центр трансцендентальной медитации Махариши Махеш Йоги. В феврале 1968 года сюда приехали участники The Beatles и написали десятки песен, многие из которых позже вошли в «Белый альбом» и Abbey Road.",
+        "После долгих лет запустения территорию открыли как тихий лесной парк наследия. Каменные арки и округлые купола постепенно заросли зеленью, а стены бывшего главного зала украсили яркие современные муралы, соединяющие индийскую духовность и культуру 1960-х."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The iconic 'Beatles Cathedral' lecture hall covered in colorful portraits and lyrics.",
+        "Rows of quiet, rounded stone-pebble meditation pods echoing softly inside.",
+        "Views of the Ganga drifting past the forested edge of the complex."
+      ],
+      "ru": [
+        "Бывший лекционный зал («Собор Битлз») с яркими портретами и граффити.",
+        "Ряды тихих каменных куполов с особой акустикой внутри.",
+        "Виды на излучину Ганги с зелёной возвышенности комплекса."
+      ]
+    },
+    "tips": {
+      "en": [
+        "Visit early in the morning for cooler light, birdsong and quieter domes.",
+        "Bring drinking water, repellent during warmer months and sturdy walking shoes for uneven stone paths.",
+        "Entry fees are collected by the forest department at the gate — verify live rates on the day."
+      ],
+      "ru": [
+        "Лучше приходить с утра — тише, прохладнее и мягкий свет для фотографий.",
+        "Возьмите воду, средство от насекомых в тёплое время и удобную обувь для каменных тропинок.",
+        "Входные билеты продаются на воротах департамента лесного хозяйства — актуальную цену лучше уточнять в день визита."
+      ]
+    },
+    "why_guide": {
+      "en": "Walking the grounds with context turns quiet concrete ruins into a rich story spanning 1960s music history, Rishikesh's ashram architecture and the surrounding Rajaji forest ecosystem.",
+      "ru": "С гидом тихие заброшенные постройки превращаются в живой рассказ о музыке 1960-х, устройстве ашрамов Ришикеша и природе соседнего заповедника Раджаджи."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Ram Jhula & Ganga Bridges"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Triveni Ghat, Rishikesh"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "devprayag-sangam",
+          "label": "Devprayag Confluence"
+        }
+      ],
+      "ru": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Рам-Джула и мосты Ришикеша"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "triveni-ghat-rishikesh",
+          "label": "Тривени-гхат, Ришикеш"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "devprayag-sangam",
+          "label": "Слияние в Девпраяге"
+        }
+      ]
+    },
+    "gallery": []
+  },
+  {
+    "region": "haridwar-rishikesh",
+    "slug": "devprayag-sangam",
+    "hero_image": "images/monuments/devprayag_sangam_01.jpeg",
+    "card_label": {
+      "en": "Devprayag Confluence",
+      "ru": "Слияние в Девпраяге"
+    },
+    "card_alt": {
+      "en": "Confluence of the green Bhagirathi and blue-grey Alaknanda rivers at Devprayag, Uttarakhand",
+      "ru": "Слияние зелёной Бхагиратхи и сине-серой Алакнанды в Девпраяге, Уттаракханд"
+    },
+    "title": {
+      "en": "Devprayag Confluence (Birth of the Ganga)",
+      "ru": "Девпраяг — место слияния и рождения Ганги"
+    },
+    "subtitle": {
+      "en": "The dramatic Himalayan town where the Bhagirathi and Alaknanda meet in two distinct colors to officially form the Ganga.",
+      "ru": "Живописный гималайский городок, где разноцветные потоки Бхагиратхи и Алакнанды сливаются, давая начало реке Ганге."
+    },
+    "meta_title": {
+      "en": "Devprayag Guide: Ganga Confluence, Views and Private Tours",
+      "ru": "Девпраяг: слияние Бхагиратхи и Алакнанды, советы и туры"
+    },
+    "meta_description": {
+      "en": "Day trip from Rishikesh to Devprayag in Uttarakhand: the two-color river confluence that creates the Ganga, old lanes, Raghunath Temple and tips.",
+      "ru": "Поездка из Ришикеша в Девпраяг (Уттаракханд): слияние двух рек в единую Гангу, храм Рагхунатх, смотровые точки и советы."
+    },
+    "schema_description": {
+      "en": "Sacred Himalayan confluence town in Tehri Garhwal district, Uttarakhand, where the Alaknanda and Bhagirathi rivers unite to become the Ganga.",
+      "ru": "Священный гималайский город в округе Техри-Гархвал (Уттаракханд), где реки Алакнанда и Бхагиратхи сливаются в единую Гангу."
+    },
+    "address": {
+      "en": {
+        "@type": "PostalAddress",
+        "addressLocality": "Devprayag (Tehri Garhwal)",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "ru": {
+        "@type": "PostalAddress",
+        "addressLocality": "Девпраяг (Техри-Гархвал)",
+        "addressRegion": "Уттаракханд",
+        "addressCountry": "IN"
+      }
+    },
+    "facts": {
+      "en": [
+        {
+          "label": "Location",
+          "value": "Tehri Garhwal (~70 km upstream of Rishikesh)"
+        },
+        {
+          "label": "Geography",
+          "value": "Bhagirathi + Alaknanda merge into the Ganga"
+        },
+        {
+          "label": "Drive time",
+          "value": "About 2–2.5 hours each way along the gorge"
+        },
+        {
+          "label": "Allow",
+          "value": "Half-day or full-day excursion"
+        }
+      ],
+      "ru": [
+        {
+          "label": "Расположение",
+          "value": "Техри-Гархвал (~70 км выше Ришикеша)"
+        },
+        {
+          "label": "География",
+          "value": "Слияние Бхагиратхи и Алакнанды в реку Гангу"
+        },
+        {
+          "label": "Дорога",
+          "value": "Около 2–2,5 часа в одну сторону по ущелью"
+        },
+        {
+          "label": "Время на осмотр",
+          "value": "Полдня или целая выездная экскурсия"
+        }
+      ]
+    },
+    "overview": {
+      "en": [
+        "Perched steeply above a V-shaped gorge in the Garhwal Himalayas, Devprayag is the last of Uttarakhand's five sacred river confluences (Panch Prayag) and the exact spot where the name 'Ganga' begins. Watching the calmer jade-tinted Bhagirathi collide with the sediment-rich, churning Alaknanda creates one of North India's most arresting natural sights.",
+        "Beyond the highway viewpoints, steep stone lanes wind past old slate-roofed houses and the stone Raghunathji Temple down to the triangular bathing ghat right at the junction."
+      ],
+      "ru": [
+        "На крутых склонах V-образного ущелья Гархвальских Гималаев примостился Девпраяг — последнее из пяти священных слияний Уттаракханда (Панч Праяг) и точка, откуда река официально носит имя Ганга. Столкновение более спокойной изумрудной Бхагиратхи с бурной Алакнандой — одно из самых впечатляющих зрелищ Северной Индии.",
+        "Помимо смотровых площадок на шоссе, крутые каменные улочки с домами под сланцевыми крышами ведут мимо древнего храма Рагхунатхджи вниз, к самому треугольному гхату у стрелки двух рек."
+      ]
+    },
+    "look_for": {
+      "en": [
+        "The crisp color line where the two rivers mix — sharpest outside peak monsoon silt.",
+        "The elevated highway viewpoint looking straight down onto the village rooftops and confluence.",
+        "Raghunathji Temple standing quietly above the stepped stone descent to the ghat."
+      ],
+      "ru": [
+        "Чёткую границу двух оттенков воды — лучше всего она видна вне пика муссонов.",
+        "Панораму с верхней дороги прямо на черепичные крыши и стрелку рек.",
+        "Каменный храм Рагхунатхджи над ступенчатым спуском к воде."
+      ]
+    },
+    "tips": {
+      "en": [
+        "If prone to motion sickness on winding Himalayan roads, take precautions before leaving Rishikesh.",
+        "Plan for plenty of stairs when walking down to the riverfront ghat and back up to the vehicle.",
+        "Early morning departures return cleaner river colors and steadier canyon light for photography."
+      ],
+      "ru": [
+        "На горном серпантине от Ришикеша может укачивать — примите меры заранее.",
+        "Будьте готовы к затяжным лестницам на спуске к гхату и подъёме обратно к машине.",
+        "Ранний выезд утром даёт более чистый цвет воды и лучший свет в ущелье."
+      ]
+    },
+    "why_guide": {
+      "en": "The canyon drive offers scenic pullouts that rushed taxis skip. A licensed guide times photo stops, walks you through the living heritage of Devprayag's old town and explains the sacred geography connecting Rishikesh, Haridwar and the high Himalayan glaciers.",
+      "ru": "На горной дороге много красивых видовых точек, которые обычное такси просто пролетает. Гид планирует остановки для съёмки, проводит по старому городу и объясняет духовную географию, связывающую Харидвар, Ришикеш и высокогорные ледники Гималаев."
+    },
+    "nearby": {
+      "en": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Ram Jhula & Ganga Bridges"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Beatles Ashram (Chaurasi Kutia)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Har Ki Pauri, Haridwar"
+        }
+      ],
+      "ru": [
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "rishikesh-ganga-bridges",
+          "label": "Рам-Джула и мосты Ришикеша"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "beatles-ashram-rishikesh",
+          "label": "Ашрам «Битлз» (Чаураси Кутия)"
+        },
+        {
+          "region": "haridwar-rishikesh",
+          "slug": "har-ki-pauri-haridwar",
+          "label": "Хар-ки-Паури, Харидвар"
+        }
+      ]
+    },
+    "gallery": []
   }
 ]
