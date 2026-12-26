@@ -386,7 +386,7 @@
     "flights_included": false,
     "flights_note_en": "International flights to Delhi (DEL) excluded. Optional return flight Dehradun (DED) → DEL or comfortable AC road/Vande Bharat transfer. Expect outer shuttle/walking access around Har Ki Pauri on Wed 7 Apr (Nav Samvatsar Snan day).",
     "flights_note_ru": "Перелёты в Дели (DEL) и обратно не включены. Обратный путь возможен по дороге/на поезде Vande Bharat или рейсом Дехрадун (DED) → DEL. В день омовения Нав Самватсар (Ср 7 апр) возможны пешеходные зоны и шаттлы вокруг гхата Хар-ки-Паури.",
-    "image": "images/monuments/varanasi_ganga_aarti_01.jpeg",
+    "image": "images/monuments/rishikesh_ganga_01.jpeg",
     "summary_en": "Witness the sacred Nav Samvatsar Ardh Kumbh Snan in Haridwar on Wed 7 Apr (far calmer than the 14 Apr royal bath), paired with Rishikesh ashrams, Devprayag and crisp Garhwal foothills.",
     "summary_ru": "Участие в священном омовении Нав Самватсар (Ср 7 апр) на Ардх-Кумбха Мела в Харидваре (гораздо спокойнее пикового дня 14 апр), ашрамы Ришикеша, Девпраяг и предгорья Гархвала.",
     "highlight_tag_en": "Ardh Kumbh Snan · Wed 7 Apr",
@@ -505,7 +505,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1200,
-    "price_5star_usd": 1720
+    "price_5star_usd": 1720,
+    "image_alt_en": "Suspension bridge over the Ganga River in Rishikesh, Uttarakhand",
+    "image_alt_ru": "Подвесной мост через реку Гангу в Ришикеше, Уттаракханд"
   },
   {
     "departure_id": "DEP-HP-2027-05",
@@ -909,7 +911,7 @@
     "flights_included": false,
     "flights_note_en": "Early morning return flights Delhi (DEL) ↔ Leh (IXL) are not included — please book them ONLY after receiving written confirmation from Vikramjeet. We fly into Leh in July to avoid Manali–Leh monsoon landslides.",
     "flights_note_ru": "Утренние авиабилеты Дели (DEL) ↔ Лех (IXL) не включены — покупайте их ТОЛЬКО после письменного подтверждения брони от Викрамджита. В июле летим напрямую в Лех, чтобы избежать муссонных оползней на дороге Манали–Лех.",
-    "image": "images/monuments/gangtok_tsomgo_lake_01.jpeg",
+    "image": "images/monuments/ladakh_pangong_lake_01.jpeg",
     "summary_en": "India's only summer Himalayan window shielded from monsoon rain. Updated 2027 price ($1,575 twin share) includes Inner Line Permits, monastery fees, and 2×–3× Toyota Innova Crystas.",
     "summary_ru": "Единственный регион Гималаев, сухой в июле во время муссонов. В обновлённую цену ($1 575/чел.) включены разрешения Inner Line Permits, входные билеты и внедорожники Toyota Innova Crysta.",
     "highlight_tag_en": "Monsoon-Proof · Permits Incl.",
@@ -1038,7 +1040,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1800,
-    "price_5star_usd": 2385
+    "price_5star_usd": 2385,
+    "image_alt_en": "Pangong Lake with turquoise water and snow-capped Himalayan peaks, Ladakh",
+    "image_alt_ru": "Озеро Пангонг с бирюзовой водой и заснеженными вершинами Гималаев, Ладакх"
   },
   {
     "departure_id": "DEP-DUS-2027-10",
@@ -1436,7 +1440,7 @@
     "flights_included": false,
     "flights_note_en": "International flights to DEL excluded. Guests adding Varanasi Dev Deepawali (Sat 13–Mon 15 Nov, +$390/pp) leave Jaipur on Sat 13 Nov morning by flight JAI → VNS (excluded) to reach Varanasi ghats before the 17:11–19:48 IST lamp-lighting.",
     "flights_note_ru": "Перелёты в Дели не включены. Для гостей, добавляющих расширение «Дев Дипавали в Варанаси» (Сб 13 – Пн 15 ноя, +$390/чел.), вылет из Джайпура в Варанаси (JAI → VNS, не включён) утром 13 ноября, чтобы успеть на зажжение ламп на гхатах в 17:11–19:48 IST.",
-    "image": "images/monuments/jaisalmer_sam_sand_dunes_01.jpeg",
+    "image": "images/monuments/pushkar_camel_fair_01.jpeg",
     "summary_en": "Aligned with Russia's 4–7 Nov holiday. Full Pushkar Camel Fair around the desert lake (~6–14 Nov), Jaipur, Jodhpur & Udaipur—with an optional Varanasi Dev Deepawali split-off extension (13–15 Nov).",
     "summary_ru": "Под праздники 4–7 ноября. Ярмарка верблюдов в Пушкаре (~6–14 ноя), Джайпур, Джодхпур и Удайпур — плюс опциональное расширение «Дев Дипавали в Варанаси» (13–15 ноя).",
     "highlight_tag_en": "RU 4–7 Nov · +Dev Deepawali Option",
@@ -1565,7 +1569,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1550,
-    "price_5star_usd": 2135
+    "price_5star_usd": 2135,
+    "image_alt_en": "Pushkar Camel Fair tent camp at sunset, Rajasthan",
+    "image_alt_ru": "Палаточный лагерь ярмарки верблюдов в Пушкаре на закате, Раджастхан"
   },
   {
     "departure_id": "DEP-DDW-2027-11",

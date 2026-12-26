@@ -137,8 +137,8 @@ def run_checks(target: Path, mode: str) -> int:
             errors.append(f"[{rel}] Untranslated English aria-label on RU page")
         if is_ru and re.search(r"\(min [246]\)", txt):
             errors.append(f"[{rel}] Untranslated '(min N)' on RU page")
-        if re.search(r"go\s*/\s*no[-\s]?go", txt, re.I):
-            errors.append(f"[{rel}] Removed 'Go/No-Go' wording still present")
+        if re.search(r"15[-\s]?day|15\s+days|go\s*/\s*no[-\s]?go|за\s+15|правило\s+15", txt, re.I):
+            errors.append(f"[{rel}] Forbidden 15-day / Go/No-Go wording present")
         if is_ru and "fonts.googleapis.com" in txt and "subset=cyrillic" not in txt:
             errors.append(f"[{rel}] Missing subset=cyrillic in Google Fonts on RU page")
         if is_ru and re.search(r"Гид,\s+с всеиндийской|гидом,\s+с всеиндийской|лицензированный всеиндийский лицензированный", txt):

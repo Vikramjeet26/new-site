@@ -381,6 +381,110 @@ class SiteBuilder:
             f'<script async src="https://www.jscache.com/wejs?wtype=rated&amp;uniq=348&amp;locationId={loc_id}&amp;lang=en_US&amp;display_version=2" data-loadtrk onload="this.loadtrk=true"></script></div></div></div></section>'
         )
 
+    def departures_for_monument(self, m: dict) -> list[dict]:
+        """Match 2027 group departures visiting this exact monument (text-only; never by temp image)."""
+        reg, slug = m["region"], m["slug"]
+        title_base = m["title"]["en"].split("(")[0].split(",")[0].strip().lower()
+        exact_rules = {
+            ("delhi", "humayuns-tomb"): ["humayun"],
+            ("delhi", "qutub-minar"): ["qutub minar"],
+            ("delhi", "india-gate"): ["india gate"],
+            ("delhi", "jama-masjid"): ["jama masjid"],
+            ("delhi", "chandni-chowk"): ["chandni chowk"],
+            ("agra", "taj-mahal"): ["taj mahal"],
+            ("agra", "agra-fort"): ["agra fort"],
+            ("agra", "fatehpur-sikri"): ["fatehpur sikri"],
+            ("agra", "mehtab-bagh"): ["mehtab bagh"],
+            ("agra", "itimad-ud-daulah"): ["baby taj", "itimad-ud-daulah", "itimad ud daulah"],
+            ("agra", "prem-mandir-vrindavan"): ["prem mandir"],
+            ("jaipur", "amber-fort"): ["amber fort"],
+            ("jaipur", "hawa-mahal"): ["hawa mahal"],
+            ("jaipur", "jal-mahal"): ["jal mahal"],
+            ("jaipur", "jantar-mantar-jaipur"): ["jantar mantar"],
+            ("jaipur", "nahargarh-fort"): ["nahargarh"],
+            ("jaipur", "jaigarh-fort"): ["jaigarh"],
+            ("jaipur", "chand-baori"): ["chand baori", "abhaneri"],
+            ("jodhpur", "mehrangarh-fort"): ["mehrangarh"],
+            ("jodhpur", "jaswant-thada"): ["jaswant thada"],
+            ("jodhpur", "jodhpur-blue-city"): ["blue city"],
+            ("jodhpur", "ranakpur-jain-temple"): ["ranakpur"],
+            ("jodhpur", "kumbhalgarh-fort"): ["kumbhalgarh"],
+            ("udaipur", "lake-pichola"): ["lake pichola"],
+            ("udaipur", "jagdish-temple-udaipur"): ["jagdish temple"],
+            ("udaipur", "chittorgarh-fort"): ["chittorgarh"],
+            ("ranthambore", "ranthambore-tiger-safari"): ["ranthambore"],
+            ("ranthambore", "ranthambore-fort"): ["ranthambore fort"],
+            ("ranthambore", "keoladeo-national-park"): ["keoladeo", "bharatpur"],
+            ("himachal", "viceregal-lodge-shimla"): ["viceregal lodge"],
+            ("himachal", "christ-church-shimla"): ["christ church"],
+            ("himachal", "the-ridge-shimla"): ["the ridge"],
+            ("himachal", "bhootnath-temple-mandi"): ["bhootnath"],
+            ("himachal", "naggar-castle"): ["naggar castle"],
+            ("himachal", "roerich-art-gallery-naggar"): ["roerich"],
+            ("himachal", "hadimba-devi-temple"): ["hadimba"],
+            ("himachal", "vashisht-hot-springs"): ["vashisht hot springs", "vashisht springs", "источники вашишт", "manali & vashisht"],
+            ("himachal", "solang-valley"): ["solang"],
+            ("himachal", "bir-billing-paragliding"): ["bir-billing", "paragliding"],
+            ("himachal", "mcleod-ganj"): ["mcleod ganj"],
+            ("amritsar", "golden-temple"): ["golden temple"],
+            ("varanasi", "dashashwamedh-ghat"): ["dashashwamedh"],
+            ("varanasi", "kashi-vishwanath-temple"): ["kashi vishwanath"],
+            ("varanasi", "dhamek-stupa"): ["dhamek stupa", "sarnath"],
+            ("varanasi", "varanasi-sunrise-boat-ride"): ["sunrise boat"],
+        }
+        # Disambiguate shared monument names strictly by region context
+        ctx_rules = {
+            ("jaipur", "city-palace-jaipur"): ("jaipur", "city palace"),
+            ("udaipur", "city-palace-udaipur"): ("udaipur", "city palace"),
+            ("varanasi", "ganga-aarti"): ("varanasi", "aarti"),
+        }
+        matched = []
+        for d in self.departures:
+            if d.get("status") == "completed":
+                continue
+            hay = " ".join([
+                d.get("title_en", ""), d.get("summary_en", ""),
+                " ".join(" ".join(x) for x in d.get("itinerary_en", []))
+            ]).lower()
+            if (reg, slug) in ctx_rules:
+                req_reg, req_term = ctx_rules[(reg, slug)]
+                if req_reg in hay and req_term in hay:
+                    matched.append(d)
+                continue
+            keys = exact_rules.get((reg, slug))
+            if keys:
+                if any(k in hay for k in keys):
+                    matched.append(d)
+                continue
+            if len(title_base) >= 7 and title_base in hay:
+                # Extra guard against generic region leakage
+                if reg == "varanasi" and "varanasi" not in hay:
+                    continue
+                if reg == "himachal" and "himachal" not in hay and "shimla" not in hay and "manali" not in hay:
+                    continue
+                matched.append(d)
+        matched.sort(key=lambda x: x["start_date"])
+        return matched
+
+    def render_booking_reassurance(self, lang: str) -> str:
+        if lang == "ru":
+            return (
+                '<div class="reassure-bar">'
+                '<strong>Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены</strong>'
+                '<ul class="reassure-list">'
+                '<li>Лично ведёт всеиндийский гид с лицензией IITG — Викрамджит Сингх</li>'
+                '<li>Выезд от 2 чел. · Присоединиться можно, пока есть места</li>'
+                '</ul></div>'
+            )
+        return (
+            '<div class="reassure-bar">'
+            '<strong>No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded</strong>'
+            '<ul class="reassure-list">'
+            '<li>Personally led by Pan-India IITG-licensed guide Vikramjeet Singh</li>'
+            '<li>Runs from 2 guests · Late joiners welcome while seats remain</li>'
+            '</ul></div>'
+        )
+
     def render_terms_strip(self, lang: str) -> str:
         visa = self.site["visa_note"][lang]
         if lang == "ru":
@@ -450,12 +554,13 @@ class SiteBuilder:
             if lang == "ru"
             else f'{d["seats_left"]}/{d["seats_total"]} left'
         )
+        img_alt = (d.get("image_alt_ru") if lang == "ru" else d.get("image_alt_en")) or title
         return (
             f'<a class="dep-card" href="{href}" data-month="{d["month"]}" data-region="{d["region"]}" '
             f'data-status="{d["status"]}" data-addon="{1 if d.get("is_addon") else 0}" '
             f'data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" '
             f'data-tour-code="{d["tour_code"]}" data-price-usd="{d["price_twin_usd"]}">'
-            f'<div class="dth"><img src="{pref}{d["image"]}" alt="{esc(title)}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<div class="dth"><img src="{pref}{d["image"]}" alt="{esc(img_alt)}" loading="lazy" decoding="async" onerror="ph(this)">'
             f'<span class="dep-badge {st_cls}">{st_txt}</span>{opt_badge}</div>'
             f'<div class="dbd"><span class="dep-dates">{esc(dates)} · {days_lbl}</span>'
             f'<h3>{esc(title)}</h3><p>{esc(summary)}</p>'
@@ -647,7 +752,7 @@ class SiteBuilder:
                 '</div></div></section>'
             )
             main = (
-                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="India Private Guide" fetchpriority="high" onerror="ph(this)">'
+                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Тадж-Махал на рассвете с отражением в центральном бассейне, Агра" fetchpriority="high" onerror="ph(this)">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Частные туры и мини-группы</span>'
                 '<h1>Индия, <em>созданная</em> специально для вас.</h1>'
                 '<p>Индивидуальные маршруты и мини-группы 2027 года (гарантированно от 2 человек) с гидом с всеиндийской лицензией IITG и опытом 20+ лет — на русском или английском.</p>'
@@ -704,7 +809,7 @@ class SiteBuilder:
                 '</div></div></section>'
             )
             main = (
-                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="India Private Guide" fetchpriority="high" onerror="ph(this)">'
+                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Taj Mahal at sunrise reflected in the central pool, Agra" fetchpriority="high" onerror="ph(this)">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Private &amp; small-group journeys</span>'
                 '<h1>India, <em>thoughtfully</em> crafted around you.</h1>'
                 '<p>Private custom tours and 2027 small-group departures (guaranteed to run from just 2 guests), led personally by a Pan-India IITG licensed guide with 20+ years of experience.</p>'
@@ -1088,7 +1193,7 @@ class SiteBuilder:
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if lang=="ru" else "Home"}</a> · {"Групповые туры 2027" if lang=="ru" else "Group Departures 2027"}</div>'
             f'<h1>{"Авторские мини-группы 2027" if lang=="ru" else "2027 Hosted Small-Group Departures"}</h1>'
             f'<p>{"10 фиксированных выездов (2–12 гостей, гарантированно от 2 участников) + расширение «Дев Дипавали в Варанаси» — каждый тур лично ведёт Викрамджит Сингх (всеиндийская лицензия IITG)." if lang=="ru" else "10 dated departures (2–12 guests, guaranteed to run from 2 bookings) plus our Varanasi Dev Deepawali add-on — every journey personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide)."}</p></div></section>'
-            f'<section class="sec"><div class="wrap">{self.render_currency_bar(lang)}'
+            f'<section class="sec"><div class="wrap">{self.render_booking_reassurance(lang)}{self.render_currency_bar(lang)}'
             f'<div class="filter-bar">'
             f'<select id="f-month" aria-label="{"Месяц" if lang=="ru" else "Month"}"><option value="">{"Все месяцы" if lang=="ru" else "All months"}</option>{m_opts}</select>'
             f'<select id="f-region" aria-label="{"Регион" if lang=="ru" else "Region"}"><option value="">{"Все регионы" if lang=="ru" else "All regions"}</option>{r_opts}</select>'
@@ -1143,9 +1248,10 @@ class SiteBuilder:
             if lang == "ru"
             else f'Hello Vikramjeet, I want to reserve a seat on {title} ({dates}, {d["departure_id"]}).'
         )
+        img_alt = (d.get("image_alt_ru") if lang == "ru" else d.get("image_alt_en")) or title
         seats_str = f'{d["seats_left"]} / {d["seats_total"]} (мин. {min_g})' if lang == "ru" else f'{d["seats_left"]} / {d["seats_total"]} (min {min_g})'
         main = (
-            f'<section class="jh"><img class="cover" src="{pref}{d["image"]}" alt="{esc(title)}" fetchpriority="high" onerror="ph(this)">'
+            f'<section class="jh"><img class="cover" src="{pref}{d["image"]}" alt="{esc(img_alt)}" fetchpriority="high" onerror="ph(this)">'
             '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.45),rgba(13,22,32,.92))"></div>'
             f'<div class="hc"><div class="bc" style="color:#fff"><a href="{pref}{home_rel}departures/">{"Групповые туры" if lang=="ru" else "Group Departures"}</a> · {d["departure_id"]}</div>'
             f'<h1>{esc(title)}</h1><p>{esc(dates)} · {esc(region)}</p></div></section>'
@@ -1177,8 +1283,8 @@ class SiteBuilder:
             f'<p style="margin-top:8px"><b>{"Авиабилеты и логистика:" if lang=="ru" else "Flights guidance:"}</b> {esc(flights)}</p>'
             f'<h2>{"Виза, оплата и условия отмены" if lang=="ru" else "Visa, Deposit & Cancellation Terms"}</h2><ul class="good">'
             f'<li><b>{"Депозит:" if lang=="ru" else "Deposit:"}</b> 15% ({self.price_span(d["deposit_usd"], lang, no_dual=True)} / {"чел." if lang=="ru" else "pp"})</li>'
-            f'<li><b>{"Личное подтверждение:" if lang=="ru" else "Personal confirmation:"}</b> {"Бронь не оформляется автоматически — Викрамджит лично подтверждает места, отели и выезд до оплаты депозита. Выезд проводится от " + str(min_g) + " гостей; присоединиться можно и позже, пока есть места." if lang=="ru" else "No instant auto-booking — Vikramjeet personally confirms seats, hotels and the run before any deposit is paid. Departures run from just " + str(min_g) + " guests; late joiners are welcome while seats remain."}</li>'
-            f'<li><b>{"Авиабилеты:" if lang=="ru" else "Flights:"}</b> {"Международные и внутренние авиабилеты никогда не входят в стоимость. Покупайте билеты только после письменного подтверждения брони." if lang=="ru" else "International and domestic flight tickets are never included. Please book flights only after receiving written confirmation."}</li>'
+            f'<li><b>{"Условия бронирования:" if lang=="ru" else "Booking & payment:"}</b> {"Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены. Лично ведёт Викрамджит Сингх (лицензия IITG). Выезд от " + str(min_g) + " чел.; присоединиться можно позже, пока есть места." if lang=="ru" else "No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded. Personally led by Vikramjeet Singh (Pan-India IITG-licensed guide). Runs from just " + str(min_g) + " guests; late joiners welcome while seats remain."}</li>'
+            f'<li><b>{"Авиабилеты:" if lang=="ru" else "Flights:"}</b> {"Международные и внутренние авиабилеты не включены. Покупайте билеты только после письменного подтверждения брони." if lang=="ru" else "International and domestic flight tickets are never included. Please book flights only after receiving written confirmation."}</li>'
             f'<li><b>{"Билеты:" if lang=="ru" else "Ticket clause:"}</b> {"Билеты в памятники включены по ценам на дату бронирования; при изменении госпошлин доплачивается разница по чеку." if lang=="ru" else "Monument fees are valid at booking date and adjusted at cost if official rates change prior to travel."}</li></ul>'
             f'<h2>{"Ведущий группы" if lang=="ru" else "Your Guide & Host"}</h2>'
             f'<p>{"Викрамджит Сингх — всеиндийский лицензированный гид IITG (опыт 20+ лет, русский и английский)." if lang=="ru" else "Vikramjeet Singh — Pan-India IITG licensed guide (20+ years, fluent English & Russian)."} <a href="{pref}{home_rel}about/" style="text-decoration:underline">{"О гиде →" if lang=="ru" else "About Vikramjeet →"}</a></p></div>'
@@ -1305,6 +1411,30 @@ class SiteBuilder:
                 tc = "".join(self.render_tour_card(j, mpref, lang) for j in m_tours)
                 t_sec = f'<section class="sec alt"><div class="wrap"><div class="sh"><h2>{"Путешествия, включающие это место" if lang=="ru" else "Journeys that include " + m["title"]["en"]}</h2></div>{self.render_currency_bar(lang)}<div class="grid">{tc}</div></div></section>'
 
+            m_deps = self.departures_for_monument(m)
+            dep_sec = ""
+            if m_deps:
+                dep_items = []
+                for d in m_deps:
+                    dt = d["dates_ru"] if lang == "ru" else d["dates_en"]
+                    tt = d["title_ru"] if lang == "ru" else d["title_en"]
+                    pp_lbl = "/ чел." if lang == "ru" else "/ pp"
+                    btn_lbl = "Смотреть выезд →" if lang == "ru" else "View departure →"
+                    terms_lbl = (
+                        "Выезд от 2 чел. · Авиабилеты не включены"
+                        if lang == "ru"
+                        else "From 2 guests · Flights excluded"
+                    )
+                    dep_items.append(
+                        f'<div class="dep-callout" data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" data-price-usd="{d["price_twin_usd"]}">'
+                        f'<div><strong>{esc(tt)} · {esc(dt)}</strong>'
+                        f'<span>{self.price_span(d["price_twin_usd"], lang)} {pp_lbl} (3★ B&amp;B)</span>'
+                        f'<span class="dep-callout-terms">{terms_lbl}</span></div>'
+                        f'<a class="btn sm" href="{mpref}{home_rel}departures/{d["slug"]}/">{btn_lbl}</a></div>'
+                    )
+                dep_hd = "Групповые выезды 2027 с посещением этого места" if lang == "ru" else "2027 Group Departures Visiting This Site"
+                dep_sec = f'<div class="mon-deps"><h2>{dep_hd}</h2>{"".join(dep_items)}</div>'
+
             wa_msg = (
                 f'Здравствуйте, Викрамджит! Я хочу посетить «{m["title"]["ru"]}» с частным гидом.'
                 if lang == "ru"
@@ -1317,7 +1447,7 @@ class SiteBuilder:
                 f'<a href="{mpref}{home_rel}destinations/{m["region"]}/">{esc(parent["title"][lang])}</a></div>'
                 f'<h1>{esc(m["title"][lang])}</h1><p>{esc(m["subtitle"][lang])}</p></div></section>'
                 f'<div class="facts"><div class="wrap">{facts_html}</div></div>'
-                f'<div class="jb"><div><h2>{"Обзор" if lang=="ru" else "Overview"}</h2>{ov_html}{look_html}{tips_html}{why_html}{gal_html}{nb_html}</div>'
+                f'<div class="jb"><div><h2>{"Обзор" if lang=="ru" else "Overview"}</h2>{ov_html}{look_html}{tips_html}{why_html}{gal_html}{dep_sec}{nb_html}</div>'
                 f'<aside><div class="panel"><h3>{"Посетите это место со мной" if lang=="ru" else "Visit " + m["title"]["en"] + " with me"}</h3>'
                 f'<p>{"Сообщите даты — и я построю частный маршрут вокруг него." if lang=="ru" else "Tell me your dates and I will build a private itinerary around it."}</p>'
                 f'<a class="btn full" href="{mpref}{home_rel}plan/">{"Запросить программу" if lang=="ru" else "Request an itinerary"}</a>'
@@ -1404,6 +1534,8 @@ class SiteBuilder:
             f'<li>{"Прозрачный расчёт стоимости" if ru else "Transparent quotation tailored to your dates and group size"}</li>'
             f'<li>{"Всеиндийский лицензированный гид IITG (20+ лет)" if ru else "Pan-India IITG licensed guide with 20+ years of experience"}</li>'
             f'<li>{"Без навязанного шопинга" if ru else "Private AC car, vetted chauffeur and zero forced shopping stops"}</li></ul>'
+            f'<div class="panel-reassure"><b>{"Оплата и бронь:" if ru else "Booking & payment:"}</b> '
+            f'{"Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены." if ru else "No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded."}</div>'
             f'<div class="pdirect"><a href="https://wa.me/{self.site["phone_wa"]}" target="_blank" rel="noopener">WhatsApp: {self.site["phone_display"]}</a>'
             f'<a href="{self.site["tg_dm"]}" target="_blank" rel="noopener">Telegram: {self.site["tg_handle"]}</a>'
             f'<a href="mailto:{self.site["email"]}">Email: {self.site["email"]}</a>'
