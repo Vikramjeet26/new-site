@@ -30,8 +30,9 @@
       : '<span data-usd="' + Math.round(d.price_twin_usd) + '">' + fmtUsd(d.price_twin_usd) + '</span>';
     var seatsTxt = d.status === 'completed' ? (lang==='ru'?'Завершён':'Past date') : (lang==='ru' ? (d.seats_left + ' из ' + d.seats_total + ' мест') : (d.seats_left + '/' + d.seats_total + ' left'));
     var langHint = lang === 'ru' ? ' · RU мини-группа' : ' · RU group (EN on req.)';
+    var altTxt = (lang === 'ru' ? d.image_alt_ru : d.image_alt_en) || title;
     return '<a class="dep-card" href="' + href + '" data-month="' + d.month + '" data-region="' + d.region + '" data-status="' + d.status + '" data-addon="' + (d.is_addon?1:0) + '" data-tour-format="group_departure" data-departure-id="' + d.departure_id + '" data-tour-code="' + d.tour_code + '" data-price-usd="' + d.price_twin_usd + '">' +
-      '<div class="dth"><img src="' + imgPrefix + d.image + '" alt="' + title.replace(/"/g,'&quot;') + '" loading="lazy" onerror="ph(this)"><span class="dep-badge ' + stCls + '">' + stTxt + '</span>' + optBadge + '</div>' +
+      '<div class="dth"><img src="' + imgPrefix + d.image + '" alt="' + altTxt.replace(/"/g,'&quot;') + '" loading="lazy" onerror="ph(this)"><span class="dep-badge ' + stCls + '">' + stTxt + '</span>' + optBadge + '</div>' +
       '<div class="dbd"><span class="dep-dates">' + dates + ' · ' + d.days + (lang==='ru'?' дн.':' days') + '</span>' +
       '<h3>' + title + '</h3><p>' + summary + '</p>' +
       '<span class="dep-tag">' + tag + '</span>' +
