@@ -260,7 +260,7 @@ class SiteBuilder:
             else "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap"
         )
 
-        full_title = title if "India Private Guide" in title else f"{title} | India Private Guide"
+        full_title = title if ("India Private Guide" in title or len(title) > 55) else f"{title} | India Private Guide"
         jsonld_html = "".join(jld(x) for x in (jsonld_list or []))
 
         repl = {
@@ -861,7 +861,7 @@ class SiteBuilder:
                 + f'<script>(function(){{var h=location.hash;if(h.indexOf("#/")!==0)return;var p=h.slice(2).split("/"),m={legacy_json};if(p[0]==="journeys"&&m[p[1]])location.replace("tours/"+m[p[1]]+"/");else if(p[0]==="journeys")location.replace("tours/");else if(p[0]==="destinations")location.replace("destinations/");else if(p[0]==="collections")location.replace("collections/");else if(p[0]==="about")location.replace("about/");else if(p[0]==="plan")location.replace("plan/");}})();</script>'
             )
             title = "Private Guided Tours of India"
-            desc = "Private guided journeys across India with a Pan-India IITG licensed guide. Golden Triangle, Rajasthan, Himalaya, Varanasi, Khajuraho and more, in English or Russian."
+            desc = "Private guided India tours with an IITG-licensed guide: Golden Triangle, Rajasthan, Himalaya, Varanasi & Khajuraho in English or Russian."
             extra = f'<script src="{pref}js/departures.js?v={self.deps_js_v}" defer></script>'
 
         agency_id = f"{DOMAIN}/{home_rel}#agency"
@@ -1231,7 +1231,7 @@ class SiteBuilder:
         self.render_page(
             rel, lang,
             "Групповые туры по Индии 2027 (100% гарантия от 1 чел.)" if lang == "ru" else "2027 Small-Group Departures in India (100% Guaranteed from 1 Guest)",
-            "Фиксированные даты авторских мини-групп по Индии на 2027 год с всеиндийским гидом IITG: Раджастхан, Холи, Ардх-Кумбха Снан, Гималаи, Ладакх, Пушкар и Дев Дипавали." if lang == "ru" else "Fixed-date 2027 small-group departures led by Pan-India IITG licensed guide Vikramjeet Singh: Rajasthan, Holi, Ardh Kumbh Snan, Roerich Valley, Ladakh, Pushkar & Dev Deepawali.",
+            "Групповые туры по Индии 2027 от 1 участника с гидом IITG: Раджастхан, Холи, Ардх-Кумбха, Гималаи, Ладакх, Пушкар и Дев Дипавали." if lang == "ru" else "2027 small-group India tours guaranteed from 1 guest: Rajasthan, Holi, Ardh Kumbh, Himachal, Ladakh, Pushkar & Dev Deepawali.",
             main, active_nav="departures", jsonld_list=[bc],
             extra_scripts=f'<script src="{pref}js/departures.js?v={self.deps_js_v}" defer></script>'
         )
@@ -1343,7 +1343,8 @@ class SiteBuilder:
             ]
         }
         extra = f'<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({json.dumps({"event":"view_departure","tour_format":"group_departure","departure_id":d["departure_id"],"tour_code":d["tour_code"],"departure_date":d["start_date"],"price_usd":d["price_twin_usd"],"seats_left":d["seats_left"],"status":d["status"],"site_lang":lang})});</script>'
-        self.render_page(rel, lang, f"{title} ({dates})", summary, main, active_nav="departures", jsonld_list=[schema, bc], extra_scripts=extra, og_image=d["image"])
+        dep_meta_desc = (d.get("meta_description_ru") if lang == "ru" else d.get("meta_description_en")) or summary
+        self.render_page(rel, lang, f"{title} ({dates})", dep_meta_desc, main, active_nav="departures", jsonld_list=[schema, bc], extra_scripts=extra, og_image=d["image"])
 
     def build_destinations_and_monuments(self, lang: str) -> None:
         home_rel = "ru/" if lang == "ru" else ""

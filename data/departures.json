@@ -336,7 +336,8 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1200,
-    "price_5star_usd": 1720
+    "price_5star_usd": 1720,
+    "meta_description_en": "Celebrate Holika Dahan (21 Mar) & Holi (22 Mar) safely in Mathura–Vrindavan with an IITG guide, paired with the full Golden Triangle."
   },
   {
     "departure_id": "DEP-UK-2027-04",
@@ -505,7 +506,9 @@
     "price_4star_usd": 1200,
     "price_5star_usd": 1720,
     "image_alt_en": "Suspension bridge over the Ganga River in Rishikesh, Uttarakhand",
-    "image_alt_ru": "Подвесной мост через реку Гангу в Ришикеше, Уттаракханд"
+    "image_alt_ru": "Подвесной мост через реку Гангу в Ришикеше, Уттаракханд",
+    "meta_description_en": "Witness Haridwar's Ardh Kumbh Snan (7 Apr 2027), Rishikesh ashrams, Devprayag confluence and Garhwal foothills with an IITG guide.",
+    "meta_description_ru": "Ардх-Кумбха Снан в Харидваре (7 апр 2027), ашрамы Ришикеша, Девпраяг и предгорья Гархвала с гидом IITG. Выезд от 1 гостя."
   },
   {
     "departure_id": "DEP-HP-2027-05",
@@ -683,7 +686,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1425,
-    "price_5star_usd": 2010
+    "price_5star_usd": 2010,
+    "meta_description_en": "May 2027 Himachal tour (only 4 leave days): Shimla, Kullu Valley, Roerich Estate in Naggar, Manali and Dharamshala with an IITG guide.",
+    "meta_description_ru": "Майские праздники 2027 (всего 4 дня отпуска): Шимла, долина Куллу, усадьба Рерихов в Наггаре, Манали и Дхарамсала с гидом IITG."
   },
   {
     "departure_id": "DEP-SPITI-2027-06",
@@ -860,7 +865,8 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1500,
-    "price_5star_usd": 2085
+    "price_5star_usd": 2085,
+    "meta_description_en": "Trans-Himalayan Kinnaur & Spiti tour (11–20 Jun 2027): Key & Tabo monasteries, Nako Lake and Chandratal with an IITG-licensed guide."
   },
   {
     "departure_id": "DEP-LAD-2027-07",
@@ -1037,7 +1043,9 @@
     "price_4star_usd": 1800,
     "price_5star_usd": 2385,
     "image_alt_en": "Pangong Lake with turquoise water and snow-capped Himalayan peaks, Ladakh",
-    "image_alt_ru": "Озеро Пангонг с бирюзовой водой и заснеженными вершинами Гималаев, Ладакх"
+    "image_alt_ru": "Озеро Пангонг с бирюзовой водой и заснеженными вершинами Гималаев, Ладакх",
+    "meta_description_en": "Monsoon-proof July 2027 Ladakh tour: Leh, Nubra Valley & Pangong Lake with Inner Line Permits, SUVs and IITG guide. From 1 guest.",
+    "meta_description_ru": "Ладакх в июле 2027 без муссонов: Лех, Нубра и озеро Пангонг. Включены пермиты, билеты и внедорожники. Выезд от 1 гостя."
   },
   {
     "departure_id": "DEP-DUS-2027-10",
@@ -1216,7 +1224,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1425,
-    "price_5star_usd": 2010
+    "price_5star_usd": 2010,
+    "meta_description_en": "Kullu Dussehra (9 Oct 2027), Naggar's Roerich Estate, Manali & Dharamshala in crisp post-monsoon light. Guaranteed from 1 guest.",
+    "meta_description_ru": "Открытие Куллу Дассера (9 окт 2027), усадьба Рерихов в Наггаре, Манали и Дхарамсала в ясную осень. Выезд от 1 гостя."
   },
   {
     "departure_id": "DEP-DIW-2027-10",
@@ -1566,7 +1576,9 @@
     "price_4star_usd": 1550,
     "price_5star_usd": 2135,
     "image_alt_en": "Pushkar Camel Fair tent camp at sunset, Rajasthan",
-    "image_alt_ru": "Палаточный лагерь ярмарки верблюдов в Пушкаре на закате, Раджастхан"
+    "image_alt_ru": "Палаточный лагерь ярмарки верблюдов в Пушкаре на закате, Раджастхан",
+    "meta_description_en": "Pushkar Camel Fair, Jaipur, Jodhpur & Udaipur (5–14 Nov 2027), plus optional Varanasi Dev Deepawali add-on. Guaranteed from 1 guest.",
+    "meta_description_ru": "Ярмарка верблюдов в Пушкаре, Джайпур, Джодхпур и Удайпур (5–14 ноя 2027) + опция Дев Дипавали в Варанаси. Выезд от 1 гостя."
   },
   {
     "departure_id": "DEP-DDW-2027-11",
@@ -1676,7 +1688,9 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 440,
-    "price_5star_usd": 570
+    "price_5star_usd": 570,
+    "meta_description_en": "Varanasi Dev Deepawali 3-day add-on (13–15 Nov 2027): million oil lamps on 84 ghats, sunrise boat & Sarnath. Guaranteed from 1 guest.",
+    "meta_description_ru": "Дев Дипавали в Варанаси (13–15 ноя 2027): миллион лампад на гхатах Ганги, рассветная лодка и Сарнатх. Выезд от 1 гостя."
   },
   {
     "departure_id": "DEP-NYE-2027-12",
@@ -1855,6 +1869,8 @@
     "leader": "Vikramjeet Singh (Pan-India IITG Licensed Guide)",
     "leader_ru": "Викрамджит Сингх (всеиндийский лицензированный гид IITG)",
     "price_4star_usd": 1775,
-    "price_5star_usd": 2360
+    "price_5star_usd": 2360,
+    "meta_description_en": "New Year 2028 in Rajasthan (27 Dec – 5 Jan): Golden Triangle, forts, desert dunes & gala dinner included. Guaranteed from 1 guest.",
+    "meta_description_ru": "Новый год 2028 в Раджастхане (27 дек – 5 янв): форты, озёра, дюны и праздничный гала-ужин включены. Выезд от 1 гостя."
   }
 ]
