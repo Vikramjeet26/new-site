@@ -342,9 +342,7 @@
     "departure_id": "DEP-UK-2027-04",
     "tour_code": "IND-11",
     "slug": "uttarakhand-ardh-kumbh-2027-04",
-    "linked_private_slugs": [
-      "darjeeling-gangtok-tour-5-days"
-    ],
+    "linked_private_slugs": [],
     "is_addon": false,
     "optional": false,
     "region": "uttarakhand",
@@ -868,10 +866,7 @@
     "departure_id": "DEP-LAD-2027-07",
     "tour_code": "IND-16",
     "slug": "ladakh-leh-pangong-2027-07",
-    "linked_private_slugs": [
-      "himachal-toy-train-tour-8-days",
-      "darjeeling-gangtok-tour-5-days"
-    ],
+    "linked_private_slugs": [],
     "is_addon": false,
     "optional": false,
     "region": "ladakh",

@@ -438,6 +438,22 @@ class SiteBuilder:
             ("udaipur", "city-palace-udaipur"): ("udaipur", "city palace"),
             ("varanasi", "ganga-aarti"): ("varanasi", "aarti"),
         }
+        # Direct region-to-departure mappings for the 2027 clusters (zero false positives)
+        direct_region_map = {
+            "ladakh": "DEP-LAD-2027-07",
+            "spiti-kinnaur": "DEP-SPITI-2027-06",
+            "haridwar-rishikesh": "DEP-UK-2027-04",
+        }
+        direct_mon_map = {
+            ("jaipur", "pushkar-camel-fair"): "DEP-PUSH-2027-11",
+            ("jaipur", "brahma-temple-pushkar-lake"): "DEP-PUSH-2027-11",
+        }
+        if reg in direct_region_map:
+            dep_id = direct_region_map[reg]
+            return [d for d in self.departures if d["departure_id"] == dep_id and d.get("status") != "completed"]
+        if (reg, slug) in direct_mon_map:
+            dep_id = direct_mon_map[(reg, slug)]
+            return [d for d in self.departures if d["departure_id"] == dep_id and d.get("status") != "completed"]
         matched = []
         for d in self.departures:
             if d.get("status") == "completed":
@@ -493,7 +509,7 @@ class SiteBuilder:
                 f'<div class="terms-strip"><b>Единые условия:</b> {esc(rate_note)} Цены <b>включают</b> входные билеты в памятники '
                 '(актуально на дату брони; при повышении госпошлин доплачивается разница по чеку), кондиционированное авто с водителем и всеиндийского гида IITG. '
                 '<b>Отели (многодневные):</b> завтраки (B&amp;B, twin). '
-                f'<b>Не включено:</b> авиабилеты, виза ({esc(visa)}), страховка, обеды/ужины, чаевые. '
+                f'<b>Не включено:</b> авиабилеты, виза ({esc(visa)}), страховка, обеды, ужины и напитки, чаевые гиду и водителю (по вашему усмотрению). '
                 '<b>Оплата:</b> депозит <b>15–30%</b> для туров с отелями и групповых выездов (доплата за 1-местное размещение на группах 25–35%).</div>'
             )
         rate_note = self.site["currency"]["rub_rate_note_en"]
@@ -501,7 +517,7 @@ class SiteBuilder:
             f'<div class="terms-strip"><b>Standard Terms:</b> {esc(rate_note)} All prices <b>include</b> monument entry fees '
             '(valid at booking date; adjusted at cost if official fees change prior to travel), AC private vehicle with driver, and Pan-India IITG licensed guide. '
             '<b>Hotels (multi-day):</b> daily breakfast (B&amp;B) twin share. '
-            f'<b>Excluded:</b> domestic/international flights, visa ({esc(visa)}), insurance, lunches/dinners, tips. '
+            f'<b>Excluded:</b> domestic/international flights, visa ({esc(visa)}), insurance, lunches, dinners &amp; drinks, tips to guide and driver (at your discretion). '
             '<b>Booking:</b> Private Land-Only (Tier 1) requires flexible advance / balance on Day 1; hotel packages &amp; fixed-date group departures take a '
             '<b>15–30% deposit</b> (single supplement 25–35% on groups).</div>'
         )
@@ -1276,7 +1292,8 @@ class SiteBuilder:
             f'<li>{"Международные и внутренние авиабилеты" if lang=="ru" else "International & domestic flights"}</li>'
             f'<li>{esc(self.site["visa_note"][lang])}</li>'
             f'<li>{"Медицинская страховка" if lang=="ru" else "Travel insurance"}</li>'
-            f'<li>{"Обеды, ужины, напитки и чаевые" if lang=="ru" else "Lunches, dinners, drinks & tips"}</li></ul></div></div>'
+            f'<li>{"Обеды, ужины и напитки" if lang=="ru" else "Lunches, dinners &amp; drinks"}</li>'
+            f'<li>{"Чаевые гиду и водителю (по вашему усмотрению)" if lang=="ru" else "Tips to guide and driver (at your discretion)"}</li></ul></div></div>'
             f'<h2>{"Программа по дням" if lang=="ru" else "Day-by-Day Itinerary"}</h2>{days_html}'
             f'<h2>{"Размер группы, темп и перелёты" if lang=="ru" else "Group Size, Pace & Flights"}</h2>'
             f'<p><b>{"Группа и темп:" if lang=="ru" else "Group & pace:"}</b> {("2–12 гостей (гарантированно от 2)" if not d.get("is_addon") else "2–10 гостей (гарантированно от 2)") if lang=="ru" else ("2–12 guests (guaranteed from 2)" if not d.get("is_addon") else "2–10 guests (guaranteed from 2)")} · {esc(pace)} · {esc(lang_note)}.</p>'
@@ -1287,7 +1304,14 @@ class SiteBuilder:
             f'<li><b>{"Авиабилеты:" if lang=="ru" else "Flights:"}</b> {"Международные и внутренние авиабилеты не включены. Покупайте билеты только после письменного подтверждения брони." if lang=="ru" else "International and domestic flight tickets are never included. Please book flights only after receiving written confirmation."}</li>'
             f'<li><b>{"Билеты:" if lang=="ru" else "Ticket clause:"}</b> {"Билеты в памятники включены по ценам на дату бронирования; при изменении госпошлин доплачивается разница по чеку." if lang=="ru" else "Monument fees are valid at booking date and adjusted at cost if official rates change prior to travel."}</li></ul>'
             f'<h2>{"Ведущий группы" if lang=="ru" else "Your Guide & Host"}</h2>'
-            f'<p>{"Викрамджит Сингх — всеиндийский лицензированный гид IITG (опыт 20+ лет, русский и английский)." if lang=="ru" else "Vikramjeet Singh — Pan-India IITG licensed guide (20+ years, fluent English & Russian)."} <a href="{pref}{home_rel}about/" style="text-decoration:underline">{"О гиде →" if lang=="ru" else "About Vikramjeet →"}</a></p></div>'
+            f'<p>{"Викрамджит Сингх — всеиндийский лицензированный гид IITG (опыт 20+ лет, русский и английский)." if lang=="ru" else "Vikramjeet Singh — Pan-India IITG licensed guide (20+ years, fluent English & Russian)."} <a href="{pref}{home_rel}about/" style="text-decoration:underline">{"О гиде →" if lang=="ru" else "About Vikramjeet →"}</a></p>'
+            + (
+                f'<div class="dep-callout" style="margin-top:24px"><div><strong>{"Нужен индивидуальный маршрут на ваши даты?" if lang=="ru" else "Want a private itinerary on your own dates?"}</strong>'
+                f'<span>{"Запросите персональный расчёт — Викрамджит составит программу и стоимость в течение 24 часов." if lang=="ru" else "Request a custom quote — Vikramjeet will send a tailored plan and quotation within 24 hours."}</span></div>'
+                f'<a class="btn sm" href="{pref}{home_rel}plan/">{"Запросить персональный расчёт" if lang=="ru" else "Request a custom quote"}</a></div>'
+                if not d.get("linked_private_slugs") else ""
+            )
+            + '</div>'
             f'<aside><div class="panel"><h3>{"Забронировать место" if lang=="ru" else "Reserve a seat"}</h3>'
             f'<p>{esc(dates)}<br><b>{self.price_span(d["price_twin_usd"], lang)} / {"чел." if lang=="ru" else "pp"}</b> (3★ B&amp;B)<br>'
             f'{"Депозит 15%:" if lang=="ru" else "15% deposit:"} {self.price_span(d["deposit_usd"], lang, no_dual=True)}</p>'

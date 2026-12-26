@@ -63,16 +63,16 @@
     "slug": "jaipur",
     "image": "images/monuments/abhaneri_chand_baori_01.jpeg",
     "title": {
-      "en": "Jaipur & Abhaneri",
-      "ru": "Джайпур и Абханери"
+      "en": "Jaipur, Abhaneri & Pushkar",
+      "ru": "Джайпур, Абханери и Пушкар"
     },
     "meta_title": {
-      "en": "Jaipur & Abhaneri: Private Tours and Guide",
-      "ru": "Джайпур и Абханери: частные туры и гид"
+      "en": "Jaipur, Abhaneri & Pushkar: Private Tours and Guide",
+      "ru": "Джайпур, Абханери и Пушкар: частные туры и гид"
     },
     "description": {
-      "en": "The Pink City, its hill forts and palaces, and the ancient Chand Baori stepwell.",
-      "ru": "Розовый город, его горные форты и дворцы и древний ступенчатый колодец Чанд-Баори."
+      "en": "Discover Jaipur's forts and palaces, Chand Baori stepwell at Abhaneri, and sacred Pushkar Lake and Camel Fair with a private guide.",
+      "ru": "Форты и дворцы Джайпура, колодец Чанд-Баори в Абханери, священное озеро Пушкар и ярмарка верблюдов с частным гидом."
     },
     "alt": {
       "en": "Chand Baori",
@@ -86,8 +86,15 @@
       "jal-mahal",
       "jantar-mantar-jaipur",
       "nahargarh-fort",
-      "jaigarh-fort"
-    ]
+      "jaigarh-fort",
+      "pushkar-camel-fair",
+      "brahma-temple-pushkar-lake"
+    ],
+    "add_monument_slugs": [
+      "pushkar-camel-fair",
+      "brahma-temple-pushkar-lake"
+    ],
+    "note": "Keep existing slug 'jaipur' and all 8 existing monument_slugs intact; append these 2 Pushkar slugs."
   },
   {
     "slug": "khajuraho",
@@ -293,16 +300,16 @@
     "slug": "himachal",
     "image": "images/monuments/bir_paragliding_01.jpeg",
     "title": {
-      "en": "Himachal Pradesh",
-      "ru": "Химачал-Прадеш"
+      "en": "Shimla, Manali, Naggar & Dharamshala",
+      "ru": "Шимла, Манали, Наггар и Дхарамсала"
     },
     "meta_title": {
-      "en": "Himachal Pradesh: Private Tours and Guide",
-      "ru": "Химачал-Прадеш: частные туры и гид"
+      "en": "Shimla, Manali, Naggar & Dharamshala: Private Tours and Guide",
+      "ru": "Шимла, Манали, Наггар и Дхарамсала: частные туры и гид"
     },
     "description": {
-      "en": "Colonial Shimla, the UNESCO Toy Train, the Kullu Valley and the Tibetan heart of McLeod Ganj.",
-      "ru": "Колониальная Шимла, узкоколейка ЮНЕСКО, долина Куллу и тибетское сердце Мак-Леод Гандж."
+      "en": "Explore Shimla, Naggar's Roerich Estate, Manali, Mandi, Bir Billing and McLeod Ganj with a private IITG-licensed guide.",
+      "ru": "Шимла, усадьба Рериха в Наггаре, Манали, Манди, Бир-Биллинг и Маклеод-Гандж с частным гидом с лицензией IITG."
     },
     "alt": {
       "en": "Paragliding",
@@ -321,7 +328,8 @@
       "kalka-shimla-railway",
       "vashisht-hot-springs",
       "viceregal-lodge-shimla"
-    ]
+    ],
+    "note": "Keep existing slug 'himachal' and all 12 existing monument_slugs unchanged so zero URLs break."
   },
   {
     "slug": "amritsar",
@@ -465,6 +473,90 @@
       "kailasa-temple-ellora",
       "aurangzeb-tomb-khuldabad",
       "lonar-crater-lake"
+    ]
+  },
+  {
+    "slug": "ladakh",
+    "image": "images/monuments/ladakh_pangong_lake_01.jpeg",
+    "title": {
+      "en": "Ladakh & Leh",
+      "ru": "Ладакх и Лех"
+    },
+    "meta_title": {
+      "en": "Ladakh & Leh: Private Tours and Guide",
+      "ru": "Ладакх и Лех: частные туры и гид"
+    },
+    "description": {
+      "en": "Explore Leh Palace, Thiksey and Hemis monasteries, Nubra Valley and turquoise Pangong Tso with a licensed guide and safe acclimatization.",
+      "ru": "Дворец Леха, монастыри Тикси и Хемис, долина Нубра и бирюзовое озеро Пангонг с лицензированным гидом и грамотной акклиматизацией."
+    },
+    "alt": {
+      "en": "Pangong Lake with turquoise water and snow-capped Himalayan peaks, Ladakh",
+      "ru": "Озеро Пангонг с бирюзовой водой и заснеженными вершинами Гималаев, Ладакх"
+    },
+    "monument_slugs": [
+      "pangong-tso-lake",
+      "leh-palace",
+      "shanti-stupa-leh",
+      "thiksey-monastery",
+      "hemis-monastery",
+      "nubra-valley-diskit-hunder"
+    ]
+  },
+  {
+    "slug": "spiti-kinnaur",
+    "image": "images/monuments/spiti_key_monastery_01.jpeg",
+    "title": {
+      "en": "Spiti & Kinnaur",
+      "ru": "Спити и Киннаур"
+    },
+    "meta_title": {
+      "en": "Spiti & Kinnaur: Private Tours and Guide",
+      "ru": "Спити и Киннаур: частные туры и гид"
+    },
+    "description": {
+      "en": "High-altitude Himalayan valleys of Kinnaur and Spiti: Key, Tabo and Dhankar monasteries, Chandratal Lake, Sangla, Kalpa and Nako.",
+      "ru": "Высокогорные долины Киннаур и Спити: монастыри Ки, Табо и Данкар, озеро Чандратал, Сангла, Калпа и Нако с лицензированным гидом."
+    },
+    "alt": {
+      "en": "Key Monastery perched on a steep hill above the Spiti River valley, Himachal Pradesh",
+      "ru": "Монастырь Ки на крутом холме над долиной реки Спити, Химачал-Прадеш"
+    },
+    "monument_slugs": [
+      "key-monastery-spiti",
+      "tabo-monastery",
+      "dhankar-monastery",
+      "kunzum-pass-chandratal",
+      "chitkul-sangla-valley",
+      "kalpa-kinner-kailash",
+      "nako-lake-village"
+    ]
+  },
+  {
+    "slug": "haridwar-rishikesh",
+    "image": "images/monuments/rishikesh_ganga_01.jpeg",
+    "title": {
+      "en": "Haridwar & Rishikesh",
+      "ru": "Харидвар и Ришикеш"
+    },
+    "meta_title": {
+      "en": "Haridwar & Rishikesh: Private Tours and Guide",
+      "ru": "Харидвар и Ришикеш: частные туры и гид"
+    },
+    "description": {
+      "en": "Sacred Ganga ghats at Har Ki Pauri and Triveni Ghat, Rishikesh's ashrams and bridges, and the Devprayag confluence with a private licensed guide.",
+      "ru": "Священные гхаты Ганги Хар-ки-Паури и Тривени-гхат, ашрамы и мосты Ришикеша, а также слияние рек в Девпраяге с лицензированным гидом."
+    },
+    "alt": {
+      "en": "Suspension bridge over the Ganga River in Rishikesh, Uttarakhand",
+      "ru": "Подвесной мост через реку Гангу в Ришикеше, Уттаракханд"
+    },
+    "monument_slugs": [
+      "har-ki-pauri-haridwar",
+      "rishikesh-ganga-bridges",
+      "triveni-ghat-rishikesh",
+      "beatles-ashram-rishikesh",
+      "devprayag-sangam"
     ]
   }
 ]
