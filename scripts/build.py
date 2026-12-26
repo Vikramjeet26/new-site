@@ -335,7 +335,7 @@ class SiteBuilder:
                 '<span class="eb">Спланируйте частное путешествие</span>'
                 '<h2>Расскажите о датах и интересах</h2>'
                 '<p>Я лично подготовлю программу и расчёт стоимости в течение 24 часов. '
-                'Индивидуально на ваши даты или в авторских мини-группах 2027 года (2–12 гостей, гарантированный выезд от 2 участников).</p>'
+                'Индивидуально на ваши даты или в авторских мини-группах 2027 года (1–12 гостей, 100% гарантированный выезд даже от 1 участника).</p>'
                 '<div class="acts" style="justify-content:center">'
                 f'<a class="btn" href="{pref}{home_rel}plan/">Запросить программу</a>'
                 f'<a class="btn ghost" href="https://wa.me/{self.site["phone_wa"]}" target="_blank" rel="noopener">WhatsApp</a>'
@@ -347,7 +347,7 @@ class SiteBuilder:
             '<span class="eb">Plan Your Private Journey</span>'
             '<h2>Tell me your dates and interests</h2>'
             '<p>I will personally prepare an itinerary and quotation within 24 hours. '
-            'Private journeys on your dates, or join a 2027 small-group departure (2–12 guests, guaranteed from 2).</p>'
+            'Private journeys on your dates, or join a 2027 small-group departure (1–12 guests, 100% guaranteed from 1 guest).</p>'
             '<div class="acts" style="justify-content:center">'
             f'<a class="btn" href="{pref}plan/">Request an itinerary</a>'
             f'<a class="btn ghost" href="https://wa.me/{self.site["phone_wa"]}" target="_blank" rel="noopener">WhatsApp</a>'
@@ -486,18 +486,18 @@ class SiteBuilder:
         if lang == "ru":
             return (
                 '<div class="reassure-bar">'
-                '<strong>Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены</strong>'
+                '<strong>100% гарантированный выезд (состоится даже при 1 участнике) · Можно ехать одному · Без оплаты картой на сайте · Сначала письменное подтверждение, затем предоплата 15% · Авиабилеты не включены</strong>'
                 '<ul class="reassure-list">'
                 '<li>Лично ведёт всеиндийский гид с лицензией IITG — Викрамджит Сингх</li>'
-                '<li>Выезд от 2 чел. · Присоединиться можно, пока есть места</li>'
+                '<li>1–3 участника едут на индивидуальном седане AC / Innova Crysta вместо Tempo Traveller</li>'
                 '</ul></div>'
             )
         return (
             '<div class="reassure-bar">'
-            '<strong>No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded</strong>'
+            '<strong>100% guaranteed departures (runs even for 1 guest) · Solo travelers welcome · No online card checkout · Written confirmation first, then 15% deposit · Flights excluded</strong>'
             '<ul class="reassure-list">'
             '<li>Personally led by Pan-India IITG-licensed guide Vikramjeet Singh</li>'
-            '<li>Runs from 2 guests · Late joiners welcome while seats remain</li>'
+            '<li>1–3 guests travel in a private AC Sedan/Innova Crysta instead of a Tempo Traveller</li>'
             '</ul></div>'
         )
 
@@ -759,9 +759,9 @@ class SiteBuilder:
                 f'<div class="fmt-acts"><a class="btn dk sm" href="{pref}ru/tours/">Смотреть {len(self.journeys)} маршрута</a>'
                 '<a class="fmt-link" href="#signature-private">Авторские ↓</a></div></div>'
                 '<div class="fmt-card group"><div>'
-                '<div class="fmt-top"><span class="fmt-badge">Выезд от 2 участников</span><span class="fmt-meta">Фиксированные даты 2027</span></div>'
+                '<div class="fmt-top"><span class="fmt-badge">100% гарантия · от 1 чел.</span><span class="fmt-meta">Фиксированные даты 2027</span></div>'
                 '<h2>Групповые выезды 2027</h2>'
-                '<p>10 выездов + Дев Дипавали (2–12 гостей). Гарантированный выезд даже от 2 человек, 3★ B&amp;B и все билеты включены.</p>'
+                '<p>10 выездов + Дев Дипавали (1–12 гостей). Состоятся даже при 1 участнике — можно ехать одному. Отели 3★ B&amp;B и все билеты включены.</p>'
                 f'<div class="fmt-dates">{next_pills}</div></div>'
                 f'<div class="fmt-acts"><a class="btn sm" href="{pref}ru/departures/">Все выезды 2027</a>'
                 '<a class="fmt-link" href="#upcoming-groups">Ближайшие ↓</a></div></div>'
@@ -771,14 +771,14 @@ class SiteBuilder:
                 f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Тадж-Махал на рассвете с отражением в центральном бассейне, Агра" fetchpriority="high" onerror="ph(this)">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Частные туры и мини-группы</span>'
                 '<h1>Индия, <em>созданная</em> специально для вас.</h1>'
-                '<p>Индивидуальные маршруты и мини-группы 2027 года (гарантированно от 2 человек) с гидом с всеиндийской лицензией IITG и опытом 20+ лет — на русском или английском.</p>'
+                '<p>Индивидуальные маршруты и мини-группы 2027 года (100% гарантированный выезд даже для 1 человека) с гидом с всеиндийской лицензией IITG и опытом 20+ лет — на русском или английском.</p>'
                 f'<div class="acts"><a class="btn" href="{pref}ru/tours/">Частные туры ({len(self.journeys)})</a><a class="btn gold-ol" href="{pref}ru/departures/">Групповые выезды 2027</a><a class="btn ghost" href="{pref}ru/plan/">Спланировать поездку</a></div></div></section>'
-                '<div class="trust"><span>Гид с всеиндийской лицензией IITG</span><span>Опыт 20+ лет</span><span>Русский и английский</span><span>Группы от 2 участников</span></div>'
+                '<div class="trust"><span>Гид с всеиндийской лицензией IITG</span><span>Опыт 20+ лет</span><span>Русский и английский</span><span>Гарантированно от 1 гостя</span></div>'
                 + fmt_strip
                 + f'<section class="sec" id="signature-private"><div class="wrap"><div class="sh"><h2>Авторские частные маршруты</h2><p>Шесть программ, показывающих разнообразие Индии — от Золотого треугольника до Гималаев.</p></div>'
                 f'<div class="grid">{sig_cards}</div>'
                 f'<p style="text-align:center;margin-top:42px"><a class="btn dk" href="{pref}ru/tours/">Все {len(self.journeys)} частных маршрута</a></p></div></section>'
-                f'<section class="sec alt" id="upcoming-groups"><div class="wrap"><div class="sh"><h2>Ближайшие групповые выезды 2027</h2><p>Камерные мини-группы (2–12 гостей, выезд гарантирован от 2 человек) с фиксированными датами, отелями 3★ B&amp;B и всеми билетами. Лично с Викрамджитом.</p></div>'
+                f'<section class="sec alt" id="upcoming-groups"><div class="wrap"><div class="sh"><h2>Ближайшие групповые выезды 2027</h2><p>Камерные мини-группы (1–12 гостей, 100% гарантия даже от 1 участника) с фиксированными датами, отелями 3★ B&amp;B и всеми билетами. Лично с Викрамджитом.</p></div>'
                 f'<div class="dep-grid" id="upcoming-deps">{dep_cards}</div>'
                 f'<p style="text-align:center;margin-top:34px"><a class="btn dk" href="{pref}ru/departures/">Все 10 выездов + адд-он Дев Дипавали →</a></p></div></section>'
                 f'<section class="sec"><div class="wrap"><div class="sh"><h2>Куда вы хотите поехать?</h2><p>Путеводители по направлениям: памятники и маршруты, которые их посещают.</p></div>'
@@ -786,7 +786,7 @@ class SiteBuilder:
                 f'<p style="text-align:center;margin-top:42px"><a class="btn dk" href="{pref}ru/destinations/">Все направления</a></p></div></section>'
                 '<section class="sec alt"><div class="wrap"><div class="sh"><h2>Почему выбирают лицензированного гида</h2><p>Каждый маршрут строится вокруг глубины впечатлений, комфорта и полной свободы.</p></div>'
                 '<div class="cols4">'
-                '<div class="val"><h3>Ваш ритм</h3><p>В частных турах темп полностью ваш; в мини-группах 2027 года — спокойный ритм (2–12 чел., выезд даже от 2 гостей). Мы задерживаемся там, где вам интересно.</p></div>'
+                '<div class="val"><h3>Ваш ритм</h3><p>В частных турах темп полностью ваш; в мини-группах 2027 года — спокойный ритм (1–12 чел., гарантированный выезд даже для 1 гостя). Мы задерживаемся там, где вам интересно.</p></div>'
                 '<div class="val"><h3>Один гид от начала до конца</h3><p>Один и тот же аккредитованный эксперт сопровождает вас на всём маршруте на комфортном личном автомобиле с проверенным водителем.</p></div>'
                 '<div class="val"><h3>Глубина на вашем языке</h3><p>Свободный русский и английский. Образование в области права и русской литературы позволяет рассказывать об Индии глубоко и живым языком.</p></div>'
                 '<div class="val"><h3>Без навязанного шопинга</h3><p>Никаких комиссионных заездов и туристических лавок. Визиты в ремесленные мастерские — только по вашему желанию.</p></div>'
@@ -816,9 +816,9 @@ class SiteBuilder:
                 f'<div class="fmt-acts"><a class="btn dk sm" href="{pref}tours/">Explore {len(self.journeys)} private tours</a>'
                 '<a class="fmt-link" href="#signature-private">Highlights ↓</a></div></div>'
                 '<div class="fmt-card group"><div>'
-                '<div class="fmt-top"><span class="fmt-badge">Guaranteed from 2</span><span class="fmt-meta">Fixed 2027 dates</span></div>'
+                '<div class="fmt-top"><span class="fmt-badge">100% Guaranteed · 1+</span><span class="fmt-meta">Fixed 2027 dates</span></div>'
                 '<h2>2027 Group Departures</h2>'
-                '<p>10 dated departures + Dev Deepawali (2–12 guests). Runs even if just 2 guests book—3★ B&amp;B &amp; tickets included.</p>'
+                '<p>10 dated departures + Dev Deepawali (1–12 guests). Runs even for 1 guest—solo travelers welcome. 3★ B&amp;B &amp; tickets included.</p>'
                 f'<div class="fmt-dates">{next_pills}</div></div>'
                 f'<div class="fmt-acts"><a class="btn sm" href="{pref}departures/">View 2027 calendar</a>'
                 '<a class="fmt-link" href="#upcoming-groups">Upcoming ↓</a></div></div>'
@@ -828,14 +828,14 @@ class SiteBuilder:
                 f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Taj Mahal at sunrise reflected in the central pool, Agra" fetchpriority="high" onerror="ph(this)">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Private &amp; small-group journeys</span>'
                 '<h1>India, <em>thoughtfully</em> crafted around you.</h1>'
-                '<p>Private custom tours and 2027 small-group departures (guaranteed to run from just 2 guests), led personally by a Pan-India IITG licensed guide with 20+ years of experience.</p>'
+                '<p>Private custom tours and 2027 small-group departures (100% guaranteed to run even for 1 guest), led personally by a Pan-India IITG licensed guide with 20+ years of experience.</p>'
                 f'<div class="acts"><a class="btn" href="{pref}tours/">Private Tours ({len(self.journeys)})</a><a class="btn gold-ol" href="{pref}departures/">2027 Group Departures</a><a class="btn ghost" href="{pref}plan/">Plan Your Journey</a></div></div></section>'
-                '<div class="trust"><span>Pan-India IITG licensed guide</span><span>20+ years</span><span>English &amp; Russian</span><span>Guaranteed from 2 guests</span></div>'
+                '<div class="trust"><span>Pan-India IITG licensed guide</span><span>20+ years</span><span>English &amp; Russian</span><span>Guaranteed from 1 guest</span></div>'
                 + fmt_strip
                 + f'<section class="sec" id="signature-private"><div class="wrap"><div class="sh"><h2>Signature private journeys</h2><p>Six itineraries that show the range of India, from the Golden Triangle to the Himalayas.</p></div>'
                 f'<div class="grid">{sig_cards}</div>'
                 f'<p style="text-align:center;margin-top:42px"><a class="btn dk" href="{pref}tours/">All {len(self.journeys)} private journeys</a></p></div></section>'
-                f'<section class="sec alt" id="upcoming-groups"><div class="wrap"><div class="sh"><h2>Upcoming 2027 Group Departures</h2><p>Curated small-group journeys (2–12 guests, guaranteed to run from just 2 bookings) with fixed dates, 3★ B&amp;B hotels and all monument entries included. Primarily Russian-speaking groups; English on request.</p></div>'
+                f'<section class="sec alt" id="upcoming-groups"><div class="wrap"><div class="sh"><h2>Upcoming 2027 Group Departures</h2><p>Curated small-group journeys (1–12 guests, 100% guaranteed even for 1 guest) with fixed dates, 3★ B&amp;B hotels and all monument entries included. Primarily Russian-speaking groups; English on request.</p></div>'
                 f'<div class="dep-grid" id="upcoming-deps">{dep_cards}</div>'
                 f'<p style="text-align:center;margin-top:34px"><a class="btn dk" href="{pref}departures/">View all 10 departures + Dev Deepawali Add-On →</a></p></div></section>'
                 f'<section class="sec"><div class="wrap"><div class="sh"><h2>Where would you like to go?</h2><p>Destination guides with the monuments and the journeys that visit them.</p></div>'
@@ -843,7 +843,7 @@ class SiteBuilder:
                 f'<p style="text-align:center;margin-top:42px"><a class="btn dk" href="{pref}destinations/">All destinations</a></p></div></section>'
                 '<section class="sec alt"><div class="wrap"><div class="sh"><h2>Why travel with a Pan-India licensed guide</h2><p>Every journey is built around unhurried insight, comfort and complete independence.</p></div>'
                 '<div class="cols4">'
-                '<div class="val"><h3>Your pace</h3><p>Private journeys move strictly at your pace; small-group departures stay unhurried at 2–12 guests (guaranteed from 2). We linger where you are curious.</p></div>'
+                '<div class="val"><h3>Your pace</h3><p>Private journeys move strictly at your pace; small-group departures stay unhurried at 1–12 guests (100% guaranteed from 1). We linger where you are curious.</p></div>'
                 '<div class="val"><h3>One guide, start to finish</h3><p>The same Pan-India IITG licensed guide accompanies you throughout, paired with a private AC vehicle and vetted chauffeur.</p></div>'
                 '<div class="val"><h3>Depth in your language</h3><p>Fluent English and Russian, backed by degrees in law and Russian literature that bring India\'s history and culture vividly to life.</p></div>'
                 '<div class="val"><h3>Zero forced shopping</h3><p>No commission detours or tourist-trap emporiums. Every hour belongs solely to your itinerary.</p></div>'
@@ -1208,7 +1208,7 @@ class SiteBuilder:
         main = (
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if lang=="ru" else "Home"}</a> · {"Групповые туры 2027" if lang=="ru" else "Group Departures 2027"}</div>'
             f'<h1>{"Авторские мини-группы 2027" if lang=="ru" else "2027 Hosted Small-Group Departures"}</h1>'
-            f'<p>{"10 фиксированных выездов (2–12 гостей, гарантированно от 2 участников) + расширение «Дев Дипавали в Варанаси» — каждый тур лично ведёт Викрамджит Сингх (всеиндийская лицензия IITG)." if lang=="ru" else "10 dated departures (2–12 guests, guaranteed to run from 2 bookings) plus our Varanasi Dev Deepawali add-on — every journey personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide)."}</p></div></section>'
+            f'<p>{"10 фиксированных выездов (1–12 гостей, 100% гарантированный выезд даже от 1 участника) + расширение «Дев Дипавали в Варанаси» — каждый тур лично ведёт Викрамджит Сингх (всеиндийская лицензия IITG)." if lang=="ru" else "10 dated departures (1–12 guests, 100% guaranteed to run even for 1 guest) plus our Varanasi Dev Deepawali add-on — every journey personally led by Vikramjeet Singh (Pan-India IITG Licensed Guide)."}</p></div></section>'
             f'<section class="sec"><div class="wrap">{self.render_booking_reassurance(lang)}{self.render_currency_bar(lang)}'
             f'<div class="filter-bar">'
             f'<select id="f-month" aria-label="{"Месяц" if lang=="ru" else "Month"}"><option value="">{"Все месяцы" if lang=="ru" else "All months"}</option>{m_opts}</select>'
@@ -1216,7 +1216,7 @@ class SiteBuilder:
             f'<select id="f-status" aria-label="{"Статус" if lang=="ru" else "Status"}"><option value="">{"Любой статус" if lang=="ru" else "All statuses"}</option>'
             f'<option value="open">{"Открыто" if lang=="ru" else "Open"}</option><option value="few_seats">{"Мало мест" if lang=="ru" else "Few seats"}</option>'
             f'<option value="confirmed">{"Гарантирован" if lang=="ru" else "Confirmed"}</option><option value="sold_out">{"Мест нет" if lang=="ru" else "Sold out"}</option></select>'
-            f'<span class="filter-meta">{"Выезд от 2 участников · Депозит 15% · Возврат 100%, если < 2 чел." if lang=="ru" else "Guaranteed from 2 guests · 15% deposit · 100% refund if < 2 booked"}</span></div>'
+            f'<span class="filter-meta">{"100% гарантия от 1 гостя · Можно ехать одному · Предоплата 15% после подтверждения" if lang=="ru" else "100% guaranteed from 1 guest · Solo travelers welcome · 15% deposit once confirmed"}</span></div>'
             f'<div class="dep-grid" id="dep-catalog">{cards}</div>'
             + self.render_terms_strip(lang) + '</div></section>'
             + self.render_cta(pref, lang)
@@ -1230,7 +1230,7 @@ class SiteBuilder:
         }
         self.render_page(
             rel, lang,
-            "Групповые туры по Индии 2027 (от 2 до 12 чел.)" if lang == "ru" else "2027 Small-Group Departures in India (Guaranteed from 2 Guests)",
+            "Групповые туры по Индии 2027 (100% гарантия от 1 чел.)" if lang == "ru" else "2027 Small-Group Departures in India (100% Guaranteed from 1 Guest)",
             "Фиксированные даты авторских мини-групп по Индии на 2027 год с всеиндийским гидом IITG: Раджастхан, Холи, Ардх-Кумбха Снан, Гималаи, Ладакх, Пушкар и Дев Дипавали." if lang == "ru" else "Fixed-date 2027 small-group departures led by Pan-India IITG licensed guide Vikramjeet Singh: Rajasthan, Holi, Ardh Kumbh Snan, Roerich Valley, Ladakh, Pushkar & Dev Deepawali.",
             main, active_nav="departures", jsonld_list=[bc],
             extra_scripts=f'<script src="{pref}js/departures.js?v={self.deps_js_v}" defer></script>'
@@ -1265,7 +1265,7 @@ class SiteBuilder:
             else f'Hello Vikramjeet, I want to reserve a seat on {title} ({dates}, {d["departure_id"]}).'
         )
         img_alt = (d.get("image_alt_ru") if lang == "ru" else d.get("image_alt_en")) or title
-        seats_str = f'{d["seats_left"]} / {d["seats_total"]} (мин. {min_g})' if lang == "ru" else f'{d["seats_left"]} / {d["seats_total"]} (min {min_g})'
+        seats_str = f'{d["seats_left"]} / {d["seats_total"]} ({"от 1 чел." if lang=="ru" else "1+ guaranteed"})'
         main = (
             f'<section class="jh"><img class="cover" src="{pref}{d["image"]}" alt="{esc(img_alt)}" fetchpriority="high" onerror="ph(this)">'
             '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.45),rgba(13,22,32,.92))"></div>'
@@ -1276,7 +1276,7 @@ class SiteBuilder:
             f'<div class="fact"><span>{"Цена (twin, 3★ B&B)" if lang=="ru" else "Price (twin, 3★ B&B)"}</span><b>{self.price_span(d["price_twin_usd"], lang)}</b></div>'
             f'<div class="fact"><span>{"Одномест. доплата" if lang=="ru" else "Single supplement"}</span><b>+{self.price_span(d["single_supplement_usd"], lang, no_dual=True)}</b></div>'
             f'<div class="fact"><span>{"Мест свободно" if lang=="ru" else "Seats open"}</span><b>{seats_str}</b></div>'
-            f'<div class="fact"><span>{"Набор группы" if lang=="ru" else "Booking"}</span><b>{"От 2 чел. · Открыто" if lang=="ru" else "2+ guests · Open"}</b></div></div></div>'
+            f'<div class="fact"><span>{"Набор группы" if lang=="ru" else "Booking"}</span><b>{"От 1 чел. · Гарантия 100%" if lang=="ru" else "1+ guests · Guaranteed"}</b></div></div></div>'
             f'<div class="jb" data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" data-tour-code="{d["tour_code"]}" data-price-usd="{d["price_twin_usd"]}"><div>'
             f'<h2>{"О выезде" if lang=="ru" else "Overview & Highlights"}</h2><p class="lead">{esc(summary)}</p>'
             + self.render_currency_bar(lang)
@@ -1296,11 +1296,12 @@ class SiteBuilder:
             f'<li>{"Чаевые гиду и водителю (по вашему усмотрению)" if lang=="ru" else "Tips to guide and driver (at your discretion)"}</li></ul></div></div>'
             f'<h2>{"Программа по дням" if lang=="ru" else "Day-by-Day Itinerary"}</h2>{days_html}'
             f'<h2>{"Размер группы, темп и перелёты" if lang=="ru" else "Group Size, Pace & Flights"}</h2>'
-            f'<p><b>{"Группа и темп:" if lang=="ru" else "Group & pace:"}</b> {("2–12 гостей (гарантированно от 2)" if not d.get("is_addon") else "2–10 гостей (гарантированно от 2)") if lang=="ru" else ("2–12 guests (guaranteed from 2)" if not d.get("is_addon") else "2–10 guests (guaranteed from 2)")} · {esc(pace)} · {esc(lang_note)}.</p>'
+            f'<p><b>{"Группа и темп:" if lang=="ru" else "Group & pace:"}</b> {("1–12 гостей (100% гарантия от 1 чел.)" if not d.get("is_addon") else "1–10 гостей (100% гарантия от 1 чел.)") if lang=="ru" else ("1–12 guests (100% guaranteed from 1)" if not d.get("is_addon") else "1–10 guests (100% guaranteed from 1)")} · {esc(pace)} · {esc(lang_note)}. '
+            f'<span style="color:var(--mut);font-size:.88rem">{"Примечание: для 1–3 гостей предоставляется индивидуальный седан с кондиционером / Innova Crysta вместо Tempo Traveller." if lang=="ru" else "Note: 1–3 guests travel in a private AC Sedan/Innova Crysta instead of a Tempo Traveller."}</span></p>'
             f'<p style="margin-top:8px"><b>{"Авиабилеты и логистика:" if lang=="ru" else "Flights guidance:"}</b> {esc(flights)}</p>'
             f'<h2>{"Виза, оплата и условия отмены" if lang=="ru" else "Visa, Deposit & Cancellation Terms"}</h2><ul class="good">'
             f'<li><b>{"Депозит:" if lang=="ru" else "Deposit:"}</b> 15% ({self.price_span(d["deposit_usd"], lang, no_dual=True)} / {"чел." if lang=="ru" else "pp"})</li>'
-            f'<li><b>{"Условия бронирования:" if lang=="ru" else "Booking & payment:"}</b> {"Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены. Лично ведёт Викрамджит Сингх (лицензия IITG). Выезд от " + str(min_g) + " чел.; присоединиться можно позже, пока есть места." if lang=="ru" else "No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded. Personally led by Vikramjeet Singh (Pan-India IITG-licensed guide). Runs from just " + str(min_g) + " guests; late joiners welcome while seats remain."}</li>'
+            f'<li><b>{"Условия бронирования:" if lang=="ru" else "Booking & payment:"}</b> {"100% гарантированный выезд (состоится даже при 1 участнике) · Можно ехать одному · Без оплаты картой на сайте · Сначала письменное подтверждение, затем предоплата 15% · Авиабилеты не включены. Лично ведёт Викрамджит Сингх (лицензия IITG)." if lang=="ru" else "100% guaranteed departures (runs even for 1 guest) · Solo travelers welcome · No online card checkout · Written confirmation first, then 15% deposit · Flights excluded. Personally led by Vikramjeet Singh (Pan-India IITG-licensed guide)."}</li>'
             f'<li><b>{"Авиабилеты:" if lang=="ru" else "Flights:"}</b> {"Международные и внутренние авиабилеты не включены. Покупайте билеты только после письменного подтверждения брони." if lang=="ru" else "International and domestic flight tickets are never included. Please book flights only after receiving written confirmation."}</li>'
             f'<li><b>{"Билеты:" if lang=="ru" else "Ticket clause:"}</b> {"Билеты в памятники включены по ценам на дату бронирования; при изменении госпошлин доплачивается разница по чеку." if lang=="ru" else "Monument fees are valid at booking date and adjusted at cost if official rates change prior to travel."}</li></ul>'
             f'<h2>{"Ведущий группы" if lang=="ru" else "Your Guide & Host"}</h2>'
@@ -1315,6 +1316,7 @@ class SiteBuilder:
             f'<aside><div class="panel"><h3>{"Забронировать место" if lang=="ru" else "Reserve a seat"}</h3>'
             f'<p>{esc(dates)}<br><b>{self.price_span(d["price_twin_usd"], lang)} / {"чел." if lang=="ru" else "pp"}</b> (3★ B&amp;B)<br>'
             f'{"Депозит 15%:" if lang=="ru" else "15% deposit:"} {self.price_span(d["deposit_usd"], lang, no_dual=True)}</p>'
+            f'<p style="font-size:.8rem;color:rgba(255,255,255,.84);margin-top:-6px">{"Можно ехать одному — бронь от 1 места (одноместный номер +$" + str(d["single_supplement_usd"]) + ")." if lang=="ru" else "Solo travelers welcome — book 1 seat (private room +$" + str(d["single_supplement_usd"]) + ")."}</p>'
             f'<a class="btn full" href="{pref}{home_rel}plan/?format=group&amp;trip={d["departure_id"]}" data-cta="reserve" data-loc="sidebar">{"Забронировать место" if lang=="ru" else "Reserve a seat"}</a>'
             f'<a class="btn ghost full" href="{wa_link(self.site["phone_wa"], wa_msg)}" target="_blank" rel="noopener">WhatsApp</a>'
             f'<a class="btn ghost full" href="{self.site["tg_dm"]}" target="_blank" rel="noopener">Telegram</a>'
@@ -1325,7 +1327,7 @@ class SiteBuilder:
             "@context": "https://schema.org", "@type": "TouristTrip",
             "name": title, "description": summary, "url": f"{DOMAIN}/{rel}",
             "departureTime": d["start_date"], "arrivalTime": d["end_date"],
-            "touristType": "Мини-группа (2–12 гостей, выезд от 2)" if lang == "ru" else "Small Group (2–12 guests, guaranteed from 2)",
+            "touristType": "Мини-группа (1–12 гостей, 100% гарантия от 1)" if lang == "ru" else "Small Group (1–12 guests, 100% guaranteed from 1)",
             "provider": {
                 "@type": "Person",
                 "name": self.site["guide_ru"] if lang == "ru" else self.site["guide_en"],
@@ -1445,9 +1447,9 @@ class SiteBuilder:
                     pp_lbl = "/ чел." if lang == "ru" else "/ pp"
                     btn_lbl = "Смотреть выезд →" if lang == "ru" else "View departure →"
                     terms_lbl = (
-                        "Выезд от 2 чел. · Авиабилеты не включены"
+                        "Гарантированный выезд · От 1 человека · Авиабилеты не включены"
                         if lang == "ru"
-                        else "From 2 guests · Flights excluded"
+                        else "Guaranteed departure · 1+ guests · Flights excluded"
                     )
                     dep_items.append(
                         f'<div class="dep-callout" data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" data-price-usd="{d["price_twin_usd"]}">'
@@ -1559,7 +1561,7 @@ class SiteBuilder:
             f'<li>{"Всеиндийский лицензированный гид IITG (20+ лет)" if ru else "Pan-India IITG licensed guide with 20+ years of experience"}</li>'
             f'<li>{"Без навязанного шопинга" if ru else "Private AC car, vetted chauffeur and zero forced shopping stops"}</li></ul>'
             f'<div class="panel-reassure"><b>{"Оплата и бронь:" if ru else "Booking & payment:"}</b> '
-            f'{"Без оплаты картой на сайте · Письменное подтверждение после заявки · Предоплата 15% после подтверждения · Авиабилеты не включены." if ru else "No online card checkout · Written confirmation after inquiry · 15% deposit once confirmed · Flights excluded."}</div>'
+            f'{"100% гарантированный выезд (состоится даже при 1 участнике) · Можно ехать одному · Без оплаты картой на сайте · Сначала письменное подтверждение, затем предоплата 15% · Авиабилеты не включены." if ru else "100% guaranteed departures (runs even for 1 guest) · Solo travelers welcome · No online card checkout · Written confirmation first, then 15% deposit · Flights excluded."}</div>'
             f'<div class="pdirect"><a href="https://wa.me/{self.site["phone_wa"]}" target="_blank" rel="noopener">WhatsApp: {self.site["phone_display"]}</a>'
             f'<a href="{self.site["tg_dm"]}" target="_blank" rel="noopener">Telegram: {self.site["tg_handle"]}</a>'
             f'<a href="mailto:{self.site["email"]}">Email: {self.site["email"]}</a>'
@@ -1666,7 +1668,7 @@ pf.addEventListener('submit',function(e){{
             f'<section class="sec"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="{"Викрамджит Сингх" if ru else "Vikramjeet Singh"}" loading="lazy" onerror="ph(this)"></div>'
             f'<div><p>{"India Private Guide — частная консультация по культурному наследию, специализирующаяся на экспертных путешествиях по Индии." if ru else "India Private Guide is a private heritage travel consultancy specialising in expertly guided cultural journeys across India."}</p>'
             f'<p>{"Её возглавляет Викрамджит Сингх — всеиндийский лицензированный гид (IITG) с более чем 20-летним опытом работы в Дели. Он имеет дипломы по юриспруденции (LL.B., University of Delhi) и русской литературе (M.A., JNU) — редкое сочетание, определяющее глубину его экскурсий." if ru else "It is led by Vikramjeet Singh, a Ministry-licensed Pan-India IITG tour guide with over 20 years of experience in Delhi. He holds degrees in Law (LL.B., University of Delhi) and Russian Literature (M.A., JNU)."}</p>'
-            f'<p>{"Индивидуальные маршруты под ваши даты и камерные групповые выезды (2–12 человек, выезд от 2 гостей), лично с Викрамджитом." if ru else "Private custom journeys and curated small-group departures (2–12 guests, guaranteed from 2), personally led by Vikramjeet in English or Russian."}</p>'
+            f'<p>{"Индивидуальные маршруты под ваши даты и камерные групповые выезды (1–12 человек, 100% гарантия даже от 1 гостя), лично с Викрамджитом." if ru else "Private custom journeys and curated small-group departures (1–12 guests, 100% guaranteed from 1), personally led by Vikramjeet in English or Russian."}</p>'
             f'<a class="btn" href="{pref}{home_rel}plan/">{"Спланировать поездку" if ru else "Plan your journey"}</a></div></div></section>'
             f'<section class="sec alt" id="licence"><div class="wrap split lic"><div class="ph"><img class="cover" src="{pref}images/site/licence_01.jpeg" alt="{"Лицензия гида IITG" if ru else "Government of India IITG guide licence"}" loading="lazy" onerror="ph(this)"></div>'
             f'<div><span class="eb">{"Аккредитация" if ru else "Accreditation"}</span><h2>{"Гид с всеиндийской лицензией IITG" if ru else "Pan-India IITG licensed guide"}</h2>'
@@ -1716,7 +1718,7 @@ pf.addEventListener('submit',function(e){{
         self.render_page(
             f"{home_rel}terms-faq/", lang,
             "Условия бронирования и FAQ" if ru else "Booking Terms & FAQ",
-            "Правила бронирования, депозит 15%, подтверждение выезда от 2 гостей, одноместная доплата, авиабилеты и виза." if ru else "Booking terms, 15% deposit, personal confirmation from 2 guests, single supplement, flights, monument tickets & visa rules.",
+            "Правила бронирования, депозит 15%, 100% гарантированный выезд от 1 гостя, одноместная доплата, авиабилеты и виза." if ru else "Booking terms, 15% deposit, 100% guaranteed departures from 1 guest, single supplement, flights, monument tickets & visa rules.",
             faq_main, active_nav="", jsonld_list=[faq_schema]
         )
 

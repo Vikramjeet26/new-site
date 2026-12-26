@@ -56,9 +56,9 @@ def run_checks(target: Path, mode: str) -> int:
         errors.append("IND-01 day tour 3/4 guest pricing mismatch")
 
     departures = json.loads((ROOT / "data/departures.json").read_text(encoding="utf-8"))
-    bad_min = [d["departure_id"] for d in departures if d.get("min_group_size") != 2]
+    bad_min = [d["departure_id"] for d in departures if d.get("min_group_size") != 1]
     if bad_min:
-        errors.append(f"Departures with min_group_size != 2: {bad_min}")
+        errors.append(f"Departures with min_group_size != 1: {bad_min}")
 
     # 2. Scan generated HTML files (skip _staging/ and templates/ when validating project root)
     skip_dirs = {".git", "images", "templates"}
@@ -139,6 +139,8 @@ def run_checks(target: Path, mode: str) -> int:
             errors.append(f"[{rel}] Untranslated '(min N)' on RU page")
         if re.search(r"15[-\s]?day|15\s+days|go\s*/\s*no[-\s]?go|за\s+15|правило\s+15", txt, re.I):
             errors.append(f"[{rel}] Forbidden 15-day / Go/No-Go wording present")
+        if re.search(r"minimum\s+2|from\s+(?:just\s+)?2\s+guest|от\s+2\s+чел|от\s+2\s+человек|от\s+2\s+участник|от\s+2\s+гост", txt, re.I):
+            errors.append(f"[{rel}] Stale 2-guest minimum wording present")
         if is_ru and "fonts.googleapis.com" in txt and "subset=cyrillic" not in txt:
             errors.append(f"[{rel}] Missing subset=cyrillic in Google Fonts on RU page")
         if is_ru and re.search(r"Гид,\s+с всеиндийской|гидом,\s+с всеиндийской|лицензированный всеиндийский лицензированный", txt):
