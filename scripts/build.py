@@ -83,6 +83,8 @@ class SiteBuilder:
         self.reviews = json.loads((DATA / "reviews.json").read_text(encoding="utf-8"))
         self.faqs = json.loads((DATA / "faq.json").read_text(encoding="utf-8"))
         self.credits = json.loads((DATA / "credits.json").read_text(encoding="utf-8"))
+        blog_path = DATA / "blog.json"
+        self.blog_posts = json.loads(blog_path.read_text(encoding="utf-8")) if blog_path.exists() else []
         self.base_tpl = (TPL / "base.html").read_text(encoding="utf-8")
 
         self.j_by_slug = {j["slug"]: j for j in self.journeys}
@@ -180,6 +182,7 @@ class SiteBuilder:
         extra_scripts: str = "",
         noindex: bool = False,
         og_image: str = "images/site/og_share_01.jpeg",
+        og_type: str = "website",
         in_sitemap: bool = True,
         alt_url_override: str | None = None,
         output_filename: str | None = None,
@@ -212,6 +215,7 @@ class SiteBuilder:
             ("departures", "Групповые туры" if lang == "ru" else "Group Departures", f"{pref}{home_rel}departures/"),
             ("destinations", "Направления" if lang == "ru" else "Destinations", f"{pref}{home_rel}destinations/"),
             ("collections", "Темы" if lang == "ru" else "Collections", f"{pref}{home_rel}collections/"),
+            ("blog", "Блог" if lang == "ru" else "Blog", f"{pref}{home_rel}blog/"),
             ("reviews", "Отзывы" if lang == "ru" else "Reviews", f"{pref}{home_rel}reviews/"),
             ("about", "О гиде" if lang == "ru" else "About", f"{pref}{home_rel}about/"),
         ]
@@ -233,6 +237,7 @@ class SiteBuilder:
                 ("Групповые туры 2027", f"{pref}ru/departures/"),
                 ("Направления", f"{pref}ru/destinations/"),
                 ("Темы", f"{pref}ru/collections/"),
+                ("Блог", f"{pref}ru/blog/"),
                 ("Отзывы", f"{pref}ru/reviews/"),
                 ("Условия и FAQ", f"{pref}ru/terms-faq/"),
                 ("О гиде", f"{pref}ru/about/"),
@@ -245,6 +250,7 @@ class SiteBuilder:
                 ("Group Departures (2027)", f"{pref}departures/"),
                 ("Destinations", f"{pref}destinations/"),
                 ("Collections", f"{pref}collections/"),
+                ("Blog", f"{pref}blog/"),
                 ("Reviews", f"{pref}reviews/"),
                 ("Terms & FAQ", f"{pref}terms-faq/"),
                 ("About", f"{pref}about/"),
@@ -276,6 +282,7 @@ class SiteBuilder:
             "{{en_url}}": en_url,
             "{{ru_url}}": ru_url,
             "{{og_image}}": f"{DOMAIN}/{og_image.lstrip('/')}",
+            "{{og_type}}": og_type,
             "{{fonts_url}}": fonts_url,
             "{{css_href}}": f"{pref}assets/ipg.css?v={self.css_v}",
             "{{jsonld_scripts}}": jsonld_html,
@@ -1655,6 +1662,259 @@ pf.addEventListener('submit',function(e){{
             main, active_nav="plan", jsonld_list=[bc], extra_scripts=plan_js
         )
 
+    def fmt_blog_date(self, iso_date: str, lang: str) -> str:
+        parts = str(iso_date).split("-")
+        if len(parts) != 3:
+            return iso_date
+        year, month_s, day_s = parts
+        try:
+            m_idx = int(month_s) - 1
+            day = int(day_s)
+        except ValueError:
+            return iso_date
+        months_en = ["January", "February", "March", "April", "May", "June",
+                     "July", "August", "September", "October", "November", "December"]
+        months_ru = ["января", "февраля", "марта", "апреля", "мая", "июня",
+                     "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+        if not (0 <= m_idx < 12):
+            return iso_date
+        return f"{day} {months_ru[m_idx]} {year}" if lang == "ru" else f"{day} {months_en[m_idx]} {year}"
+
+    def reading_time_minutes(self, post_lang: dict, lang: str) -> int:
+        chunks = [post_lang.get("title", ""), post_lang.get("excerpt", "")]
+        for sec in post_lang.get("sections", []):
+            chunks.append(sec.get("heading", ""))
+            chunks.extend(sec.get("paragraphs", []))
+            chunks.extend(sec.get("bullets", []))
+        words = len(re.findall(r"\w+", " ".join(chunks)))
+        wpm = 180 if lang == "ru" else 200
+        return max(1, math.ceil(words / wpm))
+
+    def render_blog_card(self, post: dict, pref: str, lang: str) -> str:
+        home_rel = "ru/" if lang == "ru" else ""
+        href = f'{pref}{home_rel}blog/{post["slug"]}/'
+        lp = post[lang]
+        cat = post["category_ru"] if lang == "ru" else post["category_en"]
+        dt = self.fmt_blog_date(post["date_published"], lang)
+        mins = self.reading_time_minutes(lp, lang)
+        min_lbl = f"{mins} мин чтения" if lang == "ru" else f"{mins} min read"
+        more_lbl = "Читать →" if lang == "ru" else "Read guide →"
+        return (
+            f'<a class="card" href="{href}">'
+            f'<div class="th"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<span class="tag">{esc(cat)}</span></div>'
+            f'<div class="bd"><div class="rt">{esc(dt)} · {esc(min_lbl)}</div>'
+            f'<h3>{esc(lp["title"])}</h3><p>{esc(lp["excerpt"])}</p>'
+            f'<div class="cfoot"><span class="cprice"><small>{esc(self.site["guide_ru"] if lang == "ru" else self.site["guide_en"])}</small></span><span class="more">{more_lbl}</span></div></div></a>'
+        )
+
+    def build_blog(self, lang: str) -> None:
+        home_rel = "ru/" if lang == "ru" else ""
+        ru = lang == "ru"
+        rel = f"{home_rel}blog/"
+        pref = self.prefix(rel)
+        ordered = sorted(self.blog_posts, key=lambda p: (p["date_published"], p["slug"]), reverse=True)
+        cards = "".join(self.render_blog_card(p, pref, lang) for p in ordered)
+        main = (
+            f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · {"Блог" if ru else "Blog"}</div>'
+            f'<h1>{"Блог и советы о поездке в Индию" if ru else "India Travel Notes & Guides"}</h1>'
+            f'<p>{"Практические гиды по фестивалям, безопасности, маршрутам и подготовке к путешествию — от всеиндийского гида IITG Викрамджита Сингха." if ru else "Practical festival guides, safety advice, seasonal planning, and cultural insights from Pan-India IITG-licensed guide Vikramjeet Singh."}</p></div></section>'
+            f'<section class="sec"><div class="wrap"><div class="grid">{cards}</div></div></section>'
+            + self.render_cta(pref, lang)
+        )
+        blog_schema = {
+            "@context": "https://schema.org",
+            "@type": "Blog",
+            "name": "Блог India Private Guide" if ru else "India Private Guide Blog",
+            "description": (
+                "Практические гиды по фестивалям и путешествиям по Индии от гида IITG."
+                if ru else "Practical festival, safety, and route planning guides for India from an IITG-licensed guide."
+            ),
+            "url": f"{DOMAIN}/{rel}",
+            "inLanguage": lang,
+            "author": {
+                "@type": "Person",
+                "name": self.site["guide_ru"] if ru else self.site["guide_en"],
+                "url": f"{DOMAIN}/{home_rel}about/",
+            },
+            "blogPost": [
+                {
+                    "@type": "BlogPosting",
+                    "headline": p[lang]["title"],
+                    "url": f'{DOMAIN}/{home_rel}blog/{p["slug"]}/',
+                    "datePublished": p["date_published"],
+                }
+                for p in ordered
+            ],
+        }
+        bc_schema = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Главная" if ru else "Home", "item": f"{DOMAIN}/{home_rel}"},
+                {"@type": "ListItem", "position": 2, "name": "Блог" if ru else "Blog", "item": f"{DOMAIN}/{rel}"},
+            ],
+        }
+        self.render_page(
+            rel, lang,
+            "Блог об Индии: советы и фестивали" if ru else "India Travel Blog & Festival Guides",
+            "Практические советы по поездкам в Индию, фестивалям, безопасности и планированию маршрутов от гида IITG." if ru else "Practical guides to India festivals, travel safety, seasons, and private itineraries from an IITG-licensed guide.",
+            main, active_nav="blog", jsonld_list=[blog_schema, bc_schema],
+        )
+
+        for post in ordered:
+            self.build_blog_post(post, lang)
+
+    def build_blog_post(self, post: dict, lang: str) -> None:
+        home_rel = "ru/" if lang == "ru" else ""
+        ru = lang == "ru"
+        rel = f'{home_rel}blog/{post["slug"]}/'
+        pref = self.prefix(rel)
+        lp = post[lang]
+        cat = post["category_ru"] if ru else post["category_en"]
+        pub_str = self.fmt_blog_date(post["date_published"], lang)
+        upd_str = self.fmt_blog_date(post.get("date_updated", post["date_published"]), lang)
+        mins = self.reading_time_minutes(lp, lang)
+        min_lbl = f"{mins} мин чтения" if ru else f"{mins} min read"
+        author_name = self.site["guide_ru"] if ru else self.site["guide_en"]
+
+        sec_html = []
+        for s in lp.get("sections", []):
+            h = f'<h2>{esc(s["heading"])}</h2>' if s.get("heading") else ""
+            ps = "".join(f"<p>{esc(p)}</p>" for p in s.get("paragraphs", []))
+            bs = (
+                "<ul>" + "".join(f"<li>{esc(b)}</li>" for b in s["bullets"]) + "</ul>"
+                if s.get("bullets") else ""
+            )
+            sec_html.append(h + ps + bs)
+
+        # Related 2027 group departures (dynamic from departures.json)
+        dep_callouts = []
+        for dep_id in post.get("related_departure_ids", []):
+            d = self.dep_by_id.get(dep_id)
+            if not d:
+                continue
+            dt = d["dates_ru"] if ru else d["dates_en"]
+            tt = d["title_ru"] if ru else d["title_en"]
+            pp_lbl = "/ чел." if ru else "/ pp"
+            terms_lbl = (
+                "Гарантированный выезд · От 1 человека · Авиабилеты не включены"
+                if ru else "Guaranteed departure · 1+ guests · Flights excluded"
+            )
+            dep_callouts.append(
+                f'<div class="dep-callout" data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" data-price-usd="{d["price_twin_usd"]}">'
+                f'<div><strong>{esc(tt)} · {esc(dt)}</strong>'
+                f'<span>{self.price_span(d["price_twin_usd"], lang)} {pp_lbl} (3★ B&amp;B)</span>'
+                f'<span class="dep-callout-terms">{terms_lbl}</span></div>'
+                f'<a class="btn sm" href="{pref}{home_rel}departures/{d["slug"]}/">{"Смотреть выезд →" if ru else "View departure →"}</a></div>'
+            )
+
+        # Related private tours (dynamic from journeys.json)
+        rel_tours = [self.j_by_slug[s] for s in post.get("related_tour_slugs", []) if s in self.j_by_slug]
+        tour_cards = "".join(self.render_tour_card(j, pref, lang) for j in rel_tours)
+        related_html = ""
+        if dep_callouts or tour_cards:
+            parts = []
+            if dep_callouts:
+                parts.append(
+                    f'<h2>{"Связанный групповой выезд 2027" if ru else "Related 2027 Group Departure"}</h2>'
+                    + "".join(dep_callouts)
+                )
+            if tour_cards:
+                grid_cls = "grid two" if len(rel_tours) <= 2 else "grid"
+                parts.append(
+                    f'<h2 style="margin-top:{28 if dep_callouts else 0}px">{"Похожие частные маршруты" if ru else "Related Private Tours"}</h2>'
+                    + self.render_currency_bar(lang)
+                    + f'<div class="{grid_cls}">{tour_cards}</div>'
+                )
+            related_html = f'<div class="blog-related">{"".join(parts)}</div>'
+
+        wa_msg = (
+            f'Здравствуйте, Викрамджит! Прочитал статью «{lp["title"]}» и хочу обсудить поездку.'
+            if ru else f'Hello Vikramjeet, I read "{lp["title"]}" and would like to plan a trip.'
+        )
+        upd_fact = (
+            f'<div class="fact"><span>{"Обновлено" if ru else "Updated"}</span><b>{esc(upd_str)}</b></div>'
+            if post.get("date_updated") and post.get("date_updated") != post["date_published"] else ""
+        )
+
+        cta_box = (
+            '<div class="blog-cta-box">'
+            f'<span class="eb" style="color:var(--gold)">{"Индивидуальное планирование" if ru else "Plan with Vikramjeet"}</span>'
+            f'<h3>{"Готовы спланировать поездку по Индии?" if ru else "Ready to plan your journey in India?"}</h3>'
+            f'<p>{"Получите персональную программу и расчёт стоимости в течение 24 часов — для частного маршрута или мини-группы 2027 года (100% гарантия даже от 1 гостя, без оплаты картой на сайте)." if ru else "Get a tailored itinerary and transparent quotation within 24 hours — private on your dates or in a 2027 small group (100% guaranteed from 1 guest, no online card checkout)."}</p>'
+            '<div class="acts">'
+            f'<a class="btn" href="{pref}{home_rel}plan/">{"Спланировать поездку" if ru else "Plan Your Journey"}</a>'
+            f'<a class="btn ghost" href="{wa_link(self.site["phone_wa"], wa_msg)}" target="_blank" rel="noopener">WhatsApp</a>'
+            f'<a class="btn ghost" href="{self.site["tg_dm"]}" target="_blank" rel="noopener">Telegram</a>'
+            '</div></div>'
+        )
+
+        main = (
+            f'<section class="jh"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" fetchpriority="high" onerror="ph(this)">'
+            '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.48),rgba(13,22,32,.92))"></div>'
+            f'<div class="hc"><div class="bc" style="color:#fff"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · '
+            f'<a href="{pref}{home_rel}blog/">{"Блог" if ru else "Blog"}</a> · {esc(cat)}</div>'
+            f'<h1>{esc(lp["title"])}</h1><p>{esc(lp["excerpt"])}</p></div></section>'
+            f'<div class="facts"><div class="wrap">'
+            f'<div class="fact"><span>{"Рубрика" if ru else "Category"}</span><b>{esc(cat)}</b></div>'
+            f'<div class="fact"><span>{"Опубликовано" if ru else "Published"}</span><b>{esc(pub_str)}</b></div>'
+            f'{upd_fact}'
+            f'<div class="fact"><span>{"Время чтения" if ru else "Reading time"}</span><b>{esc(min_lbl)}</b></div>'
+            f'<div class="fact"><span>{"Автор" if ru else "Author"}</span><b>{esc(author_name)}</b></div>'
+            '</div></div>'
+            '<div class="jb"><article class="blog-body">'
+            + "".join(sec_html)
+            + related_html
+            + cta_box
+            + '</article>'
+            f'<aside><div class="panel"><h3>{"Нужна консультация гида?" if ru else "Ask the guide"}</h3>'
+            f'<p>{"Напишите ваши даты — лично отвечу в течение 24 часов и помогу с маршрутом и логистикой." if ru else "Share your travel dates — I will reply personally within 24 hours with route and timing advice."}</p>'
+            f'<a class="btn full" href="{pref}{home_rel}plan/">{"Запросить программу" if ru else "Plan Your Journey"}</a>'
+            f'<a class="btn ghost full" href="{wa_link(self.site["phone_wa"], wa_msg)}" target="_blank" rel="noopener">WhatsApp</a>'
+            f'<a class="btn ghost full" href="{self.site["tg_dm"]}" target="_blank" rel="noopener">Telegram</a>'
+            f'<a class="btn ghost full" href="{pref}{home_rel}blog/">{"← Все статьи блога" if ru else "← All blog guides"}</a>'
+            f'<a class="badge" href="{pref}{home_rel}about/#licence">{"Всеиндийская лицензия IITG" if ru else "Pan-India IITG Licensed Guide"}</a></div></aside></div>'
+            + self.render_cta(pref, lang)
+        )
+
+        post_schema = {
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            "headline": lp["title"],
+            "description": lp["meta_description"],
+            "image": f'{DOMAIN}/{post["hero_image"]}',
+            "datePublished": post["date_published"],
+            "dateModified": post.get("date_updated", post["date_published"]),
+            "inLanguage": lang,
+            "mainEntityOfPage": {"@type": "WebPage", "@id": f"{DOMAIN}/{rel}"},
+            "author": {
+                "@type": "Person",
+                "name": author_name,
+                "jobTitle": "Всеиндийский лицензированный гид IITG" if ru else "Pan-India IITG Licensed Tourist Guide",
+                "url": f"{DOMAIN}/{home_rel}about/",
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": self.site["brand"],
+                "url": DOMAIN,
+            },
+        }
+        bc_schema = {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Главная" if ru else "Home", "item": f"{DOMAIN}/{home_rel}"},
+                {"@type": "ListItem", "position": 2, "name": "Блог" if ru else "Blog", "item": f"{DOMAIN}/{home_rel}blog/"},
+                {"@type": "ListItem", "position": 3, "name": lp["title"], "item": f"{DOMAIN}/{rel}"},
+            ],
+        }
+        self.render_page(
+            rel, lang, lp["meta_title"], lp["meta_description"], main,
+            active_nav="blog", jsonld_list=[post_schema, bc_schema],
+            og_image=post["hero_image"], og_type="article",
+        )
+
     def build_utility_pages(self, lang: str) -> None:
         home_rel = "ru/" if lang == "ru" else ""
         pref = self.prefix(f"{home_rel}about/")
@@ -1688,13 +1948,15 @@ pf.addEventListener('submit',function(e){{
         )
 
         # Reviews
+        ta_verified_url = "https://www.tripadvisor.com/Attraction_Review-g304551-d34800368-Reviews-India_Private_Guide-New_Delhi_National_Capital_Territory_of_Delhi.html"
         rcards = "".join(f'<div class="rev-card"><div class="rev-stars">{r["stars"]}</div><p>{esc(r["text"][lang])}</p><small>{esc(r["meta"][lang])}</small></div>' for r in self.reviews)
         rev_main = (
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · {"Отзывы" if ru else "Reviews"}</div>'
             f'<h1>{"Отзывы путешественников · 5.0★" if ru else "Guest Reviews · 5.0★"}</h1>'
-            f'<p>{"Ключевые темы реальных 5-звёздочных отзывов на TripAdvisor (d34800368). Полные оригиналы читайте напрямую на независимой площадке." if ru else "Verified feedback themes summarized from our 5.0-star TripAdvisor listing (d34800368). Read full unedited guest reviews directly on TripAdvisor."}</p></div></section>'
+            f'<p>{"Проверенные 5-звёздочные отзывы гостей на TripAdvisor (d34800368). Все оригиналы доступны напрямую на независимой площадке." if ru else "Verified 5-star guest reviews from our TripAdvisor listing (d34800368). Read all original unedited reviews directly on TripAdvisor."}</p></div></section>'
             f'<section class="sec"><div class="wrap"><div class="rev-grid">{rcards}</div>'
-            f'<p style="text-align:center;margin-top:34px"><a class="btn dk" href="{self.site["tripadvisor_url"]}" target="_blank" rel="noopener">{"Читать все оригиналы на TripAdvisor →" if ru else "Read full unedited reviews on TripAdvisor →"}</a></p></div></section>'
+            f'<p style="text-align:center;margin-top:34px"><a class="btn dk" href="{ta_verified_url}" target="_blank" rel="noopener">{"Читать все оригиналы на TripAdvisor →" if ru else "Read all reviews on TripAdvisor →"}</a></p>'
+            f'<p class="note" style="margin-top:12px">{"Проверенная страница на TripAdvisor: " if ru else "Verified TripAdvisor listing: "}<a href="{ta_verified_url}" target="_blank" rel="noopener" style="color:var(--gd);text-decoration:underline;overflow-wrap:anywhere">{ta_verified_url}</a></p></div></section>'
             + self.render_cta(pref, lang)
         )
         self.render_page(
@@ -1805,6 +2067,7 @@ pf.addEventListener('submit',function(e){{
                     if j["code"] in pilot_codes:
                         self.build_tour_detail(j, lang)
                 self.build_collections(lang, only_slugs=pilot_colls)
+                self.build_blog(lang)
                 self.build_plan(lang)
                 self.build_utility_pages(lang)
             self.build_404()
@@ -1817,6 +2080,7 @@ pf.addEventListener('submit',function(e){{
                 self.build_collections(lang)
                 self.build_departures(lang)
                 self.build_destinations_and_monuments(lang)
+                self.build_blog(lang)
                 self.build_plan(lang)
                 self.build_utility_pages(lang)
             self.build_404()

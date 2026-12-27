@@ -60,6 +60,37 @@ def run_checks(target: Path, mode: str) -> int:
     if bad_min:
         errors.append(f"Departures with min_group_size != 1: {bad_min}")
 
+    # 1b. Blog data schema checks
+    blog_path = ROOT / "data/blog.json"
+    blog_posts = []
+    if blog_path.exists():
+        blog_posts = json.loads(blog_path.read_text(encoding="utf-8"))
+        dep_ids = {d["departure_id"] for d in departures}
+        tour_slugs = {j["slug"] for j in journeys}
+        seen_blog_slugs: set[str] = set()
+        for bp in blog_posts:
+            slug = bp.get("slug", "")
+            if not slug or slug in seen_blog_slugs:
+                errors.append(f"[data/blog.json] Missing or duplicate blog slug: {slug!r}")
+            seen_blog_slugs.add(slug)
+            hero = bp.get("hero_image", "")
+            if not hero or not (ROOT / hero).exists():
+                errors.append(f"[data/blog.json] Missing hero_image for {slug}: {hero}")
+            for did in bp.get("related_departure_ids", []):
+                if did not in dep_ids:
+                    errors.append(f"[data/blog.json] Unknown related_departure_id in {slug}: {did}")
+            for ts in bp.get("related_tour_slugs", []):
+                if ts not in tour_slugs:
+                    errors.append(f"[data/blog.json] Unknown related_tour_slug in {slug}: {ts}")
+            for lg in ("en", "ru"):
+                loc = bp.get(lg, {})
+                for req_k in ("title", "meta_title", "meta_description", "excerpt", "alt", "sections"):
+                    if not loc.get(req_k):
+                        errors.append(f"[data/blog.json] Missing {lg}.{req_k} in {slug}")
+                md = loc.get("meta_description", "")
+                if len(md) > 160:
+                    errors.append(f"[data/blog.json] {lg}.meta_description > 160 chars ({len(md)}) in {slug}")
+
     # 2. Scan generated HTML files (skip _staging/ and templates/ when validating project root)
     skip_dirs = {".git", "images", "templates"}
     if target == ROOT:
@@ -81,6 +112,7 @@ def run_checks(target: Path, mode: str) -> int:
         sitemap_urls = {el.text for el in ET.parse(sm_path).getroot().findall(".//sm:loc", ns) if el.text}
 
     redirect_stubs: list[tuple[str, str]] = []
+    blog_pages: list[str] = []
 
     for fp in html_files:
         rel = fp.relative_to(target).as_posix()
@@ -154,11 +186,32 @@ def run_checks(target: Path, mode: str) -> int:
                 warnings.append(f"[{rel}] Possibly truncated meta description ({len(desc)}ch): {desc[-30:]!r}")
 
         # JSON-LD validation
+        ld_objects = []
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', txt, re.S):
             try:
-                json.loads(m.group(1))
+                ld_objects.append(json.loads(m.group(1)))
             except json.JSONDecodeError as e:
                 errors.append(f"[{rel}] Invalid JSON-LD: {e}")
+
+        # Explicit blog page checks
+        is_blog = rel.startswith("blog/") or rel.startswith("ru/blog/")
+        if is_blog:
+            blog_pages.append(rel)
+            if not mm or not html.unescape(mm.group(1)).strip():
+                errors.append(f"[{rel}] Blog page missing meta description")
+            elif len(html.unescape(mm.group(1))) > 160:
+                errors.append(f"[{rel}] Blog meta description > 160 chars ({len(html.unescape(mm.group(1)))})")
+            if re.search(r"\bPlaceholder Image\b|\bLorem ipsum\b|\bTBD\b|\bTODO\b", txt, re.I):
+                errors.append(f"[{rel}] Forbidden placeholder text found on blog page")
+            is_blog_post = rel not in ("blog/index.html", "ru/blog/index.html")
+            if is_blog_post:
+                has_bp = any(
+                    obj.get("@type") == "BlogPosting"
+                    and obj.get("author", {}).get("name") in ("Vikramjeet Singh", "Викрамджит Сингх")
+                    for obj in ld_objects if isinstance(obj, dict)
+                )
+                if not has_bp:
+                    errors.append(f"[{rel}] Blog post missing valid BlogPosting JSON-LD with author Vikramjeet Singh")
 
         # Canonical & hreflang checks (skip 404.html)
         if rel != "404.html":
@@ -204,6 +257,9 @@ def run_checks(target: Path, mode: str) -> int:
             if lost:
                 errors.append(f"Lost {len(lost)} canonical URLs from original sitemap: {lost[:10]}")
             print(f"URL PRESERVATION: {len(orig_urls)} original | {len(new_urls)} generated | {len(lost)} lost | +{len(added)} new")
+
+    if blog_pages:
+        print(f"BLOG PAGES VERIFIED ({len(blog_pages)}): {', '.join(blog_pages)}")
 
     if redirect_stubs:
         print(f"REDIRECT STUBS VERIFIED ({len(redirect_stubs)}):")
