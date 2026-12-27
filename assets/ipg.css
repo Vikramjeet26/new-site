@@ -45,6 +45,17 @@ h1, h2, h3, .brand { font-family: var(--ff); font-weight: 500; line-height: 1.12
 }
 
 /* Accessibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 .skip {
   position: absolute;
   left: -9999px;
@@ -954,9 +965,15 @@ footer { background: var(--ink); color: rgba(255, 255, 255, .76); padding: 54px 
   .hdi { padding: 10px 12px; gap: 6px; }
   .brand { font-size: 1.12rem; flex-shrink: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .hd-tools { gap: 5px; }
-  .cur-sw button { padding: 4px 5px; font-size: .58rem; letter-spacing: .03em; }
-  .lang { padding: 4px 8px; font-size: .64rem; letter-spacing: .04em; }
-  .burger { width: 38px; height: 38px; gap: 4px; }
+  .cur-sw { overflow: visible; }
+  .cur-sw button { position: relative; padding: 6px 5px; font-size: .58rem; letter-spacing: .03em; }
+  .cur-sw button::after { content: ""; position: absolute; top: -10px; bottom: -10px; left: 0; right: 0; }
+  .cur-sw button:first-child { border-radius: 30px 0 0 30px; }
+  .cur-sw button:last-child { border-radius: 0 30px 30px 0; }
+  .lang { position: relative; padding: 6px 8px; font-size: .64rem; letter-spacing: .04em; }
+  .lang::after { content: ""; position: absolute; top: -8px; bottom: -8px; left: -4px; right: -4px; }
+  .burger { position: relative; width: 38px; height: 38px; gap: 4px; }
+  .burger::after { content: ""; position: absolute; inset: -4px; }
   .burger span { width: 18px; }
   .cfoot, .dep-foot { flex-wrap: wrap; }
   .hc { padding: 0 16px 40px; }
@@ -974,9 +991,10 @@ footer { background: var(--ink); color: rgba(255, 255, 255, .76); padding: 54px 
 }
 @media (max-width: 360px) {
   .brand { font-size: 1.02rem; }
-  .cur-sw button { padding: 3px 4px; font-size: .55rem; }
-  .lang { padding: 3px 6px; font-size: .6rem; }
+  .cur-sw button { padding: 5px 4px; font-size: .55rem; }
+  .lang { padding: 5px 6px; font-size: .6rem; }
   .burger { width: 34px; height: 34px; }
+  .burger::after { inset: -6px; }
   .mgrid { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {

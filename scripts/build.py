@@ -18,6 +18,7 @@ import json
 import math
 import re
 import shutil
+import struct
 import urllib.parse
 from pathlib import Path
 
@@ -102,6 +103,7 @@ class SiteBuilder:
             for p in (ROOT / "images").rglob("*")
             if p.is_file()
         }
+        self._img_dims_cache: dict[str, tuple[int, int] | None] = {}
 
         self.css_v = file_hash(ROOT / "assets/ipg.css")
         self.site_js_v = file_hash(ROOT / "js/site.js")
@@ -113,6 +115,114 @@ class SiteBuilder:
 
     def img_exists(self, rel_path: str) -> bool:
         return rel_path.lower() in self.existing_imgs
+
+    def get_img_dims(self, rel_path: str) -> tuple[int, int] | None:
+        """Zero-dependency cached pixel dimension reader for JPEG, PNG & WebP."""
+        key = rel_path.lstrip("/").split("?")[0].lower()
+        if key in self._img_dims_cache:
+            return self._img_dims_cache[key]
+        fp = ROOT / rel_path.lstrip("/").split("?")[0]
+        dims: tuple[int, int] | None = None
+        if fp.is_file():
+            try:
+                data = fp.read_bytes()
+                if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+                    w, h = struct.unpack(">II", data[16:24])
+                    dims = (w, h)
+                elif data[:2] == b"\xff\xd8":
+                    i = 2
+                    n = len(data)
+                    while i < n:
+                        if data[i] != 0xFF:
+                            break
+                        while i < n and data[i] == 0xFF:
+                            i += 1
+                        if i >= n:
+                            break
+                        marker = data[i]
+                        i += 1
+                        if marker in (0xD8, 0xD9) or 0xD0 <= marker <= 0xD7:
+                            continue
+                        if i + 2 > n:
+                            break
+                        seg_len = struct.unpack(">H", data[i:i + 2])[0]
+                        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+                            if i + 7 <= n:
+                                h, w = struct.unpack(">HH", data[i + 3:i + 7])
+                                dims = (w, h)
+                            break
+                        i += seg_len
+                elif data[:4] == b"RIFF" and data[8:12] == b"WEBP" and len(data) >= 30:
+                    chunk = data[12:16]
+                    if chunk == b"VP8X":
+                        w = 1 + int.from_bytes(data[24:27], "little")
+                        h = 1 + int.from_bytes(data[27:30], "little")
+                        dims = (w, h)
+                    elif chunk == b"VP8L":
+                        b0, b1, b2, b3 = data[21:25]
+                        w = 1 + (((b1 & 0x3F) << 8) | b0)
+                        h = 1 + (((b3 & 0x0F) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6))
+                        dims = (w, h)
+                    elif chunk == b"VP8 ":
+                        w, h = struct.unpack("<HH", data[26:30])
+                        dims = (w & 0x3FFF, h & 0x3FFF)
+            except Exception:
+                dims = None
+        self._img_dims_cache[key] = dims
+        return dims
+
+    def inject_img_dims(self, html_str: str, page_rel_url: str) -> str:
+        """Emit explicit width/height attributes on every <img> missing them."""
+        clean = page_rel_url.strip("/")
+        base_dir = (ROOT / clean) if clean else ROOT
+
+        def _repl(m: re.Match) -> str:
+            tag = m.group(0)
+            if 'width="' in tag and 'height="' in tag:
+                return tag
+            sm = re.search(r'\bsrc="([^"]+)"', tag)
+            if not sm:
+                return tag
+            src = sm.group(1).split("?")[0]
+            if src.startswith(("http://", "https://", "data:")):
+                return tag
+            target = (ROOT / src.lstrip("/")).resolve() if src.startswith("/") else (base_dir / src).resolve()
+            try:
+                rel_img = target.relative_to(ROOT.resolve()).as_posix()
+            except ValueError:
+                return tag
+            dims = self.get_img_dims(rel_img)
+            if not dims:
+                return tag
+            w, h = dims
+            insert = f' width="{w}" height="{h}"'
+            if tag.endswith("/>"):
+                return tag[:-2] + insert + " />"
+            return tag[:-1] + insert + ">"
+
+        return re.sub(r"<img\b[^>]*>", _repl, html_str)
+
+    def smart_title(self, title: str) -> str:
+        """Keep <title> concise (<=65ch when possible) while preserving uniqueness."""
+        t = str(title or "").strip()
+        if "India Private Guide" in t:
+            return t
+        if len(t) <= 43:
+            return f"{t} | India Private Guide"
+        if len(t) <= 65:
+            return t
+        no_par = re.sub(r"\s*\([^)]*\)\s*$", "", t).strip()
+        if 20 <= len(no_par) <= 65:
+            return no_par
+        for sep in (" — ", ": "):
+            if sep in no_par:
+                left = no_par.split(sep)[0].strip()
+                if 26 <= len(left) <= 65:
+                    return left
+        if len(no_par) <= 65:
+            return no_par
+        cut = no_par[:64].rsplit(" ", 1)[0].rstrip(" ,;:-–—·(")
+        return cut + "…"
 
     def prefix(self, rel_url: str) -> str:
         """Relative path prefix from page folder back to site root."""
@@ -183,6 +293,7 @@ class SiteBuilder:
         noindex: bool = False,
         og_image: str = "images/site/og_share_01.jpeg",
         og_type: str = "website",
+        preload_image: str | None = None,
         in_sitemap: bool = True,
         alt_url_override: str | None = None,
         output_filename: str | None = None,
@@ -266,8 +377,12 @@ class SiteBuilder:
             else "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500;600&display=swap"
         )
 
-        full_title = title if ("India Private Guide" in title or len(title) > 55) else f"{title} | India Private Guide"
+        full_title = self.smart_title(title)
         jsonld_html = "".join(jld(x) for x in (jsonld_list or []))
+        preload_links = (
+            f'<link rel="preload" as="image" href="{pref}{preload_image.lstrip("/")}">\n'
+            if preload_image else ""
+        )
 
         repl = {
             "{{lang}}": lang,
@@ -284,6 +399,7 @@ class SiteBuilder:
             "{{og_image}}": f"{DOMAIN}/{og_image.lstrip('/')}",
             "{{og_type}}": og_type,
             "{{fonts_url}}": fonts_url,
+            "{{preload_links}}": preload_links,
             "{{css_href}}": f"{pref}assets/ipg.css?v={self.css_v}",
             "{{jsonld_scripts}}": jsonld_html,
             "{{skip_label}}": "К содержимому" if lang == "ru" else "Skip to content",
@@ -322,6 +438,7 @@ class SiteBuilder:
         out_html = self.base_tpl
         for k, v in repl.items():
             out_html = out_html.replace(k, v)
+        out_html = self.inject_img_dims(out_html, clean)
 
         if output_filename:
             target = self.out / output_filename
@@ -545,7 +662,7 @@ class SiteBuilder:
             )
         return (
             f'<a class="card"{data_attrs} href="{href}">'
-            f'<div class="th"><img class="cover" src="{pref}{j["hero_image"]}" alt="{esc(j["hero_alt"][lang])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<div class="th"><img class="cover" src="{pref}{j["hero_image"]}" alt="{esc(j["hero_alt"][lang])}" loading="lazy" decoding="async">'
             f'<span class="tag">{day_lbl}</span>{new_badge}</div>'
             f'<div class="bd"><div class="rt">{esc(j["card_route"][lang])}</div>'
             f'<h3>{esc(j["card_title"][lang])}</h3><p>{esc(j["card_blurb"][lang])}</p>'
@@ -583,7 +700,7 @@ class SiteBuilder:
             f'data-status="{d["status"]}" data-addon="{1 if d.get("is_addon") else 0}" '
             f'data-tour-format="group_departure" data-departure-id="{d["departure_id"]}" '
             f'data-tour-code="{d["tour_code"]}" data-price-usd="{d["price_twin_usd"]}">'
-            f'<div class="dth"><img src="{pref}{d["image"]}" alt="{esc(img_alt)}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<div class="dth"><img src="{pref}{d["image"]}" alt="{esc(img_alt)}" loading="lazy" decoding="async">'
             f'<span class="dep-badge {st_cls}">{st_txt}</span>{opt_badge}</div>'
             f'<div class="dbd"><span class="dep-dates">{esc(dates)} · {days_lbl}</span>'
             f'<h3>{esc(title)}</h3><p>{esc(summary)}</p>'
@@ -752,7 +869,7 @@ class SiteBuilder:
         top_dests = self.destinations[:6]
         dest_tiles = "".join(
             f'<a class="tile" href="{pref}{home_rel}destinations/{d["slug"]}/">'
-            f'<img class="cover" src="{pref}{d["image"]}" alt="{esc(d["alt"][lang])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<img class="cover" src="{pref}{d["image"]}" alt="{esc(d["alt"][lang])}" loading="lazy" decoding="async">'
             f'<div class="ov"></div><div class="ci"><h3>{esc(d["title"][lang])}</h3><p>{esc(d["description"][lang])}</p></div></a>'
             for d in top_dests
         )
@@ -775,7 +892,7 @@ class SiteBuilder:
                 '</div></div></section>'
             )
             main = (
-                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Тадж-Махал на рассвете с отражением в центральном бассейне, Агра" fetchpriority="high" onerror="ph(this)">'
+                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Тадж-Махал на рассвете с отражением в центральном бассейне, Агра" fetchpriority="high">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Частные туры и мини-группы</span>'
                 '<h1>Индия, <em>созданная</em> специально для вас.</h1>'
                 '<p>Индивидуальные маршруты и мини-группы 2027 года (100% гарантированный выезд даже для 1 человека) с гидом с всеиндийской лицензией IITG и опытом 20+ лет — на русском или английском.</p>'
@@ -802,7 +919,7 @@ class SiteBuilder:
                 '<div class="steps"><div><span>01</span><h3>Опишите пожелания</h3><p>Укажите примерные даты, регионы, темп и уровень отелей — или выберите любой маршрут как основу.</p></div>'
                 '<div><span>02</span><h3>Получите программу</h3><p>В течение 24 часов я подготовлю подробный план по дням и прозрачный расчёт стоимости, который мы доработаем вместе.</p></div>'
                 '<div><span>03</span><h3>Путешествуйте спокойно</h3><p>Вас встречает личный автомобиль с кондиционером, опытный водитель и ваш гид — все билеты, тайминг и логистика уже решены.</p></div></div></div></section>'
-                f'<section class="sec alt"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="Викрамджит Сингх" loading="lazy" onerror="ph(this)"></div>'
+                f'<section class="sec alt"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="Викрамджит Сингх" loading="lazy"></div>'
                 f'<div><span class="eb">Ваш частный гид</span><h2>Намасте, меня зовут Викрамджит Сингх</h2>'
                 '<p>Более двадцати лет я вожу путешественников со всего мира по великим памятникам, храмам и диким уголкам Индии. Каждый маршрут, который я составляю, — частный, неторопливый и построен вокруг вас.</p>'
                 f'<a class="btn ol" href="{pref}ru/about/">Моя история</a></div></div></section>'
@@ -832,7 +949,7 @@ class SiteBuilder:
                 '</div></div></section>'
             )
             main = (
-                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Taj Mahal at sunrise reflected in the central pool, Agra" fetchpriority="high" onerror="ph(this)">'
+                f'<section class="hero"><img class="cover" src="{pref}images/site/hero_01.jpeg" alt="Taj Mahal at sunrise reflected in the central pool, Agra" fetchpriority="high">'
                 '<div class="ov"></div><div class="hc"><span class="eb">Private &amp; small-group journeys</span>'
                 '<h1>India, <em>thoughtfully</em> crafted around you.</h1>'
                 '<p>Private custom tours and 2027 small-group departures (100% guaranteed to run even for 1 guest), led personally by a Pan-India IITG licensed guide with 20+ years of experience.</p>'
@@ -859,7 +976,7 @@ class SiteBuilder:
                 '<div class="steps"><div><span>01</span><h3>Share your vision</h3><p>Tell me your preferred dates, pace, regions and hotel style—or pick any route as a starting point.</p></div>'
                 '<div><span>02</span><h3>Receive a bespoke plan</h3><p>Within 24 hours I send a day-by-day draft and transparent quotation, refined together until every detail fits.</p></div>'
                 '<div><span>03</span><h3>Travel effortlessly</h3><p>Arrive to your private AC vehicle, vetted driver and personal guide—handling timing, tickets and logistics smoothly.</p></div></div></div></section>'
-                f'<section class="sec alt"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="Vikramjeet Singh" loading="lazy" onerror="ph(this)"></div>'
+                f'<section class="sec alt"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="Vikramjeet Singh" loading="lazy"></div>'
                 f'<div><span class="eb">Your private guide</span><h2>Namaste, I am Vikramjeet Singh</h2>'
                 '<p>For over twenty years I have guided travellers from around the world through India\'s great monuments, temples and wild places. Every journey I design is private, unhurried and shaped around the person I am guiding.</p>'
                 f'<a class="btn ol" href="{pref}about/">Read my story</a></div></div></section>'
@@ -908,7 +1025,7 @@ class SiteBuilder:
                 }
             ]
         }
-        self.render_page(home_rel, lang, title, desc, main, active_nav="", jsonld_list=[schema], extra_scripts=extra)
+        self.render_page(home_rel, lang, title, desc, main, active_nav="", jsonld_list=[schema], extra_scripts=extra, preload_image="images/site/hero_01.jpeg")
 
     def build_tour_detail(self, j: dict, lang: str) -> None:
         home_rel = "ru/" if lang == "ru" else ""
@@ -969,7 +1086,7 @@ class SiteBuilder:
                 malt = mobj["card_alt"][lang] if mobj else mlbl
                 m_items.append(
                     f'<a class="mon" href="{pref}{home_rel}destinations/{m["region"]}/{m["slug"]}/">'
-                    f'<img class="cover" src="{pref}{m["image"]}" alt="{esc(malt)}" loading="lazy" decoding="async" onerror="ph(this)">'
+                    f'<img class="cover" src="{pref}{m["image"]}" alt="{esc(malt)}" loading="lazy" decoding="async">'
                     f'<span>{esc(mlbl)}</span></a>'
                 )
             m_cards = "".join(m_items)
@@ -999,7 +1116,7 @@ class SiteBuilder:
         tier_suffix = " (1 день)" if (lang == "ru" and j["days"] == 1) else (" (Day Tour)" if j["days"] == 1 else " (4★ B&B)")
 
         main = (
-            f'<section class="jh"><img class="cover" src="{pref}{j["hero_image"]}" alt="{esc(j["hero_alt"][lang])}" fetchpriority="high" onerror="ph(this)">'
+            f'<section class="jh"><img class="cover" src="{pref}{j["hero_image"]}" alt="{esc(j["hero_alt"][lang])}" fetchpriority="high">'
             '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.45),rgba(13,22,32,.9))"></div>'
             f'<div class="hc"><div class="bc" style="color:#fff"><a href="{pref}{home_rel}tours/">{"Туры" if lang=="ru" else "Tours"}</a> · {esc(j["code"])}</div>'
             f'<h1>{esc(j["title"][lang])}</h1><p>{esc(j["route_line"][lang])}</p></div></section>'
@@ -1120,6 +1237,7 @@ class SiteBuilder:
             f'<option value="very-fast">{"Очень быстрый" if lang=="ru" else "Very fast"}</option></select>'
             f'<button type="button" id="tf-reset">{"Сбросить" if lang=="ru" else "Reset"}</button>'
             '<span class="filter-meta" id="tf-count"></span></div>'
+            f'<h2 class="sr-only">{"Каталог частных туров" if lang=="ru" else "Private tour catalogue"}</h2>'
             f'<div class="grid" id="tour-catalog">{cards}</div></div></section>'
             + self.render_cta(pref, lang)
         )
@@ -1145,7 +1263,7 @@ class SiteBuilder:
         cnt = len(self.collections)
         tiles = "".join(
             f'<a class="tile" href="{pref}{home_rel}collections/{c["slug"]}/">'
-            f'<img class="cover" src="{pref}{c["image"]}" alt="{esc(c["alt"][lang])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<img class="cover" src="{pref}{c["image"]}" alt="{esc(c["alt"][lang])}" loading="lazy" decoding="async">'
             f'<div class="ov"></div><div class="ci"><h3>{esc(c.get("card_title", c["title"])[lang])}</h3><p>{esc(c.get("card_description", c["description"])[lang])}</p></div></a>'
             for c in self.collections
         )
@@ -1153,7 +1271,7 @@ class SiteBuilder:
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if lang=="ru" else "Home"}</a> · {"Темы" if lang=="ru" else "Collections"}</div>'
             f'<h1>{"Темы путешествий" if lang=="ru" else "Journey collections"}</h1>'
             f'<p>{cnt} {"авторских тем. Каждая объединяет путешествия одного духа." if lang=="ru" else "curated collections. Each gathers journeys with one shared spirit."}</p></div></section>'
-            f'<section class="sec"><div class="wrap"><div class="grid">{tiles}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><h2 class="sr-only">{"Все темы путешествий" if lang=="ru" else "All journey collections"}</h2><div class="grid">{tiles}</div></div></section>'
             + self.render_cta(pref, lang)
         )
         bc = {
@@ -1187,7 +1305,7 @@ class SiteBuilder:
                 f'<section class="pg"><div class="wrap"><div class="bc"><a href="{cpref}{home_rel}">{"Главная" if lang=="ru" else "Home"}</a> · '
                 f'<a href="{cpref}{home_rel}collections/">{"Темы" if lang=="ru" else "Collections"}</a> · {esc(c.get("card_title", c["title"])[lang])}</div>'
                 f'<h1>{esc(ctitle)}</h1><p>{esc(cdesc)}</p></div></section>'
-                f'<section class="sec"><div class="wrap">{self.render_currency_bar(lang)}{body_grid}</div></section>'
+                f'<section class="sec"><div class="wrap"><h2 class="sr-only">{"Маршруты подборки" if lang=="ru" else "Journeys in this collection"}</h2>{self.render_currency_bar(lang)}{body_grid}</div></section>'
                 + self.render_cta(cpref, lang)
             )
             cbc = {
@@ -1224,6 +1342,7 @@ class SiteBuilder:
             f'<option value="open">{"Открыто" if lang=="ru" else "Open"}</option><option value="few_seats">{"Мало мест" if lang=="ru" else "Few seats"}</option>'
             f'<option value="confirmed">{"Гарантирован" if lang=="ru" else "Confirmed"}</option><option value="sold_out">{"Мест нет" if lang=="ru" else "Sold out"}</option></select>'
             f'<span class="filter-meta">{"100% гарантия от 1 гостя · Можно ехать одному · Предоплата 15% после подтверждения" if lang=="ru" else "100% guaranteed from 1 guest · Solo travelers welcome · 15% deposit once confirmed"}</span></div>'
+            f'<h2 class="sr-only">{"Календарь групповых выездов 2027" if lang=="ru" else "2027 group departure calendar"}</h2>'
             f'<div class="dep-grid" id="dep-catalog">{cards}</div>'
             + self.render_terms_strip(lang) + '</div></section>'
             + self.render_cta(pref, lang)
@@ -1274,7 +1393,7 @@ class SiteBuilder:
         img_alt = (d.get("image_alt_ru") if lang == "ru" else d.get("image_alt_en")) or title
         seats_str = f'{d["seats_left"]} / {d["seats_total"]} ({"от 1 чел." if lang=="ru" else "1+ guaranteed"})'
         main = (
-            f'<section class="jh"><img class="cover" src="{pref}{d["image"]}" alt="{esc(img_alt)}" fetchpriority="high" onerror="ph(this)">'
+            f'<section class="jh"><img class="cover" src="{pref}{d["image"]}" alt="{esc(img_alt)}" fetchpriority="high">'
             '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.45),rgba(13,22,32,.92))"></div>'
             f'<div class="hc"><div class="bc" style="color:#fff"><a href="{pref}{home_rel}departures/">{"Групповые туры" if lang=="ru" else "Group Departures"}</a> · {d["departure_id"]}</div>'
             f'<h1>{esc(title)}</h1><p>{esc(dates)} · {esc(region)}</p></div></section>'
@@ -1351,7 +1470,8 @@ class SiteBuilder:
         }
         extra = f'<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({json.dumps({"event":"view_departure","tour_format":"group_departure","departure_id":d["departure_id"],"tour_code":d["tour_code"],"departure_date":d["start_date"],"price_usd":d["price_twin_usd"],"seats_left":d["seats_left"],"status":d["status"],"site_lang":lang})});</script>'
         dep_meta_desc = (d.get("meta_description_ru") if lang == "ru" else d.get("meta_description_en")) or summary
-        self.render_page(rel, lang, f"{title} ({dates})", dep_meta_desc, main, active_nav="departures", jsonld_list=[schema, bc], extra_scripts=extra, og_image=d["image"])
+        dep_title_tag = f"{title} ({dates})" if len(f"{title} ({dates})") <= 62 else (title if "2027" in title or len(title) > 58 else f"{title} 2027")
+        self.render_page(rel, lang, dep_title_tag, dep_meta_desc, main, active_nav="departures", jsonld_list=[schema, bc], extra_scripts=extra, og_image=d["image"], preload_image=d["image"])
 
     def build_destinations_and_monuments(self, lang: str) -> None:
         home_rel = "ru/" if lang == "ru" else ""
@@ -1359,14 +1479,14 @@ class SiteBuilder:
         pref = self.prefix(rel)
         tiles = "".join(
             f'<a class="tile" href="{pref}{home_rel}destinations/{d["slug"]}/">'
-            f'<img class="cover" src="{pref}{d["image"]}" alt="{esc(d["alt"][lang])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<img class="cover" src="{pref}{d["image"]}" alt="{esc(d["alt"][lang])}" loading="lazy" decoding="async">'
             f'<div class="ov"></div><div class="ci"><h3>{esc(d["title"][lang])}</h3><p>{esc(d["description"][lang])}</p></div></a>'
             for d in self.destinations
         )
         main = (
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if lang=="ru" else "Home"}</a> · {"Направления" if lang=="ru" else "Destinations"}</div>'
             f'<h1>{"Направления" if lang=="ru" else "Destinations"}</h1><p>{"Куда приведёт вас Индия?" if lang=="ru" else "Where will India take you?"}</p></div></section>'
-            f'<section class="sec"><div class="wrap"><div class="grid">{tiles}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><h2 class="sr-only">{"Все направления в Индии" if lang=="ru" else "All destinations in India"}</h2><div class="grid">{tiles}</div></div></section>'
             + self.render_cta(pref, lang)
         )
         bc = {
@@ -1389,7 +1509,7 @@ class SiteBuilder:
             dpref = self.prefix(drel)
             mc = "".join(
                 f'<a class="mon" href="{dpref}{home_rel}destinations/{d["slug"]}/{ms}/">'
-                f'<img class="cover" src="{dpref}{mon_by_key[(d["slug"], ms)]["hero_image"]}" alt="{esc(mon_by_key[(d["slug"], ms)]["card_alt"][lang])}" loading="lazy" decoding="async" onerror="ph(this)">'
+                f'<img class="cover" src="{dpref}{mon_by_key[(d["slug"], ms)]["hero_image"]}" alt="{esc(mon_by_key[(d["slug"], ms)]["card_alt"][lang])}" loading="lazy" decoding="async">'
                 f'<span>{esc(mon_by_key[(d["slug"], ms)]["card_label"][lang])}</span></a>'
                 for ms in d["monument_slugs"] if (d["slug"], ms) in mon_by_key
             )
@@ -1426,7 +1546,7 @@ class SiteBuilder:
             real_gal = [g for g in m.get("gallery", []) if self.img_exists(g)]
             gal_html = ""
             if real_gal:
-                gc = "".join(f'<div class="mon"><img class="cover" src="{mpref}{g}" alt="{esc(m["title"][lang])}" loading="lazy" decoding="async" onerror="ph(this)"></div>' for g in real_gal)
+                gc = "".join(f'<div class="mon"><img class="cover" src="{mpref}{g}" alt="{esc(m["title"][lang])}" loading="lazy" decoding="async"></div>' for g in real_gal)
                 gal_html = f'<h2>{"Ещё фотографии" if lang=="ru" else "More photographs"}</h2><div class="mgrid lb">{gc}</div>'
             seen_nb = set()
             nb_chips = []
@@ -1474,7 +1594,7 @@ class SiteBuilder:
                 else f'Hello Vikramjeet, I would like to visit {m["title"]["en"]} with a private guide.'
             )
             mmain = (
-                f'<section class="jh"><img class="cover" src="{mpref}{m["hero_image"]}" alt="{esc(m["title"][lang])}" fetchpriority="high" onerror="ph(this)">'
+                f'<section class="jh"><img class="cover" src="{mpref}{m["hero_image"]}" alt="{esc(m["title"][lang])}" fetchpriority="high">'
                 '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.45),rgba(13,22,32,.9))"></div>'
                 f'<div class="hc"><div class="bc" style="color:#fff"><a href="{mpref}{home_rel}destinations/">{"Направления" if lang=="ru" else "Destinations"}</a> · '
                 f'<a href="{mpref}{home_rel}destinations/{m["region"]}/">{esc(parent["title"][lang])}</a></div>'
@@ -1524,6 +1644,7 @@ class SiteBuilder:
             f'<h1>{"Спланируйте путешествие" if ru else "Plan your journey"}</h1>'
             f'<p>{"Расскажите о ваших датах и интересах — я лично подготовлю индивидуальную программу или подтвержу место в мини-группе 2027 года в течение 24 часов." if ru else "Share a few details and I will personally prepare a tailored itinerary or confirm seats on a 2027 small-group departure within 24 hours."}</p></div></section>'
             '<section class="sec"><div class="wrap planwrap">'
+            f'<h2 class="sr-only">{"Форма заявки на путешествие" if ru else "Journey enquiry form"}</h2>'
             f'<form class="form" action="https://api.web3forms.com/submit" method="POST" id="pf">'
             f'<input type="hidden" name="access_key" value="{self.site["web3forms_key"]}">'
             '<input type="hidden" name="from_name" value="India Private Guide Website">'
@@ -1701,7 +1822,7 @@ pf.addEventListener('submit',function(e){{
         more_lbl = "Читать →" if lang == "ru" else "Read guide →"
         return (
             f'<a class="card" href="{href}">'
-            f'<div class="th"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" loading="lazy" decoding="async" onerror="ph(this)">'
+            f'<div class="th"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" loading="lazy" decoding="async">'
             f'<span class="tag">{esc(cat)}</span></div>'
             f'<div class="bd"><div class="rt">{esc(dt)} · {esc(min_lbl)}</div>'
             f'<h3>{esc(lp["title"])}</h3><p>{esc(lp["excerpt"])}</p>'
@@ -1719,7 +1840,7 @@ pf.addEventListener('submit',function(e){{
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · {"Блог" if ru else "Blog"}</div>'
             f'<h1>{"Блог и советы о поездке в Индию" if ru else "India Travel Notes & Guides"}</h1>'
             f'<p>{"Практические гиды по фестивалям, безопасности, маршрутам и подготовке к путешествию — от всеиндийского гида IITG Викрамджита Сингха." if ru else "Practical festival guides, safety advice, seasonal planning, and cultural insights from Pan-India IITG-licensed guide Vikramjeet Singh."}</p></div></section>'
-            f'<section class="sec"><div class="wrap"><div class="grid">{cards}</div></div></section>'
+            f'<section class="sec"><div class="wrap"><h2 class="sr-only">{"Все статьи блога" if ru else "All blog guides"}</h2><div class="grid">{cards}</div></div></section>'
             + self.render_cta(pref, lang)
         )
         blog_schema = {
@@ -1851,7 +1972,7 @@ pf.addEventListener('submit',function(e){{
         )
 
         main = (
-            f'<section class="jh"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" fetchpriority="high" onerror="ph(this)">'
+            f'<section class="jh"><img class="cover" src="{pref}{post["hero_image"]}" alt="{esc(lp["alt"])}" fetchpriority="high">'
             '<div class="ov" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,32,.48),rgba(13,22,32,.92))"></div>'
             f'<div class="hc"><div class="bc" style="color:#fff"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · '
             f'<a href="{pref}{home_rel}blog/">{"Блог" if ru else "Blog"}</a> · {esc(cat)}</div>'
@@ -1925,18 +2046,18 @@ pf.addEventListener('submit',function(e){{
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · {"О гиде" if ru else "About"}</div>'
             f'<h1>{"Знакомьтесь: Викрамджит Сингх" if ru else "Meet Vikramjeet Singh"}</h1>'
             f'<p>{"Гид с всеиндийской лицензией IITG · 20+ лет в Дели · русский и английский" if ru else "Pan-India IITG licensed guide · 20+ years in Delhi · English and Russian"}</p></div></section>'
-            f'<section class="sec"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="{"Викрамджит Сингх" if ru else "Vikramjeet Singh"}" loading="lazy" onerror="ph(this)"></div>'
+            f'<section class="sec"><div class="wrap split"><div class="ph"><img class="cover" src="{pref}images/site/guide_portrait_01.jpeg" alt="{"Викрамджит Сингх" if ru else "Vikramjeet Singh"}" loading="lazy"></div>'
             f'<div><p>{"India Private Guide — частная консультация по культурному наследию, специализирующаяся на экспертных путешествиях по Индии." if ru else "India Private Guide is a private heritage travel consultancy specialising in expertly guided cultural journeys across India."}</p>'
             f'<p>{"Её возглавляет Викрамджит Сингх — всеиндийский лицензированный гид (IITG) с более чем 20-летним опытом работы в Дели. Он имеет дипломы по юриспруденции (LL.B., University of Delhi) и русской литературе (M.A., JNU) — редкое сочетание, определяющее глубину его экскурсий." if ru else "It is led by Vikramjeet Singh, a Ministry-licensed Pan-India IITG tour guide with over 20 years of experience in Delhi. He holds degrees in Law (LL.B., University of Delhi) and Russian Literature (M.A., JNU)."}</p>'
             f'<p>{"Индивидуальные маршруты под ваши даты и камерные групповые выезды (1–12 человек, 100% гарантия даже от 1 гостя), лично с Викрамджитом." if ru else "Private custom journeys and curated small-group departures (1–12 guests, 100% guaranteed from 1), personally led by Vikramjeet in English or Russian."}</p>'
             f'<a class="btn" href="{pref}{home_rel}plan/">{"Спланировать поездку" if ru else "Plan your journey"}</a></div></div></section>'
-            f'<section class="sec alt" id="licence"><div class="wrap split lic"><div class="ph"><img class="cover" src="{pref}images/site/licence_01.jpeg" alt="{"Лицензия гида IITG" if ru else "Government of India IITG guide licence"}" loading="lazy" onerror="ph(this)"></div>'
+            f'<section class="sec alt" id="licence"><div class="wrap split lic"><div class="ph"><img class="cover" src="{pref}images/site/licence_01.jpeg" alt="{"Лицензия гида IITG" if ru else "Government of India IITG guide licence"}" loading="lazy"></div>'
             f'<div><span class="eb">{"Аккредитация" if ru else "Accreditation"}</span><h2>{"Гид с всеиндийской лицензией IITG" if ru else "Pan-India IITG licensed guide"}</h2>'
             f'<p>{"Викрамджит Сингх обладает обновлённой всеиндийской лицензией гида Incredible India Tourist Guide (IITG) Министерства туризма Правительства Индии с правом работы по всей стране." if ru else "Vikramjeet Singh holds the upgraded Incredible India Tourist Guide (IITG) Pan-India licence issued by the Ministry of Tourism, Government of India, authorised to guide across India."}</p></div></div></section>'
             f'<section class="sec"><div class="wrap"><div class="sh"><h2>{"Как проходят поездки" if ru else "Guiding in practice"}</h2></div><div class="mgrid g3 lb">'
-            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_01.jpeg" alt="Vikramjeet Singh guiding guests" loading="lazy" onerror="ph(this)"></div>'
-            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_02.jpeg" alt="Vikramjeet Singh with private guests" loading="lazy" onerror="ph(this)"></div>'
-            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_03.jpeg" alt="Private heritage guiding in India" loading="lazy" onerror="ph(this)"></div></div></div></section>'
+            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_01.jpeg" alt="Vikramjeet Singh guiding guests" loading="lazy"></div>'
+            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_02.jpeg" alt="Vikramjeet Singh with private guests" loading="lazy"></div>'
+            f'<div class="mon"><img class="cover" src="{pref}images/site/guide_with_guests_03.jpeg" alt="Private heritage guiding in India" loading="lazy"></div></div></div></section>'
             + self.render_ta_card(lang) + self.render_cta(pref, lang)
         )
         self.render_page(
@@ -1973,7 +2094,7 @@ pf.addEventListener('submit',function(e){{
             f'<section class="pg"><div class="wrap"><div class="bc"><a href="{pref}{home_rel}">{"Главная" if ru else "Home"}</a> · {"Условия и FAQ" if ru else "Terms & FAQ"}</div>'
             f'<h1>{"Условия бронирования и частые вопросы" if ru else "Booking Terms & Frequently Asked Questions"}</h1>'
             f'<p>{"Прозрачные правила для частных маршрутов и групповых выездов 2027 года." if ru else "Clear, transparent rules covering both private custom journeys and 2027 small-group departures."}</p></div></section>'
-            f'<section class="sec"><div class="wrap" style="max-width:860px">{fitems}</div></section>'
+            f'<section class="sec"><div class="wrap" style="max-width:860px"><h2 class="sr-only">{"Частые вопросы и условия" if ru else "Frequently asked questions and terms"}</h2>{fitems}</div></section>'
             + self.render_cta(pref, lang)
         )
         faq_schema = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f["q"][lang], "acceptedAnswer": {"@type": "Answer", "text": f["a"][lang]}} for f in self.faqs]}
